@@ -1,17 +1,17 @@
 {
- "updated_at": "2026-11-28T22:31:14.690021+00:00",
+ "updated_at": "2026-11-28T23:06:08.583671+00:00",
  "store_size_by_date": {
   "2026-11-27": 18831,
   "2026-11-28": 21323,
-  "2026-11-29": 21419
+  "2026-11-29": 21422
  },
  "gate": {
   "date": "2026-11-29",
-  "files_total": 18439,
+  "files_total": 18442,
   "keep_default": 9000,
   "keep_applied": 9000,
   "trigger": null,
   "yesterday_new": 2492,
-  "store_size": 21419
+  "store_size": 21422
  }
 }
