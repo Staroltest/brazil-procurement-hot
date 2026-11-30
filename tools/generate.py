@@ -2602,15 +2602,31 @@ def _same_topic(a, b):
     return na.startswith(nb) or nb.startswith(na)
 
 
-def dedup_topics(items, limit=None):
+def _municipality(it):
+    """从英文标题取 'City (UF)' 前缀作城市键；无此格式时返回 None（不限流）。
+    用于精选多样性：同分并列时一批同城公告会挤占榜单（如 2026-11-30
+    日报第 13 期 Cajati 占 7/10）。"""
+    t = (it.get("title") or "")
+    return t.split(" (")[0].strip() if " (" in t else None
+
+
+def dedup_topics(items, limit=None, per_muni=None):
     """按顺序去重同事件条目，保留先出现的（调用前已按分数排好序）。
     limit 不为空时凑够 limit 条即停：所有调用方都只取前 N 条，
-    继续扫描既不会改变前 N 条结果，只会白白做平方比较。"""
+    继续扫描既不会改变前 N 条结果，只会白白做平方比较。
+    per_muni 不为空时同一城市至多保留 per_muni 条（精选多样性），
+    仍在同一轮扫描内完成，不破坏 limit 的早停。"""
     kept = []
+    muni_counts = {}
     for it in items:
         if any(_same_topic(it, k) for k in kept):
             continue
+        m = _municipality(it) if per_muni else None
+        if m is not None and muni_counts.get(m, 0) >= per_muni:
+            continue
         kept.append(it)
+        if m is not None:
+            muni_counts[m] = muni_counts.get(m, 0) + 1
         if limit is not None and len(kept) >= limit:
             break
     return kept
@@ -4307,7 +4323,7 @@ def main():
     recent_48h = [it for it in live if (now - it["_pub"]) <= timedelta(hours=sc["selected_hours"])]
     selected = [it for it in recent_48h if it["score"] >= sc["selected_min"]]
     selected.sort(key=lambda x: x["score"], reverse=True)
-    selected = dedup_topics(selected, sc["daily_top"])
+    selected = dedup_topics(selected, sc["daily_top"], sc.get("per_municipality_cap"))
 
     last_7d = [it for it in live if (now - it["_pub"]) <= timedelta(days=sc["hot_days"])]
     for it in last_7d:
@@ -4684,7 +4700,7 @@ def main():
     if args.daily:
         def build_period(kind, pool, window_label):
             pool_sorted = sorted(pool, key=lambda x: x["score"], reverse=True)
-            items = dedup_topics(pool_sorted, sc["daily_top"])
+            items = dedup_topics(pool_sorted, sc["daily_top"], sc.get("per_municipality_cap"))
             per_cat = {}
             for it in items:
                 per_cat[it["category_label"]] = per_cat.get(it["category_label"], 0) + 1
@@ -4717,7 +4733,7 @@ def main():
             """build_period 的英文版：同一批条目，英文日期/导读/条目数据。
             导读含本轮池子规模（仅新报告有该数据）。"""
             pool_sorted = sorted(pool, key=lambda x: x["score"], reverse=True)
-            items = dedup_topics(pool_sorted, sc["daily_top"])
+            items = dedup_topics(pool_sorted, sc["daily_top"], sc.get("per_municipality_cap"))
             per_cat = {}
             for it in items:
                 lab = it.get("category_label_en") or it["category"]

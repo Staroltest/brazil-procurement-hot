@@ -280,6 +280,7 @@
     "noise_keyword_floor": 0,
     "noise_keyword_penalty": 0,
     "noise_keywords": [],
+    "per_municipality_cap": 3,
     "recency": [
       {
         "bonus": 25,
