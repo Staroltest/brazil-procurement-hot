@@ -34,6 +34,7 @@ from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 
 CST = timezone(timedelta(hours=8))
+BRT = timezone(timedelta(hours=-3))  # 巴西利亚时间（提案截止时间用）
 UA = {"User-Agent": "HOTBot/1.0"}
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -256,6 +257,42 @@ def score(item, cfg, now):
             and 0 < v < sc.get("tiny_valor_max", 1000)):
         total -= sc.get("tiny_valor_penalty", 15)
     return max(0, min(100, total))
+
+
+def _deadline_dt(it):
+    """提案截止时间（BRT）：新条目读 store 的 deadline 字段（UTC ISO）；
+    老条目从 zh_oneliner（'M月D日 HH:MM'）或 zh_title（'M月D日截止'，按 23:59 计）
+    回推；合同/价格登记无截止日，返回 None。"""
+    raw = it.get("deadline")
+    if raw:
+        try:
+            dt = datetime.fromisoformat(raw)
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=timezone.utc)
+            return dt.astimezone(BRT)
+        except ValueError:
+            pass
+    text = it.get("zh_oneliner") or ""
+    m = re.search(r"(\d{1,2})月(\d{1,2})日 (\d{1,2}):(\d{2})", text)
+    if not m:
+        title = it.get("zh_title") or ""
+        m2 = re.search(r"(\d{1,2})月(\d{1,2})日截止", title)
+        if not m2:
+            return None
+        mo, da, hh, mm = int(m2.group(1)), int(m2.group(2)), 23, 59
+    else:
+        mo, da = int(m.group(1)), int(m.group(2))
+        hh, mm = int(m.group(3)), int(m.group(4))
+    pub = it.get("_pub")
+    if pub is None:
+        return None
+    year = pub.year
+    if mo < pub.month:
+        year += 1
+    try:
+        return datetime(year, mo, da, hh, mm, tzinfo=BRT)
+    except ValueError:
+        return None
 
 
 # 主题关键词 -> 中文标签（推荐理由里只出现中文，不漏英文关键词）
@@ -4232,6 +4269,7 @@ def main():
         item["category_label"] = cat_label.get(item["category"], item["category"])
         item["tags"] = it.get("tags") or labels_for(item, cfg)[:3]
         item["score"] = score(item, cfg, now)
+        item["_dl"] = _deadline_dt(item)
         item["reason"] = reason_for(item, cfg, now)
         item["category_label_en"] = cat_label_en.get(item["category"], item["category"])
         item["tags_en"] = labels_for_en(item, cfg)[:3]
@@ -4320,16 +4358,25 @@ def main():
     else:
         detail_keep_ids = set(history.keys())
 
+    # 已截止的招标不再进精选/热点（2026-12-02 把关：当日日报选入 Ubaí #93，
+    # 其 12 月 1 日 17:00 BRT 的截止时间在日报生成时已过；抓取时 past_deadline
+    # 只按日期过滤，同日下午截止的条目会在生成时过期）。无截止日的条目
+    # （合同/价格登记）不受影响；时间线与 7 天总数仍保留全部条目。
+    def _is_open(it):
+        dl = it.get("_dl")
+        return dl is None or dl > now
+
     recent_48h = [it for it in live if (now - it["_pub"]) <= timedelta(hours=sc["selected_hours"])]
-    selected = [it for it in recent_48h if it["score"] >= sc["selected_min"]]
+    selected = [it for it in recent_48h if it["score"] >= sc["selected_min"] and _is_open(it)]
     selected.sort(key=lambda x: x["score"], reverse=True)
     selected = dedup_topics(selected, sc["daily_top"], sc.get("per_municipality_cap"))
 
     last_7d = [it for it in live if (now - it["_pub"]) <= timedelta(days=sc["hot_days"])]
-    for it in last_7d:
+    last_7d_open = [it for it in last_7d if _is_open(it)]
+    for it in last_7d_open:
         age_days = (now - it["_pub"]).total_seconds() / 86400.0
         it["hot_score"] = round(it["score"] * (sc["decay_base"] ** age_days), 1)
-    hot = dedup_topics(sorted(last_7d, key=lambda x: x["hot_score"], reverse=True), sc["hot_top"])
+    hot = dedup_topics(sorted(last_7d_open, key=lambda x: x["hot_score"], reverse=True), sc["hot_top"])
     timeline = sorted(last_7d, key=lambda x: x["_pub"], reverse=True)[:sc["timeline_max"]]
 
     # 趋势：对照上一轮已发布的榜单名次与热度（读旧 data/hot.json，写新文件之前）
@@ -4874,7 +4921,7 @@ def main():
                                       lang="en", rel_path=kind + ".html"))
 
         # --- 日报（每天一份存档）
-        last_24h = [it for it in live if (now - it["_pub"]) <= timedelta(hours=sc["daily_hours"])]
+        last_24h = [it for it in live if (now - it["_pub"]) <= timedelta(hours=sc["daily_hours"]) and _is_open(it)]
         daily = build_period("daily", last_24h, "过去 48 小时")
         save_json(os.path.join(data_dir, "daily.json"), daily)
         daily_data_dir = os.path.join(data_dir, "daily")
@@ -4891,7 +4938,7 @@ def main():
         print(f"en daily: {daily_en['date']}, {len(daily_en['items'])} items")
 
         # --- 周报（滚动 7 天精选；每周只存一份快照）
-        last_7d_sorted = sorted(last_7d, key=lambda x: x["score"], reverse=True)
+        last_7d_sorted = sorted([it for it in last_7d if _is_open(it)], key=lambda x: x["score"], reverse=True)
         weekly = build_period("weekly", last_7d_sorted, "过去 7 天")
         save_json(os.path.join(data_dir, "weekly.json"), weekly)
         weekly_data_dir = os.path.join(data_dir, "weekly")
@@ -4910,7 +4957,7 @@ def main():
         print(f"en weekly: {weekly_en['label']}, {len(weekly_en['items'])} items")
 
         # --- 月报（滚动 30 天精选；每月只存一份快照）
-        last_30d = [it for it in live if (now - it["_pub"]) <= timedelta(days=30)]
+        last_30d = [it for it in live if (now - it["_pub"]) <= timedelta(days=30) and _is_open(it)]
         monthly = build_period("monthly", last_30d, "过去 30 天")
         save_json(os.path.join(data_dir, "monthly.json"), monthly)
         monthly_data_dir = os.path.join(data_dir, "monthly")
