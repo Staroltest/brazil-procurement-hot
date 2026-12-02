@@ -5,8 +5,8 @@
  "date": "2026年12月02日",
  "date_iso": "2026-12-02",
  "issue": 15,
- "generated_at": "2026-12-01T22:12:07.513401+00:00",
- "summary": "过去 48 小时共收录 3816 条动态，精选 10 条（工程与基建 4 条、教育 1 条、物资与设备 2 条、医疗卫生 1 条、交通与车辆 1 条、综合服务 1 条）。头条：Tapira（PR）工程与基建采购 · 现场竞争性招标 · 12月16日截止 #6。",
+ "generated_at": "2026-12-02T00:23:44.605795+00:00",
+ "summary": "过去 48 小时共收录 4027 条动态，精选 10 条（工程与基建 4 条、教育 1 条、医疗卫生 1 条、交通与车辆 1 条、物资与设备 2 条、综合服务 1 条）。头条：Tapira（PR）工程与基建采购 · 现场竞争性招标 · 12月16日截止 #6。",
  "items": [
   {
    "id": "80e63b3750156f97101d34566537787aafd93839",
@@ -30,7 +30,7 @@
    "reason": "涉及concorrência与procurement · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 75.3,
+   "hot_score": 73.8,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -55,10 +55,10 @@
    "valor": 221200.35,
    "reason": "涉及pregão与registro de preços · 24 小时内发布",
    "is_new": false,
-   "trend": "down",
-   "hot_score": 81.2,
-   "prev_rank": 17,
-   "prev_hot_score": 81.6
+   "trend": "same",
+   "hot_score": 79.6,
+   "prev_rank": null,
+   "prev_hot_score": null
   },
   {
    "id": "53825f4f71ba6d4b56ff52fb4f58a8451c8078d6",
@@ -81,36 +81,10 @@
    "valor": 0.0,
    "reason": "涉及pregão与registro de preços · 24 小时内发布",
    "is_new": false,
-   "trend": "down",
-   "hot_score": 81.2,
-   "prev_rank": 18,
-   "prev_hot_score": 81.6
-  },
-  {
-   "id": "9c80bfe46901199a345cd19275d29de5f12bf6c0",
-   "title": "Ubaí (MG) Supplies & equipment procurement · in-person pregão (reverse auction) · closes Dec 1 #93",
-   "link": "https://pncp.gov.br/app/editais/18017459000163/2026/86",
-   "source": "PNCP",
-   "source_id": "pncp",
-   "published": "2026-12-01T11:12:10+00:00",
-   "zh_title": "Ubaí（MG）物资与设备采购 · 现场竞价 · 12月1日截止 #93",
-   "zh_oneliner": "Ubaí（MG）一公共机构以现场竞价方式采购物资、设备或耗材，估算金额约 R$ 7,265,308.20，提案截止时间为 12月1日 17:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
-   "category": "supplies",
-   "category_label": "物资与设备",
-   "tier": "T2",
-   "tags": [
-    "pregão",
-    "registro de preços",
-    "procurement"
-   ],
-   "score": 90,
-   "valor": 7265308.2,
-   "reason": "涉及pregão与registro de preços · 24 小时内发布",
-   "is_new": false,
    "trend": "same",
-   "hot_score": 81.3,
-   "prev_rank": 19,
-   "prev_hot_score": 81.6
+   "hot_score": 79.6,
+   "prev_rank": null,
+   "prev_hot_score": null
   },
   {
    "id": "b2ba2a1f2459777991d97d1fc4e9f979bc4783aa",
@@ -133,10 +107,10 @@
    "valor": 2674144.57,
    "reason": "涉及pregão与registro de preços · 24 小时内发布",
    "is_new": false,
-   "trend": "down",
-   "hot_score": 81.4,
-   "prev_rank": 15,
-   "prev_hot_score": 81.8
+   "trend": "same",
+   "hot_score": 79.8,
+   "prev_rank": 20,
+   "prev_hot_score": 79.9
   },
   {
    "id": "7ce5f4a48fe6fd3fa8746734ac982455b50ef03e",
@@ -160,9 +134,9 @@
    "reason": "涉及pregão与registro de preços · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 81.5,
-   "prev_rank": 16,
-   "prev_hot_score": 81.8
+   "hot_score": 79.8,
+   "prev_rank": 19,
+   "prev_hot_score": 80.0
   },
   {
    "id": "12d5b7303b3baf9d6a254b391281eb867e0b7f8c",
@@ -185,10 +159,10 @@
    "valor": 175220.0,
    "reason": "涉及pregão与registro de preços · 24 小时内发布",
    "is_new": false,
-   "trend": "same",
-   "hot_score": 81.6,
-   "prev_rank": 12,
-   "prev_hot_score": 81.9
+   "trend": "down",
+   "hot_score": 79.9,
+   "prev_rank": 14,
+   "prev_hot_score": 80.1
   },
   {
    "id": "7c83d85fc576d67f4d2f74f1d4a72a84b5c990f1",
@@ -211,10 +185,10 @@
    "valor": 493000.0,
    "reason": "涉及pregão与registro de preços · 24 小时内发布",
    "is_new": false,
-   "trend": "same",
-   "hot_score": 81.6,
-   "prev_rank": 13,
-   "prev_hot_score": 81.9
+   "trend": "down",
+   "hot_score": 79.9,
+   "prev_rank": 15,
+   "prev_hot_score": 80.1
   },
   {
    "id": "263ab1ee7d25c9b7f5478af0bead3f21ba052dcf",
@@ -237,10 +211,10 @@
    "valor": 5979588.02,
    "reason": "涉及pregão与registro de preços · 24 小时内发布",
    "is_new": false,
-   "trend": "same",
-   "hot_score": 81.6,
-   "prev_rank": 14,
-   "prev_hot_score": 81.9
+   "trend": "down",
+   "hot_score": 79.9,
+   "prev_rank": 16,
+   "prev_hot_score": 80.1
   },
   {
    "id": "37b4541028a98c93abd8cb4d09136c942b033126",
@@ -263,10 +237,36 @@
    "valor": 93500.0,
    "reason": "涉及pregão与registro de preços · 24 小时内发布",
    "is_new": false,
-   "trend": "down",
-   "hot_score": 81.6,
-   "prev_rank": 9,
-   "prev_hot_score": 82.0
+   "trend": "up",
+   "hot_score": 80.0,
+   "prev_rank": 17,
+   "prev_hot_score": 80.1
+  },
+  {
+   "id": "5f5cd92febd6ee10a482ebe91be8457690b354d9",
+   "title": "Itararé (SP) Supplies & equipment procurement · electronic pregão (reverse auction) · closes Dec 16 #76",
+   "link": "https://pncp.gov.br/app/editais/46634390000152/2026/367",
+   "source": "PNCP",
+   "source_id": "pncp",
+   "published": "2026-12-01T11:47:22+00:00",
+   "zh_title": "Itararé（SP）物资与设备采购 · 电子竞价 · 12月16日截止 #76",
+   "zh_oneliner": "Itararé（SP）一公共机构以电子竞价方式采购物资、设备或耗材，估算金额约 R$ 121,434.91，提案截止时间为 12月16日 08:30（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+   "category": "supplies",
+   "category_label": "物资与设备",
+   "tier": "T2",
+   "tags": [
+    "pregão",
+    "registro de preços",
+    "procurement"
+   ],
+   "score": 90,
+   "valor": 121434.91,
+   "reason": "涉及pregão与registro de preços · 24 小时内发布",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 80.0,
+   "prev_rank": 13,
+   "prev_hot_score": 80.2
   }
  ]
 }
