@@ -4376,7 +4376,10 @@ def main():
     for it in last_7d_open:
         age_days = (now - it["_pub"]).total_seconds() / 86400.0
         it["hot_score"] = round(it["score"] * (sc["decay_base"] ** age_days), 1)
-    hot = dedup_topics(sorted(last_7d_open, key=lambda x: x["hot_score"], reverse=True), sc["hot_top"])
+    # 热点 20 同样限同一城市条数（2026-12-03 把关：此前 hot 未传
+    # per_municipality_cap，Registro（SP）4 份近乎相同的食品小额合同
+    # 占了 4/20 个热点位；日报精选早已传该上限）。
+    hot = dedup_topics(sorted(last_7d_open, key=lambda x: x["hot_score"], reverse=True), sc["hot_top"], sc.get("per_municipality_cap"))
     timeline = sorted(last_7d, key=lambda x: x["_pub"], reverse=True)[:sc["timeline_max"]]
 
     # 趋势：对照上一轮已发布的榜单名次与热度（读旧 data/hot.json，写新文件之前）
