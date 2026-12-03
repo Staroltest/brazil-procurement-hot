@@ -10,7 +10,7 @@
 
 本站是多页结构：首页/热点/日报/周报/月报/收藏/我的/关于/条款/隐私/更新日志/主题页 + 每条一个详情页 items/<id>.html + feed.xml/sitemap.xml/robots.txt，另有同构英文树 en/。推送必须覆盖整个站。
 
-数据源（唯一）：PNCP 公开查询 API，免 key。抓取脚本 tools/pncp_fetch.py 做两个切片——A：contratacoes/proposta，提案截止日在巴西利亚今天起 14 天内、按截止升序取前 6 页（即将截止）；B：contratacoes/publicacao，按招标方式（6,4,8,9,12,7,5,14）逐个查最近 3 天发布、每方式取最后一页（最新发布）。合并写入本机 data/store.json（本地专用，永不推送）与 data/zh_draft.json。
+数据源（唯一）：PNCP 公开查询 API，免 key。抓取脚本 tools/pncp_fetch.py 做两个切片——A：contratacoes/proposta，提案截止日在巴西利亚今天起 14 天内、按截止升序取前 6 页（即将截止）；B：contratacoes/publicacao，按招标方式（6,4,8,9,12,7,5,14）逐个查最近 3 天发布、每方式取最后两页（最新发布；2026-12-03 起由一页改两页，防整点批量发布把早一批挤出末页整批漏掉）。合并写入本机 data/store.json（本地专用，永不推送）与 data/zh_draft.json。
 
 版权规则（全站铁律，比一般 HOT 站更严）：PNCP 的 objetoCompra 原文只许留在本机 data/store.json 里作分类与核对，绝不出现在任何公开文件（页面、data/*.json、feed、llms.txt）里。公开标题由抓取脚本按事实字段原创生成（城市+州、类别、采购方式、截止日、公告号），一句话简介是基于城市/方式/类别/估算金额/截止时间的自写解读，中英各一份；不照抄官方原文，不转载正文或摘要，不用任何源站图片。每条都附 PNCP 官方详情页链接。
 
