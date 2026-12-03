@@ -607,8 +607,10 @@ def main():
         process(rows)
         page += 1
 
-    # 切片 B：刚刚发布（publicacao，按招标方式逐个查最近 3 天，取最后一页=最新一批）
+    # 切片 B：刚刚发布（publicacao，按招标方式逐个查最近 3 天，取最后两页）
     # publicacao 必须带 codigoModalidadeContratacao；结果按发布日升序，末页最新。
+    # 取两页与 C/D/E 对齐：只取末页时，整点批量发布（一分钟几十条）会把
+    # 同一方式的早一批挤出末页而整批漏掉（2026-12-01 方式 5 实测漏约 65 条）。
     pub_ini = (today_brt - timedelta(days=2)).strftime("%Y%m%d")
     for mod in (6, 4, 8, 9, 12, 7, 5, 14):
         base = ("https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?"
@@ -619,8 +621,10 @@ def main():
         try:
             first = fetch_json(base + "&pagina=1")
             tp = first.get("totalPaginas") or 1
-            resp = first if tp == 1 else fetch_json(base + f"&pagina={tp}")
-            rows = resp.get("data") or []
+            rows = []
+            for pg in {tp, max(1, tp - 1)}:
+                resp = first if pg == 1 else fetch_json(base + f"&pagina={pg}")
+                rows.extend(resp.get("data") or [])
             rows = [r for r in rows if not past_deadline(r, today_brt)]
             process(rows)
             print(f"pncp pub mod {mod}: {len(rows)} newest (of "
