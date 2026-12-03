@@ -100,7 +100,10 @@ CAT_RULES = [
                    "transporte", "frota", "retroescavadeira", "trator", "máquina",
                    "maquina", "combustível", "combustivel", "pneu", "locação de veículos",
                    "locacao de veiculos", "transporte escolar já", "motoniveladora"]),
-    ("food", ["aliment", "merenda", "gêneros alimentícios", "generos alimenticios",
+    ("food", ["aliment", "alim",  # "alim"：PNCP 常用缩写 "GENEROS ALIM."（食品），
+              # 不含 "aliment" 会漏判、再被 services 的 "limpeza" 截走
+              # （2026-12-04 发现 26 条食品价格登记合同错标综合服务）
+              "merenda", "gêneros alimentícios", "generos alimenticios",
               "refeição", "refeicao", "restaurante", "cozinha", "hortifruti",
               "carne", "leite", "cesta básica", "cesta basica", "lanche"]),
     ("tech", ["informática", "informatica", "tecnologia da informação", "software",
