@@ -195112,5 +195112,581 @@
   "zh_oneliner": "Recife（PE）一公共机构已就物资、设备或耗材签订合同，供应商为 amanda lidia soares leite querido，合同金额约 R$ 21,168，签约于 2026年12月2日，有效期至 2027年3月1日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
   "en_title": "Recife (PE) Supplies & equipment procurement · signed contract #CT00048/2026-SEAP-130201",
   "en_oneliner": "A public buyer in Recife (PE) has signed a contract for supplies, equipment or consumables, awarded to amanda lidia soares leite querido, with a contract value of about R$ 21,168; signed Dec 2, 2026, in force until Mar 1, 2027. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/editais/00394536000139/2026/280": {
+  "zh_title": "Belém（PA）物资与设备采购 · 电子竞价 · 12月16日截止 #1",
+  "zh_oneliner": "Belém（PA）一公共机构以电子竞价方式采购物资、设备或耗材，估算金额约 R$ 306,218.75，提案截止时间为 12月16日 10:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Belém (PA) Supplies & equipment procurement · electronic pregão (reverse auction) · closes Dec 16 #1",
+  "en_oneliner": "A public buyer in Belém (PA) is procuring supplies, equipment or consumables through electronic pregão (reverse auction), with an estimated value of about R$ 306,218.75; proposals close Dec 16, 10:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00394429000100/2027/55": {
+  "zh_title": "Florianópolis（SC）医疗卫生采购 · 电子竞价 · 12月18日截止 #40",
+  "zh_oneliner": "Florianópolis（SC）一公共机构以电子竞价方式采购医疗卫生方面的物资或服务，估算金额约 R$ 132,167.40，提案截止时间为 12月18日 09:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Florianópolis (SC) Health & medical procurement · electronic pregão (reverse auction) · closes Dec 18 #40",
+  "en_oneliner": "A public buyer in Florianópolis (SC) is procuring healthcare goods or services through electronic pregão (reverse auction), with an estimated value of about R$ 132,167.40; proposals close Dec 18, 09:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/15126437000305/2026/5013": {
+  "zh_title": "Campo Grande（MS）医疗卫生采购 · 电子竞价 · 1月12日截止 #88",
+  "zh_oneliner": "Campo Grande（MS）一公共机构以电子竞价方式采购医疗卫生方面的物资或服务，提案截止时间为 1月12日 09:15（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Campo Grande (MS) Health & medical procurement · electronic pregão (reverse auction) · closes Jan 12 #88",
+  "en_oneliner": "A public buyer in Campo Grande (MS) is procuring healthcare goods or services through electronic pregão (reverse auction); proposals close Jan 12, 09:15 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00394452000103/2026/25813": {
+  "zh_title": "Barueri（SP）综合服务采购 · 电子竞价 · 12月16日截止 #8",
+  "zh_oneliner": "Barueri（SP）一公共机构以电子竞价方式采购专业服务或外包服务，估算金额约 R$ 16,448,180.55，提案截止时间为 12月16日 10:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Barueri (SP) Services procurement · electronic pregão (reverse auction) · closes Dec 16 #8",
+  "en_oneliner": "A public buyer in Barueri (SP) is procuring professional or outsourced services through electronic pregão (reverse auction), with an estimated value of about R$ 16,448,180.55; proposals close Dec 16, 10:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/06015041000138/2026/83": {
+  "zh_title": "Maceió（AL）信息技术采购 · 电子竞价 · 12月18日截止 #139",
+  "zh_oneliner": "Maceió（AL）一公共机构以电子竞价方式采购信息技术设备、系统或服务，估算金额约 R$ 21,247，提案截止时间为 12月18日 09:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Maceió (AL) IT procurement · electronic pregão (reverse auction) · closes Dec 18 #139",
+  "en_oneliner": "A public buyer in Maceió (AL) is procuring IT equipment, systems or services through electronic pregão (reverse auction), with an estimated value of about R$ 21,247; proposals close Dec 18, 09:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00394452000103/2026/25814": {
+  "zh_title": "Bagé（RS）医疗卫生采购 · 电子竞价 · 12月17日截止 #102",
+  "zh_oneliner": "Bagé（RS）一公共机构以电子竞价方式采购医疗卫生方面的物资或服务，估算金额约 R$ 1,616,609.71，提案截止时间为 12月17日 08:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Bagé (RS) Health & medical procurement · electronic pregão (reverse auction) · closes Dec 17 #102",
+  "en_oneliner": "A public buyer in Bagé (RS) is procuring healthcare goods or services through electronic pregão (reverse auction), with an estimated value of about R$ 1,616,609.71; proposals close Dec 17, 08:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00394411000109/2026/228": {
+  "zh_title": "Brasília（DF）物资与设备采购 · 电子竞价 · 12月16日截止 #62",
+  "zh_oneliner": "Brasília（DF）一公共机构以电子竞价方式采购物资、设备或耗材，估算金额约 R$ 332,625.87，提案截止时间为 12月16日 09:30（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Brasília (DF) Supplies & equipment procurement · electronic pregão (reverse auction) · closes Dec 16 #62",
+  "en_oneliner": "A public buyer in Brasília (DF) is procuring supplies, equipment or consumables through electronic pregão (reverse auction), with an estimated value of about R$ 332,625.87; proposals close Dec 16, 09:30 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00509968000148/2026/4297": {
+  "zh_title": "Campinas（SP）工程与基建采购 · 电子竞价 · 12月22日截止 #259",
+  "zh_oneliner": "Campinas（SP）一公共机构以电子竞价方式采购工程、维修或基础设施方面的服务或物资，估算金额约 R$ 1,632,821.66，提案截止时间为 12月22日 14:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Campinas (SP) Works & infrastructure procurement · electronic pregão (reverse auction) · closes Dec 22 #259",
+  "en_oneliner": "A public buyer in Campinas (SP) is procuring works, repairs or infrastructure services through electronic pregão (reverse auction), with an estimated value of about R$ 1,632,821.66; proposals close Dec 22, 14:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/15126437000305/2026/5014": {
+  "zh_title": "Manaus（AM）物资与设备采购 · 电子竞价 · 12月17日截止 #43",
+  "zh_oneliner": "Manaus（AM）一公共机构以电子竞价方式采购物资、设备或耗材，提案截止时间为 12月17日 10:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Manaus (AM) Supplies & equipment procurement · electronic pregão (reverse auction) · closes Dec 17 #43",
+  "en_oneliner": "A public buyer in Manaus (AM) is procuring supplies, equipment or consumables through electronic pregão (reverse auction); proposals close Dec 17, 10:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/06517387000134/2026/54": {
+  "zh_title": "Teresina（PI）教育采购 · 电子竞价 · 12月17日截止 #30",
+  "zh_oneliner": "Teresina（PI）一公共机构以电子竞价方式采购教育方面的物资或服务，估算金额约 R$ 996,289，提案截止时间为 12月17日 08:30（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Teresina (PI) Education procurement · electronic pregão (reverse auction) · closes Dec 17 #30",
+  "en_oneliner": "A public buyer in Teresina (PI) is procuring education-related goods or services through electronic pregão (reverse auction), with an estimated value of about R$ 996,289; proposals close Dec 17, 08:30 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00509018000113/2026/2677": {
+  "zh_title": "Vitória（ES）物资与设备采购 · 电子竞价 · 12月29日截止 #88",
+  "zh_oneliner": "Vitória（ES）一公共机构以电子竞价方式采购物资、设备或耗材，估算金额约 R$ 1,755.05，提案截止时间为 12月29日 14:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Vitória (ES) Supplies & equipment procurement · electronic pregão (reverse auction) · closes Dec 29 #88",
+  "en_oneliner": "A public buyer in Vitória (ES) is procuring supplies, equipment or consumables through electronic pregão (reverse auction), with an estimated value of about R$ 1,755.05; proposals close Dec 29, 14:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00394544000185/2026/2678": {
+  "zh_title": "Rio de Janeiro（RJ）医疗卫生采购 · 电子竞价 · 12月10日截止 #969",
+  "zh_oneliner": "Rio de Janeiro（RJ）一公共机构以电子竞价方式采购医疗卫生方面的物资或服务，估算金额约 R$ 402,586.74，提案截止时间为 12月10日 09:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Rio de Janeiro (RJ) Health & medical procurement · electronic pregão (reverse auction) · closes Dec 10 #969",
+  "en_oneliner": "A public buyer in Rio de Janeiro (RJ) is procuring healthcare goods or services through electronic pregão (reverse auction), with an estimated value of about R$ 402,586.74; proposals close Dec 10, 09:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/02270669000129/2026/120": {
+  "zh_title": "Brasília（DF）信息技术采购 · 电子竞价 · 12月18日截止 #179",
+  "zh_oneliner": "Brasília（DF）一公共机构以电子竞价方式采购信息技术设备、系统或服务，估算金额约 R$ 79,677.92，提案截止时间为 12月18日 10:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Brasília (DF) IT procurement · electronic pregão (reverse auction) · closes Dec 18 #179",
+  "en_oneliner": "A public buyer in Brasília (DF) is procuring IT equipment, systems or services through electronic pregão (reverse auction), with an estimated value of about R$ 79,677.92; proposals close Dec 18, 10:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00396895000125/2026/554": {
+  "zh_title": "Belém（PA）医疗卫生采购 · 电子竞价 · 12月16日截止 #10",
+  "zh_oneliner": "Belém（PA）一公共机构以电子竞价方式采购医疗卫生方面的物资或服务，估算金额约 R$ 404,825.08，提案截止时间为 12月16日 09:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Belém (PA) Health & medical procurement · electronic pregão (reverse auction) · closes Dec 16 #10",
+  "en_oneliner": "A public buyer in Belém (PA) is procuring healthcare goods or services through electronic pregão (reverse auction), with an estimated value of about R$ 404,825.08; proposals close Dec 16, 09:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/10791831000182/2025/71": {
+  "zh_title": "Brasília（DF）工程与基建采购 · 电子竞价 · 12月18日截止 #36",
+  "zh_oneliner": "Brasília（DF）一公共机构以电子竞价方式采购工程、维修或基础设施方面的服务或物资，估算金额约 R$ 450,390.74，提案截止时间为 12月18日 10:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Brasília (DF) Works & infrastructure procurement · electronic pregão (reverse auction) · closes Dec 18 #36",
+  "en_oneliner": "A public buyer in Brasília (DF) is procuring works, repairs or infrastructure services through electronic pregão (reverse auction), with an estimated value of about R$ 450,390.74; proposals close Dec 18, 10:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/03659166002156/2026/211": {
+  "zh_title": "Fortaleza（CE）工程与基建采购 · 电子竞价 · 12月21日截止 #64",
+  "zh_oneliner": "Fortaleza（CE）一公共机构以电子竞价方式采购工程、维修或基础设施方面的服务或物资，估算金额约 R$ 224,489.60，提案截止时间为 12月21日 09:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Fortaleza (CE) Works & infrastructure procurement · electronic pregão (reverse auction) · closes Dec 21 #64",
+  "en_oneliner": "A public buyer in Fortaleza (CE) is procuring works, repairs or infrastructure services through electronic pregão (reverse auction), with an estimated value of about R$ 224,489.60; proposals close Dec 21, 09:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/26461699000180/2026/429": {
+  "zh_title": "Palmas（TO）物资与设备采购 · 电子竞价 · 12月29日截止 #17",
+  "zh_oneliner": "Palmas（TO）一公共机构以电子竞价方式采购物资、设备或耗材，估算金额约 R$ 647,100,000，提案截止时间为 12月29日 10:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Palmas (TO) Supplies & equipment procurement · electronic pregão (reverse auction) · closes Dec 29 #17",
+  "en_oneliner": "A public buyer in Palmas (TO) is procuring supplies, equipment or consumables through electronic pregão (reverse auction), with an estimated value of about R$ 647,100,000; proposals close Dec 29, 10:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00489828000155/2026/834": {
+  "zh_title": "Florianópolis（SC）工程与基建采购 · 电子竞价 · 12月21日截止 #80",
+  "zh_oneliner": "Florianópolis（SC）一公共机构以电子竞价方式采购工程、维修或基础设施方面的服务或物资，估算金额约 R$ 305,442.16，提案截止时间为 12月21日 09:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Florianópolis (SC) Works & infrastructure procurement · electronic pregão (reverse auction) · closes Dec 21 #80",
+  "en_oneliner": "A public buyer in Florianópolis (SC) is procuring works, repairs or infrastructure services through electronic pregão (reverse auction), with an estimated value of about R$ 305,442.16; proposals close Dec 21, 09:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00394544000185/2026/2679": {
+  "zh_title": "Altamira（PA）物资与设备采购 · 电子竞价 · 12月21日截止 #17",
+  "zh_oneliner": "Altamira（PA）一公共机构以电子竞价方式采购物资、设备或耗材，估算金额约 R$ 80,844.80，提案截止时间为 12月21日 09:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Altamira (PA) Supplies & equipment procurement · electronic pregão (reverse auction) · closes Dec 21 #17",
+  "en_oneliner": "A public buyer in Altamira (PA) is procuring supplies, equipment or consumables through electronic pregão (reverse auction), with an estimated value of about R$ 80,844.80; proposals close Dec 21, 09:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00394452000103/2026/25815": {
+  "zh_title": "Rio de Janeiro（RJ）物资与设备采购 · 电子竞价 · 12月16日截止 #70",
+  "zh_oneliner": "Rio de Janeiro（RJ）一公共机构以电子竞价方式采购物资、设备或耗材，估算金额约 R$ 999,938.60，提案截止时间为 12月16日 10:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Rio de Janeiro (RJ) Supplies & equipment procurement · electronic pregão (reverse auction) · closes Dec 16 #70",
+  "en_oneliner": "A public buyer in Rio de Janeiro (RJ) is procuring supplies, equipment or consumables through electronic pregão (reverse auction), with an estimated value of about R$ 999,938.60; proposals close Dec 16, 10:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00531640000128/2026/150": {
+  "zh_title": "Brasília（DF）综合服务采购 · 电子竞价 · 12月22日截止 #132",
+  "zh_oneliner": "Brasília（DF）一公共机构以电子竞价方式采购专业服务或外包服务，估算金额约 R$ 764,685，提案截止时间为 12月22日 09:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Brasília (DF) Services procurement · electronic pregão (reverse auction) · closes Dec 22 #132",
+  "en_oneliner": "A public buyer in Brasília (DF) is procuring professional or outsourced services through electronic pregão (reverse auction), with an estimated value of about R$ 764,685; proposals close Dec 22, 09:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00394452000103/2027/1225": {
+  "zh_title": "Guajará-Mirim（RO）工程与基建采购 · 电子竞价 · 12月16日截止 #20",
+  "zh_oneliner": "Guajará-Mirim（RO）一公共机构以电子竞价方式采购工程、维修或基础设施方面的服务或物资，估算金额约 R$ 1,000,000，提案截止时间为 12月16日 10:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Guajará-Mirim (RO) Works & infrastructure procurement · electronic pregão (reverse auction) · closes Dec 16 #20",
+  "en_oneliner": "A public buyer in Guajará-Mirim (RO) is procuring works, repairs or infrastructure services through electronic pregão (reverse auction), with an estimated value of about R$ 1,000,000; proposals close Dec 16, 10:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00394452000103/2026/25816": {
+  "zh_title": "João Pessoa（PB）物资与设备采购 · 电子竞价 · 12月16日截止 #11",
+  "zh_oneliner": "João Pessoa（PB）一公共机构以电子竞价方式采购物资、设备或耗材，估算金额约 R$ 3,016,243.38，提案截止时间为 12月16日 10:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "João Pessoa (PB) Supplies & equipment procurement · electronic pregão (reverse auction) · closes Dec 16 #11",
+  "en_oneliner": "A public buyer in João Pessoa (PB) is procuring supplies, equipment or consumables through electronic pregão (reverse auction), with an estimated value of about R$ 3,016,243.38; proposals close Dec 16, 10:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/10723648000140/2026/174": {
+  "zh_title": "Juiz de Fora（MG）综合服务采购 · 电子竞价 · 12月18日截止 #390",
+  "zh_oneliner": "Juiz de Fora（MG）一公共机构以电子竞价方式采购专业服务或外包服务，估算金额约 R$ 2,144,704，提案截止时间为 12月18日 09:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Juiz de Fora (MG) Services procurement · electronic pregão (reverse auction) · closes Dec 18 #390",
+  "en_oneliner": "A public buyer in Juiz de Fora (MG) is procuring professional or outsourced services through electronic pregão (reverse auction), with an estimated value of about R$ 2,144,704; proposals close Dec 18, 09:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00394452000103/2026/25817": {
+  "zh_title": "Sant'Ana do Livramento（RS）综合服务采购 · 电子竞价 · 12月18日截止 #79",
+  "zh_oneliner": "Sant'Ana do Livramento（RS）一公共机构以电子竞价方式采购专业服务或外包服务，估算金额约 R$ 4,520.54，提案截止时间为 12月18日 09:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Sant'Ana do Livramento (RS) Services procurement · electronic pregão (reverse auction) · closes Dec 18 #79",
+  "en_oneliner": "A public buyer in Sant'Ana do Livramento (RS) is procuring professional or outsourced services through electronic pregão (reverse auction), with an estimated value of about R$ 4,520.54; proposals close Dec 18, 09:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00394452000103/2026/25818": {
+  "zh_title": "Brasília（DF）综合服务采购 · 电子竞价 · 12月21日截止 #77",
+  "zh_oneliner": "Brasília（DF）一公共机构以电子竞价方式采购专业服务或外包服务，估算金额约 R$ 533,730.60，提案截止时间为 12月21日 09:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Brasília (DF) Services procurement · electronic pregão (reverse auction) · closes Dec 21 #77",
+  "en_oneliner": "A public buyer in Brasília (DF) is procuring professional or outsourced services through electronic pregão (reverse auction), with an estimated value of about R$ 533,730.60; proposals close Dec 21, 09:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00508903000188/2026/2385": {
+  "zh_title": "Recife（PE）工程与基建采购 · 电子竞价 · 12月23日截止 #125",
+  "zh_oneliner": "Recife（PE）一公共机构以电子竞价方式采购工程、维修或基础设施方面的服务或物资，估算金额约 R$ 3,248,254.74，提案截止时间为 12月23日 09:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Recife (PE) Works & infrastructure procurement · electronic pregão (reverse auction) · closes Dec 23 #125",
+  "en_oneliner": "A public buyer in Recife (PE) is procuring works, repairs or infrastructure services through electronic pregão (reverse auction), with an estimated value of about R$ 3,248,254.74; proposals close Dec 23, 09:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00394502000144/2026/18153": {
+  "zh_title": "Rio de Janeiro（RJ）食品与餐饮采购 · 电子竞价 · 12月16日截止 #155",
+  "zh_oneliner": "Rio de Janeiro（RJ）一公共机构以电子竞价方式采购食品、餐饮或相关物资，估算金额约 R$ 1,312,588.65，提案截止时间为 12月16日 09:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Rio de Janeiro (RJ) Food & catering procurement · electronic pregão (reverse auction) · closes Dec 16 #155",
+  "en_oneliner": "A public buyer in Rio de Janeiro (RJ) is procuring food, catering or related supplies through electronic pregão (reverse auction), with an estimated value of about R$ 1,312,588.65; proposals close Dec 16, 09:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00394452000103/2026/25819": {
+  "zh_title": "Barueri（SP）物资与设备采购 · 电子竞价 · 12月16日截止 #245",
+  "zh_oneliner": "Barueri（SP）一公共机构以电子竞价方式采购物资、设备或耗材，估算金额约 R$ 880,000，提案截止时间为 12月16日 10:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Barueri (SP) Supplies & equipment procurement · electronic pregão (reverse auction) · closes Dec 16 #245",
+  "en_oneliner": "A public buyer in Barueri (SP) is procuring supplies, equipment or consumables through electronic pregão (reverse auction), with an estimated value of about R$ 880,000; proposals close Dec 16, 10:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00394544000185/2026/2681": {
+  "zh_title": "Rio de Janeiro（RJ）医疗卫生采购 · 电子竞价 · 12月11日截止 #369",
+  "zh_oneliner": "Rio de Janeiro（RJ）一公共机构以电子竞价方式采购医疗卫生方面的物资或服务，估算金额约 R$ 92,145.63，提案截止时间为 12月11日 10:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Rio de Janeiro (RJ) Health & medical procurement · electronic pregão (reverse auction) · closes Dec 11 #369",
+  "en_oneliner": "A public buyer in Rio de Janeiro (RJ) is procuring healthcare goods or services through electronic pregão (reverse auction), with an estimated value of about R$ 92,145.63; proposals close Dec 11, 10:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00394452000103/2026/25820": {
+  "zh_title": "Boa Vista（RR）工程与基建采购 · 电子竞价 · 12月17日截止 #47",
+  "zh_oneliner": "Boa Vista（RR）一公共机构以电子竞价方式采购工程、维修或基础设施方面的服务或物资，估算金额约 R$ 34,804,822.71，提案截止时间为 12月17日 10:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Boa Vista (RR) Works & infrastructure procurement · electronic pregão (reverse auction) · closes Dec 17 #47",
+  "en_oneliner": "A public buyer in Boa Vista (RR) is procuring works, repairs or infrastructure services through electronic pregão (reverse auction), with an estimated value of about R$ 34,804,822.71; proposals close Dec 17, 10:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00394544000185/2026/2682": {
+  "zh_title": "Ananindeua（PA）医疗卫生采购 · 电子竞价 · 12月16日截止 #64",
+  "zh_oneliner": "Ananindeua（PA）一公共机构以电子竞价方式采购医疗卫生方面的物资或服务，估算金额约 R$ 751,476.57，提案截止时间为 12月16日 14:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Ananindeua (PA) Health & medical procurement · electronic pregão (reverse auction) · closes Dec 16 #64",
+  "en_oneliner": "A public buyer in Ananindeua (PA) is procuring healthcare goods or services through electronic pregão (reverse auction), with an estimated value of about R$ 751,476.57; proposals close Dec 16, 14:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/10882594000165/2026/801": {
+  "zh_title": "São Paulo（SP）工程与基建采购 · 电子竞争性招标 · 12月18日截止 #343",
+  "zh_oneliner": "São Paulo（SP）一公共机构以电子竞争性招标方式采购工程、维修或基础设施方面的服务或物资，估算金额约 R$ 17,104,563.20，提案截止时间为 12月18日 09:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "São Paulo (SP) Works & infrastructure procurement · electronic competitive bidding (concorrência) · closes Dec 18 #343",
+  "en_oneliner": "A public buyer in São Paulo (SP) is procuring works, repairs or infrastructure services through electronic competitive bidding (concorrência), with an estimated value of about R$ 17,104,563.20; proposals close Dec 18, 09:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/92969856000198/2026/377": {
+  "zh_title": "Porto Alegre（RS）教育采购 · 电子竞争性招标 · 1月14日截止 #267",
+  "zh_oneliner": "Porto Alegre（RS）一公共机构以电子竞争性招标方式采购教育方面的物资或服务，估算金额约 R$ 24,334,902.33，提案截止时间为 1月14日 09:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Porto Alegre (RS) Education procurement · electronic competitive bidding (concorrência) · closes Jan 14 #267",
+  "en_oneliner": "A public buyer in Porto Alegre (RS) is procuring education-related goods or services through electronic competitive bidding (concorrência), with an estimated value of about R$ 24,334,902.33; proposals close Jan 14, 09:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/34023077000107/2026/118": {
+  "zh_title": "Rio de Janeiro（RJ）综合服务采购 · 电子竞争性招标 · 12月21日截止 #266",
+  "zh_oneliner": "Rio de Janeiro（RJ）一公共机构以电子竞争性招标方式采购专业服务或外包服务，估算金额约 R$ 6,383,062.31，提案截止时间为 12月21日 11:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Rio de Janeiro (RJ) Services procurement · electronic competitive bidding (concorrência) · closes Dec 21 #266",
+  "en_oneliner": "A public buyer in Rio de Janeiro (RJ) is procuring professional or outsourced services through electronic competitive bidding (concorrência), with an estimated value of about R$ 6,383,062.31; proposals close Dec 21, 11:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00394544000185/2026/2677": {
+  "zh_title": "Rio Branco（AC）医疗卫生采购 · 电子竞争性招标 · 12月22日截止 #112",
+  "zh_oneliner": "Rio Branco（AC）一公共机构以电子竞争性招标方式采购医疗卫生方面的物资或服务，估算金额约 R$ 1,806,272.71，提案截止时间为 12月22日 10:30（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Rio Branco (AC) Health & medical procurement · electronic competitive bidding (concorrência) · closes Dec 22 #112",
+  "en_oneliner": "A public buyer in Rio Branco (AC) is procuring healthcare goods or services through electronic competitive bidding (concorrência), with an estimated value of about R$ 1,806,272.71; proposals close Dec 22, 10:30 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00394494000136/2026/1473": {
+  "zh_title": "Boa Vista（RR）工程与基建采购 · 电子竞争性招标 · 12月18日截止 #68",
+  "zh_oneliner": "Boa Vista（RR）一公共机构以电子竞争性招标方式采购工程、维修或基础设施方面的服务或物资，估算金额约 R$ 510,153.82，提案截止时间为 12月18日 09:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Boa Vista (RR) Works & infrastructure procurement · electronic competitive bidding (concorrência) · closes Dec 18 #68",
+  "en_oneliner": "A public buyer in Boa Vista (RR) is procuring works, repairs or infrastructure services through electronic competitive bidding (concorrência), with an estimated value of about R$ 510,153.82; proposals close Dec 18, 09:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00394544000185/2026/2680": {
+  "zh_title": "Belém（PA）工程与基建采购 · 电子竞争性招标 · 12月18日截止 #99",
+  "zh_oneliner": "Belém（PA）一公共机构以电子竞争性招标方式采购工程、维修或基础设施方面的服务或物资，估算金额约 R$ 1,065,225.21，提案截止时间为 12月18日 10:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Belém (PA) Works & infrastructure procurement · electronic competitive bidding (concorrência) · closes Dec 18 #99",
+  "en_oneliner": "A public buyer in Belém (PA) is procuring works, repairs or infrastructure services through electronic competitive bidding (concorrência), with an estimated value of about R$ 1,065,225.21; proposals close Dec 18, 10:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/18301051000119/2026/104": {
+  "zh_title": "Perdigão（MG）教育采购 · 不经招标直接采购 #PRI 25",
+  "zh_oneliner": "Perdigão（MG）一公共机构以不经招标直接采购方式采购教育方面的物资或服务，估算金额约 R$ 24,600，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Perdigão (MG) Education procurement · direct award (inexigibilidade) #PRI 25",
+  "en_oneliner": "A public buyer in Perdigão (MG) is procuring education-related goods or services through direct award (inexigibilidade), with an estimated value of about R$ 24,600, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00394478000143/2026/6": {
+  "zh_title": "Brasília（DF）综合服务采购 · 现场竞争性招标 · 1月27日截止 #71",
+  "zh_oneliner": "Brasília（DF）一公共机构以现场竞争性招标方式采购专业服务或外包服务，估算金额约 R$ 5,057,911.88，提案截止时间为 1月27日 10:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Brasília (DF) Services procurement · in-person competitive bidding (concorrência) · closes Jan 27 #71",
+  "en_oneliner": "A public buyer in Brasília (DF) is procuring professional or outsourced services through in-person competitive bidding (concorrência), with an estimated value of about R$ 5,057,911.88; proposals close Jan 27, 10:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/contratos/87612826000190/2026/68": {
+  "zh_title": "Independência（RS）工程与基建采购 · 合同已签 #97",
+  "zh_oneliner": "Independência（RS）一公共机构已就工程、维修或基础设施方面的服务或物资签订合同，供应商为 Sao Jose Construtora LTDA，合同金额约 R$ 119,000，签约于 2026年12月3日，有效期至 2027年12月31日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "Independência (RS) Works & infrastructure procurement · signed contract #97",
+  "en_oneliner": "A public buyer in Independência (RS) has signed a contract for works, repairs or infrastructure services, awarded to Sao Jose Construtora LTDA, with a contract value of about R$ 119,000; signed Dec 3, 2026, in force until Dec 31, 2027. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/87612982000150/2026/83": {
+  "zh_title": "Roque Gonzales（RS）物资与设备采购 · 合同已签 #113",
+  "zh_oneliner": "Roque Gonzales（RS）一公共机构已就物资、设备或耗材签订合同，供应商为 Mauri Thiele Ferragem LTDA，合同金额约 R$ 33,500，签约于 2026年12月3日，有效期至 2027年1月2日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "Roque Gonzales (RS) Supplies & equipment procurement · signed contract #113",
+  "en_oneliner": "A public buyer in Roque Gonzales (RS) has signed a contract for supplies, equipment or consumables, awarded to Mauri Thiele Ferragem LTDA, with a contract value of about R$ 33,500; signed Dec 3, 2026, in force until Jan 2, 2027. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/88496468000160/2026/59": {
+  "zh_title": "Santa Bárbara do Sul（RS）物资与设备采购 · 合同已签 #142",
+  "zh_oneliner": "Santa Bárbara do Sul（RS）一公共机构已就物资、设备或耗材签订合同，供应商为 Abase Sistemas e Solucoes LTDA，合同金额约 R$ 491,380，签约于 2026年11月27日，有效期至 2027年12月8日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "Santa Bárbara do Sul (RS) Supplies & equipment procurement · signed contract #142",
+  "en_oneliner": "A public buyer in Santa Bárbara do Sul (RS) has signed a contract for supplies, equipment or consumables, awarded to Abase Sistemas e Solucoes LTDA, with a contract value of about R$ 491,380; signed Nov 27, 2026, in force until Dec 8, 2027. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/88496468000160/2024/42": {
+  "zh_title": "Santa Bárbara do Sul（RS）物资与设备采购 · 合同已签 #43",
+  "zh_oneliner": "Santa Bárbara do Sul（RS）一公共机构已就物资、设备或耗材签订合同，供应商为 Gaia Medicina do Trabalho LTDA，合同金额约 R$ 6,095，签约于 2024年9月18日，有效期至 2025年9月18日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "Santa Bárbara do Sul (RS) Supplies & equipment procurement · signed contract #43",
+  "en_oneliner": "A public buyer in Santa Bárbara do Sul (RS) has signed a contract for supplies, equipment or consumables, awarded to Gaia Medicina do Trabalho LTDA, with a contract value of about R$ 6,095; signed Sep 18, 2024, in force until Sep 18, 2025. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/07954480000179/2026/45578": {
+  "zh_title": "Fortaleza（CE）物资与设备采购 · 合同已签 #2026000238",
+  "zh_oneliner": "Fortaleza（CE）一公共机构已就物资、设备或耗材签订合同，供应商为 Laif Comercio e Servicos LTDA，合同金额约 R$ 16,680，签约于 2026年12月1日，有效期至 2026年12月31日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "Fortaleza (CE) Supplies & equipment procurement · signed contract #2026000238",
+  "en_oneliner": "A public buyer in Fortaleza (CE) has signed a contract for supplies, equipment or consumables, awarded to Laif Comercio e Servicos LTDA, with a contract value of about R$ 16,680; signed Dec 1, 2026, in force until Dec 31, 2026. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/25944455000196/2026/901": {
+  "zh_title": "Viçosa（MG）物资与设备采购 · 合同已签 #2026NE001172",
+  "zh_oneliner": "Viçosa（MG）一公共机构已就物资、设备或耗材签订合同，供应商为 Wsb Comercio de Moveis LTDA，合同金额约 R$ 870，签约于 2026年9月29日，有效期至 2026年12月31日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "Viçosa (MG) Supplies & equipment procurement · signed contract #2026NE001172",
+  "en_oneliner": "A public buyer in Viçosa (MG) has signed a contract for supplies, equipment or consumables, awarded to Wsb Comercio de Moveis LTDA, with a contract value of about R$ 870; signed Sep 29, 2026, in force until Dec 31, 2026. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/25944455000196/2026/902": {
+  "zh_title": "Viçosa（MG）物资与设备采购 · 合同已签 #2026NE001252",
+  "zh_oneliner": "Viçosa（MG）一公共机构已就物资、设备或耗材签订合同，供应商为 Wsb Comercio de Moveis LTDA，合同金额约 R$ 250，签约于 2026年10月8日，有效期至 2026年12月31日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "Viçosa (MG) Supplies & equipment procurement · signed contract #2026NE001252",
+  "en_oneliner": "A public buyer in Viçosa (MG) has signed a contract for supplies, equipment or consumables, awarded to Wsb Comercio de Moveis LTDA, with a contract value of about R$ 250; signed Oct 8, 2026, in force until Dec 31, 2026. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/editais/01133692000109/2027/2": {
+  "zh_title": "Augustinópolis（TO）物资与设备采购 · 电子竞价 · 1月14日截止 #2",
+  "zh_oneliner": "Augustinópolis（TO）一公共机构以电子竞价方式采购物资、设备或耗材，估算金额约 R$ 501,995.24，提案截止时间为 1月14日 08:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Augustinópolis (TO) Supplies & equipment procurement · electronic pregão (reverse auction) · closes Jan 14 #2",
+  "en_oneliner": "A public buyer in Augustinópolis (TO) is procuring supplies, equipment or consumables through electronic pregão (reverse auction), with an estimated value of about R$ 501,995.24; proposals close Jan 14, 08:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/04199826000182/2026/13": {
+  "zh_title": "Macapá（AP）交通与车辆采购 · 电子竞价 · 12月18日截止 #13",
+  "zh_oneliner": "Macapá（AP）一公共机构以电子竞价方式采购车辆、运输或相关设备与服务，估算金额约 R$ 386,486.56，提案截止时间为 12月18日 09:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Macapá (AP) Transport & vehicles procurement · electronic pregão (reverse auction) · closes Dec 18 #13",
+  "en_oneliner": "A public buyer in Macapá (AP) is procuring vehicles, transport or related equipment and services through electronic pregão (reverse auction), with an estimated value of about R$ 386,486.56; proposals close Dec 18, 09:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/46374500000194/2026/10136": {
+  "zh_title": "Casa Branca（SP）医疗卫生采购 · 电子竞价 · 12月16日截止 #10136",
+  "zh_oneliner": "Casa Branca（SP）一公共机构以电子竞价方式采购医疗卫生方面的物资或服务，提案截止时间为 12月16日 08:59（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Casa Branca (SP) Health & medical procurement · electronic pregão (reverse auction) · closes Dec 16 #10136",
+  "en_oneliner": "A public buyer in Casa Branca (SP) is procuring healthcare goods or services through electronic pregão (reverse auction); proposals close Dec 16, 08:59 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/07954480000179/2026/27929": {
+  "zh_title": "Fortaleza（CE）教育采购 · 电子竞价 · 12月22日截止 #27929",
+  "zh_oneliner": "Fortaleza（CE）一公共机构以电子竞价方式采购教育方面的物资或服务，估算金额约 R$ 777,600，提案截止时间为 12月22日 09:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Fortaleza (CE) Education procurement · electronic pregão (reverse auction) · closes Dec 22 #27929",
+  "en_oneliner": "A public buyer in Fortaleza (CE) is procuring education-related goods or services through electronic pregão (reverse auction), with an estimated value of about R$ 777,600; proposals close Dec 22, 09:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/08334385000135/2026/115": {
+  "zh_title": "Natal（RN）物资与设备采购 · 电子竞价 · 12月17日截止 #115",
+  "zh_oneliner": "Natal（RN）一公共机构以电子竞价方式采购物资、设备或耗材，提案截止时间为 12月17日 09:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Natal (RN) Supplies & equipment procurement · electronic pregão (reverse auction) · closes Dec 17 #115",
+  "en_oneliner": "A public buyer in Natal (RN) is procuring supplies, equipment or consumables through electronic pregão (reverse auction); proposals close Dec 17, 09:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/77780120000183/2026/2": {
+  "zh_title": "Mangueirinha（PR）信息技术采购 · 电子竞价 · 12月22日截止 #2",
+  "zh_oneliner": "Mangueirinha（PR）一公共机构以电子竞价方式采购信息技术设备、系统或服务，估算金额约 R$ 183,190.37，提案截止时间为 12月22日 12:59（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Mangueirinha (PR) IT procurement · electronic pregão (reverse auction) · closes Dec 22 #2",
+  "en_oneliner": "A public buyer in Mangueirinha (PR) is procuring IT equipment, systems or services through electronic pregão (reverse auction), with an estimated value of about R$ 183,190.37; proposals close Dec 22, 12:59 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/13245568000114/2026/45": {
+  "zh_title": "Jaborandi（BA）医疗卫生采购 · 电子竞价 · 12月18日截止 #45",
+  "zh_oneliner": "Jaborandi（BA）一公共机构以电子竞价方式采购医疗卫生方面的物资或服务，估算金额约 R$ 282,746.10，提案截止时间为 12月18日 09:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Jaborandi (BA) Health & medical procurement · electronic pregão (reverse auction) · closes Dec 18 #45",
+  "en_oneliner": "A public buyer in Jaborandi (BA) is procuring healthcare goods or services through electronic pregão (reverse auction), with an estimated value of about R$ 282,746.10; proposals close Dec 18, 09:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/78200482000110/2026/331": {
+  "zh_title": "Sarandi（PR）医疗卫生采购 · 电子竞价 · 12月16日截止 #331",
+  "zh_oneliner": "Sarandi（PR）一公共机构以电子竞价方式采购医疗卫生方面的物资或服务，估算金额约 R$ 6,027,841.08，提案截止时间为 12月16日 09:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Sarandi (PR) Health & medical procurement · electronic pregão (reverse auction) · closes Dec 16 #331",
+  "en_oneliner": "A public buyer in Sarandi (PR) is procuring healthcare goods or services through electronic pregão (reverse auction), with an estimated value of about R$ 6,027,841.08; proposals close Dec 16, 09:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/05149083000107/2026/44": {
+  "zh_title": "Bonito（PA）物资与设备采购 · 电子竞价 · 12月17日截止 #44",
+  "zh_oneliner": "Bonito（PA）一公共机构以电子竞价方式采购物资、设备或耗材，估算金额约 R$ 3,366.60，提案截止时间为 12月17日 09:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Bonito (PA) Supplies & equipment procurement · electronic pregão (reverse auction) · closes Dec 17 #44",
+  "en_oneliner": "A public buyer in Bonito (PA) is procuring supplies, equipment or consumables through electronic pregão (reverse auction), with an estimated value of about R$ 3,366.60; proposals close Dec 17, 09:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/46374500000194/2026/10137": {
+  "zh_title": "Promissão（SP）医疗卫生采购 · 电子竞价 · 12月17日截止 #10137",
+  "zh_oneliner": "Promissão（SP）一公共机构以电子竞价方式采购医疗卫生方面的物资或服务，提案截止时间为 12月17日 08:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Promissão (SP) Health & medical procurement · electronic pregão (reverse auction) · closes Dec 17 #10137",
+  "en_oneliner": "A public buyer in Promissão (SP) is procuring healthcare goods or services through electronic pregão (reverse auction); proposals close Dec 17, 08:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/07954480000179/2026/27930": {
+  "zh_title": "Fortaleza（CE）物资与设备采购 · 电子竞价 · 12月18日截止 #27930",
+  "zh_oneliner": "Fortaleza（CE）一公共机构以电子竞价方式采购物资、设备或耗材，估算金额约 R$ 251,987.99，提案截止时间为 12月18日 14:30（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Fortaleza (CE) Supplies & equipment procurement · electronic pregão (reverse auction) · closes Dec 18 #27930",
+  "en_oneliner": "A public buyer in Fortaleza (CE) is procuring supplies, equipment or consumables through electronic pregão (reverse auction), with an estimated value of about R$ 251,987.99; proposals close Dec 18, 14:30 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/12474705000120/2027/58": {
+  "zh_title": "Botucatu（SP）医疗卫生采购 · 电子竞价 · 12月17日截止 #58",
+  "zh_oneliner": "Botucatu（SP）一公共机构以电子竞价方式采购医疗卫生方面的物资或服务，提案截止时间为 12月17日 09:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Botucatu (SP) Health & medical procurement · electronic pregão (reverse auction) · closes Dec 17 #58",
+  "en_oneliner": "A public buyer in Botucatu (SP) is procuring healthcare goods or services through electronic pregão (reverse auction); proposals close Dec 17, 09:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/28576080000147/2026/227": {
+  "zh_title": "Barra do Piraí（RJ）工程与基建采购 · 电子竞价 · 12月17日截止 #227",
+  "zh_oneliner": "Barra do Piraí（RJ）一公共机构以电子竞价方式采购工程、维修或基础设施方面的服务或物资，估算金额约 R$ 2,140,773.12，提案截止时间为 12月17日 10:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Barra do Piraí (RJ) Works & infrastructure procurement · electronic pregão (reverse auction) · closes Dec 17 #227",
+  "en_oneliner": "A public buyer in Barra do Piraí (RJ) is procuring works, repairs or infrastructure services through electronic pregão (reverse auction), with an estimated value of about R$ 2,140,773.12; proposals close Dec 17, 10:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/12474705000120/2027/59": {
+  "zh_title": "Botucatu（SP）医疗卫生采购 · 电子竞价 · 12月17日截止 #59",
+  "zh_oneliner": "Botucatu（SP）一公共机构以电子竞价方式采购医疗卫生方面的物资或服务，提案截止时间为 12月17日 09:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Botucatu (SP) Health & medical procurement · electronic pregão (reverse auction) · closes Dec 17 #59",
+  "en_oneliner": "A public buyer in Botucatu (SP) is procuring healthcare goods or services through electronic pregão (reverse auction); proposals close Dec 17, 09:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/13245568000114/2026/46": {
+  "zh_title": "Jaborandi（BA）物资与设备采购 · 电子竞价 · 12月21日截止 #46",
+  "zh_oneliner": "Jaborandi（BA）一公共机构以电子竞价方式采购物资、设备或耗材，估算金额约 R$ 144,811.21，提案截止时间为 12月21日 09:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Jaborandi (BA) Supplies & equipment procurement · electronic pregão (reverse auction) · closes Dec 21 #46",
+  "en_oneliner": "A public buyer in Jaborandi (BA) is procuring supplies, equipment or consumables through electronic pregão (reverse auction), with an estimated value of about R$ 144,811.21; proposals close Dec 21, 09:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00399857000126/2026/635": {
+  "zh_title": "Belo Horizonte（MG）工程与基建采购 · 电子竞价 · 12月18日截止 #635",
+  "zh_oneliner": "Belo Horizonte（MG）一公共机构以电子竞价方式采购工程、维修或基础设施方面的服务或物资，估算金额约 R$ 173,020.32，提案截止时间为 12月18日 09:59（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Belo Horizonte (MG) Works & infrastructure procurement · electronic pregão (reverse auction) · closes Dec 18 #635",
+  "en_oneliner": "A public buyer in Belo Horizonte (MG) is procuring works, repairs or infrastructure services through electronic pregão (reverse auction), with an estimated value of about R$ 173,020.32; proposals close Dec 18, 09:59 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/96291141000180/2026/8477": {
+  "zh_title": "Irapuru（SP）食品与餐饮采购 · 电子竞价 · 12月17日截止 #8477",
+  "zh_oneliner": "Irapuru（SP）一公共机构以电子竞价方式采购食品、餐饮或相关物资，估算金额约 R$ 437,642，提案截止时间为 12月17日 08:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Irapuru (SP) Food & catering procurement · electronic pregão (reverse auction) · closes Dec 17 #8477",
+  "en_oneliner": "A public buyer in Irapuru (SP) is procuring food, catering or related supplies through electronic pregão (reverse auction), with an estimated value of about R$ 437,642; proposals close Dec 17, 08:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/46374500000194/2026/10138": {
+  "zh_title": "São Paulo（SP）综合服务采购 · 电子竞价 · 12月18日截止 #10138",
+  "zh_oneliner": "São Paulo（SP）一公共机构以电子竞价方式采购专业服务或外包服务，估算金额约 R$ 9,698,850，提案截止时间为 12月18日 09:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "São Paulo (SP) Services procurement · electronic pregão (reverse auction) · closes Dec 18 #10138",
+  "en_oneliner": "A public buyer in São Paulo (SP) is procuring professional or outsourced services through electronic pregão (reverse auction), with an estimated value of about R$ 9,698,850; proposals close Dec 18, 09:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/75101873000190/2026/673": {
+  "zh_title": "Pato Branco（PR）物资与设备采购 · 电子竞价 · 12月17日截止 #673",
+  "zh_oneliner": "Pato Branco（PR）一公共机构以电子竞价方式采购物资、设备或耗材，估算金额约 R$ 133,472.88，提案截止时间为 12月17日 08:30（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Pato Branco (PR) Supplies & equipment procurement · electronic pregão (reverse auction) · closes Dec 17 #673",
+  "en_oneliner": "A public buyer in Pato Branco (PR) is procuring supplies, equipment or consumables through electronic pregão (reverse auction), with an estimated value of about R$ 133,472.88; proposals close Dec 17, 08:30 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/46395000000139/2026/110": {
+  "zh_title": "São Paulo（SP）信息技术采购 · 电子竞价 · 12月18日截止 #110",
+  "zh_oneliner": "São Paulo（SP）一公共机构以电子竞价方式采购信息技术设备、系统或服务，提案截止时间为 12月18日 10:30（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "São Paulo (SP) IT procurement · electronic pregão (reverse auction) · closes Dec 18 #110",
+  "en_oneliner": "A public buyer in São Paulo (SP) is procuring IT equipment, systems or services through electronic pregão (reverse auction); proposals close Dec 18, 10:30 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/77821841000194/2026/230": {
+  "zh_title": "Curitiba（PR）物资与设备采购 · 电子竞价 · 1月11日截止 #230",
+  "zh_oneliner": "Curitiba（PR）一公共机构以电子竞价方式采购物资、设备或耗材，估算金额约 R$ 3,385,440，提案截止时间为 1月11日 14:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Curitiba (PR) Supplies & equipment procurement · electronic pregão (reverse auction) · closes Jan 11 #230",
+  "en_oneliner": "A public buyer in Curitiba (PR) is procuring supplies, equipment or consumables through electronic pregão (reverse auction), with an estimated value of about R$ 3,385,440; proposals close Jan 11, 14:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/05077102000129/2026/75": {
+  "zh_title": "Itupiranga（PA）教育采购 · 电子竞价 · 12月16日截止 #75",
+  "zh_oneliner": "Itupiranga（PA）一公共机构以电子竞价方式采购教育方面的物资或服务，提案截止时间为 12月16日 09:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Itupiranga (PA) Education procurement · electronic pregão (reverse auction) · closes Dec 16 #75",
+  "en_oneliner": "A public buyer in Itupiranga (PA) is procuring education-related goods or services through electronic pregão (reverse auction); proposals close Dec 16, 09:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/02304470000174/2027/8": {
+  "zh_title": "Vila Velha（ES）物资与设备采购 · 电子竞价 · 1月12日截止 #8",
+  "zh_oneliner": "Vila Velha（ES）一公共机构以电子竞价方式采购物资、设备或耗材，估算金额约 R$ 422,400，提案截止时间为 1月12日 14:59（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Vila Velha (ES) Supplies & equipment procurement · electronic pregão (reverse auction) · closes Jan 12 #8",
+  "en_oneliner": "A public buyer in Vila Velha (ES) is procuring supplies, equipment or consumables through electronic pregão (reverse auction), with an estimated value of about R$ 422,400; proposals close Jan 12, 14:59 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/49325434000150/2027/8": {
+  "zh_title": "São Paulo（SP）物资与设备采购 · 电子竞价 · 12月17日截止 #8",
+  "zh_oneliner": "São Paulo（SP）一公共机构以电子竞价方式采购物资、设备或耗材，提案截止时间为 12月17日 08:59（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "São Paulo (SP) Supplies & equipment procurement · electronic pregão (reverse auction) · closes Dec 17 #8",
+  "en_oneliner": "A public buyer in São Paulo (SP) is procuring supplies, equipment or consumables through electronic pregão (reverse auction); proposals close Dec 17, 08:59 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/03979663000198/2026/313": {
+  "zh_title": "Campo Grande（MS）工程与基建采购 · 免招标直接采购 #313",
+  "zh_oneliner": "Campo Grande（MS）一公共机构以免招标直接采购方式采购工程、维修或基础设施方面的服务或物资，估算金额约 R$ 40,574，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Campo Grande (MS) Works & infrastructure procurement · direct award (dispensa) #313",
+  "en_oneliner": "A public buyer in Campo Grande (MS) is procuring works, repairs or infrastructure services through direct award (dispensa), with an estimated value of about R$ 40,574, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00508903000188/2026/2382": {
+  "zh_title": "Brasília（DF）物资与设备采购 · 免招标直接采购 · 12月11日截止 #2382",
+  "zh_oneliner": "Brasília（DF）一公共机构以免招标直接采购方式采购物资、设备或耗材，估算金额约 R$ 36,348，提案截止时间为 12月11日 09:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Brasília (DF) Supplies & equipment procurement · direct award (dispensa) · closes Dec 11 #2382",
+  "en_oneliner": "A public buyer in Brasília (DF) is procuring supplies, equipment or consumables through direct award (dispensa), with an estimated value of about R$ 36,348; proposals close Dec 11, 09:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/92242080000100/2026/305": {
+  "zh_title": "Pelotas（RS）综合服务采购 · 免招标直接采购 #305",
+  "zh_oneliner": "Pelotas（RS）一公共机构以免招标直接采购方式采购专业服务或外包服务，估算金额约 R$ 200,000，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Pelotas (RS) Services procurement · direct award (dispensa) #305",
+  "en_oneliner": "A public buyer in Pelotas (RS) is procuring professional or outsourced services through direct award (dispensa), with an estimated value of about R$ 200,000, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00394544000185/2026/2674": {
+  "zh_title": "Rio de Janeiro（RJ）物资与设备采购 · 免招标直接采购 · 12月11日截止 #2674",
+  "zh_oneliner": "Rio de Janeiro（RJ）一公共机构以免招标直接采购方式采购物资、设备或耗材，估算金额约 R$ 25,730.10，提案截止时间为 12月11日 08:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Rio de Janeiro (RJ) Supplies & equipment procurement · direct award (dispensa) · closes Dec 11 #2674",
+  "en_oneliner": "A public buyer in Rio de Janeiro (RJ) is procuring supplies, equipment or consumables through direct award (dispensa), with an estimated value of about R$ 25,730.10; proposals close Dec 11, 08:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00394460000141/2026/858": {
+  "zh_title": "Brasília（DF）信息技术采购 · 免招标直接采购 · 12月14日截止 #858",
+  "zh_oneliner": "Brasília（DF）一公共机构以免招标直接采购方式采购信息技术设备、系统或服务，估算金额约 R$ 47,129.11，提案截止时间为 12月14日 12:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Brasília (DF) IT procurement · direct award (dispensa) · closes Dec 14 #858",
+  "en_oneliner": "A public buyer in Brasília (DF) is procuring IT equipment, systems or services through direct award (dispensa), with an estimated value of about R$ 47,129.11; proposals close Dec 14, 12:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/42498733000148/2025/2601": {
+  "zh_title": "Rio de Janeiro（RJ）物资与设备采购 · 不经招标直接采购 #2601",
+  "zh_oneliner": "Rio de Janeiro（RJ）一公共机构以不经招标直接采购方式采购物资、设备或耗材，估算金额约 R$ 100,000，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Rio de Janeiro (RJ) Supplies & equipment procurement · direct award (inexigibilidade) #2601",
+  "en_oneliner": "A public buyer in Rio de Janeiro (RJ) is procuring supplies, equipment or consumables through direct award (inexigibilidade), with an estimated value of about R$ 100,000, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/46392114000125/2027/48": {
+  "zh_title": "São Paulo（SP）综合服务采购 · 不经招标直接采购 #48",
+  "zh_oneliner": "São Paulo（SP）一公共机构以不经招标直接采购方式采购专业服务或外包服务，估算金额约 R$ 31,250，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "São Paulo (SP) Services procurement · direct award (inexigibilidade) #48",
+  "en_oneliner": "A public buyer in São Paulo (SP) is procuring professional or outsourced services through direct award (inexigibilidade), with an estimated value of about R$ 31,250, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/37309919000171/2026/13": {
+  "zh_title": "Brasília（DF）综合服务采购 · 不经招标直接采购 #13",
+  "zh_oneliner": "Brasília（DF）一公共机构以不经招标直接采购方式采购专业服务或外包服务，估算金额约 R$ 14,090.90，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Brasília (DF) Services procurement · direct award (inexigibilidade) #13",
+  "en_oneliner": "A public buyer in Brasília (DF) is procuring professional or outsourced services through direct award (inexigibilidade), with an estimated value of about R$ 14,090.90, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/28909604000174/2026/137": {
+  "zh_title": "São Pedro da Aldeia（RJ）综合服务采购 · 不经招标直接采购 #137",
+  "zh_oneliner": "São Pedro da Aldeia（RJ）一公共机构以不经招标直接采购方式采购专业服务或外包服务，估算金额约 R$ 1，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "São Pedro da Aldeia (RJ) Services procurement · direct award (inexigibilidade) #137",
+  "en_oneliner": "A public buyer in São Pedro da Aldeia (RJ) is procuring professional or outsourced services through direct award (inexigibilidade), with an estimated value of about R$ 1, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/47784477000179/2026/151": {
+  "zh_title": "Belo Horizonte（MG）教育采购 · 不经招标直接采购 #151",
+  "zh_oneliner": "Belo Horizonte（MG）一公共机构以不经招标直接采购方式采购教育方面的物资或服务，估算金额约 R$ 16,000，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Belo Horizonte (MG) Education procurement · direct award (inexigibilidade) #151",
+  "en_oneliner": "A public buyer in Belo Horizonte (MG) is procuring education-related goods or services through direct award (inexigibilidade), with an estimated value of about R$ 16,000, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/05853163000130/2026/473": {
+  "zh_title": "Marabá（PA）综合服务采购 · 不经招标直接采购 #473",
+  "zh_oneliner": "Marabá（PA）一公共机构以不经招标直接采购方式采购专业服务或外包服务，估算金额约 R$ 32,815.50，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Marabá (PA) Services procurement · direct award (inexigibilidade) #473",
+  "en_oneliner": "A public buyer in Marabá (PA) is procuring professional or outsourced services through direct award (inexigibilidade), with an estimated value of about R$ 32,815.50, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/26989715000102/2026/2043": {
+  "zh_title": "Brasília（DF）教育采购 · 不经招标直接采购 #2043",
+  "zh_oneliner": "Brasília（DF）一公共机构以不经招标直接采购方式采购教育方面的物资或服务，估算金额约 R$ 12,500，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Brasília (DF) Education procurement · direct award (inexigibilidade) #2043",
+  "en_oneliner": "A public buyer in Brasília (DF) is procuring education-related goods or services through direct award (inexigibilidade), with an estimated value of about R$ 12,500, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00509026000160/2025/58": {
+  "zh_title": "Brasília（DF）综合服务采购 · 不经招标直接采购 #58",
+  "zh_oneliner": "Brasília（DF）一公共机构以不经招标直接采购方式采购专业服务或外包服务，估算金额约 R$ 2,000,000，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Brasília (DF) Services procurement · direct award (inexigibilidade) #58",
+  "en_oneliner": "A public buyer in Brasília (DF) is procuring professional or outsourced services through direct award (inexigibilidade), with an estimated value of about R$ 2,000,000, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/03985113000181/2026/116": {
+  "zh_title": "Curitiba（PR）物资与设备采购 · 不经招标直接采购 #116",
+  "zh_oneliner": "Curitiba（PR）一公共机构以不经招标直接采购方式采购物资、设备或耗材，估算金额约 R$ 39,998.50，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Curitiba (PR) Supplies & equipment procurement · direct award (inexigibilidade) #116",
+  "en_oneliner": "A public buyer in Curitiba (PR) is procuring supplies, equipment or consumables through direct award (inexigibilidade), with an estimated value of about R$ 39,998.50, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00509026000160/2025/59": {
+  "zh_title": "Brasília（DF）综合服务采购 · 不经招标直接采购 #59",
+  "zh_oneliner": "Brasília（DF）一公共机构以不经招标直接采购方式采购专业服务或外包服务，估算金额约 R$ 2,000,000，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Brasília (DF) Services procurement · direct award (inexigibilidade) #59",
+  "en_oneliner": "A public buyer in Brasília (DF) is procuring professional or outsourced services through direct award (inexigibilidade), with an estimated value of about R$ 2,000,000, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/42498733000148/2025/2602": {
+  "zh_title": "Rio de Janeiro（RJ）综合服务采购 · 不经招标直接采购 #2602",
+  "zh_oneliner": "Rio de Janeiro（RJ）一公共机构以不经招标直接采购方式采购专业服务或外包服务，估算金额约 R$ 200,000，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Rio de Janeiro (RJ) Services procurement · direct award (inexigibilidade) #2602",
+  "en_oneliner": "A public buyer in Rio de Janeiro (RJ) is procuring professional or outsourced services through direct award (inexigibilidade), with an estimated value of about R$ 200,000, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/42498733000148/2025/2603": {
+  "zh_title": "Rio de Janeiro（RJ）物资与设备采购 · 不经招标直接采购 #2603",
+  "zh_oneliner": "Rio de Janeiro（RJ）一公共机构以不经招标直接采购方式采购物资、设备或耗材，估算金额约 R$ 50,000，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Rio de Janeiro (RJ) Supplies & equipment procurement · direct award (inexigibilidade) #2603",
+  "en_oneliner": "A public buyer in Rio de Janeiro (RJ) is procuring supplies, equipment or consumables through direct award (inexigibilidade), with an estimated value of about R$ 50,000, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00509026000160/2025/60": {
+  "zh_title": "Brasília（DF）综合服务采购 · 不经招标直接采购 #60",
+  "zh_oneliner": "Brasília（DF）一公共机构以不经招标直接采购方式采购专业服务或外包服务，估算金额约 R$ 2,000,000，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Brasília (DF) Services procurement · direct award (inexigibilidade) #60",
+  "en_oneliner": "A public buyer in Brasília (DF) is procuring professional or outsourced services through direct award (inexigibilidade), with an estimated value of about R$ 2,000,000, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00509968000148/2026/4295": {
+  "zh_title": "Salvador（BA）物资与设备采购 · 不经招标直接采购 #4295",
+  "zh_oneliner": "Salvador（BA）一公共机构以不经招标直接采购方式采购物资、设备或耗材，估算金额约 R$ 540，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Salvador (BA) Supplies & equipment procurement · direct award (inexigibilidade) #4295",
+  "en_oneliner": "A public buyer in Salvador (BA) is procuring supplies, equipment or consumables through direct award (inexigibilidade), with an estimated value of about R$ 540, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00509026000160/2025/61": {
+  "zh_title": "Brasília（DF）综合服务采购 · 不经招标直接采购 #61",
+  "zh_oneliner": "Brasília（DF）一公共机构以不经招标直接采购方式采购专业服务或外包服务，估算金额约 R$ 2,000,000，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Brasília (DF) Services procurement · direct award (inexigibilidade) #61",
+  "en_oneliner": "A public buyer in Brasília (DF) is procuring professional or outsourced services through direct award (inexigibilidade), with an estimated value of about R$ 2,000,000, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00531954000120/2026/159": {
+  "zh_title": "Brasília（DF）医疗卫生采购 · 不经招标直接采购 #159",
+  "zh_oneliner": "Brasília（DF）一公共机构以不经招标直接采购方式采购医疗卫生方面的物资或服务，估算金额约 R$ 0.00，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Brasília (DF) Health & medical procurement · direct award (inexigibilidade) #159",
+  "en_oneliner": "A public buyer in Brasília (DF) is procuring healthcare goods or services through direct award (inexigibilidade), with an estimated value of about R$ 0.00, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/26989715000102/2026/2044": {
+  "zh_title": "Recife（PE）综合服务采购 · 不经招标直接采购 #2044",
+  "zh_oneliner": "Recife（PE）一公共机构以不经招标直接采购方式采购专业服务或外包服务，估算金额约 R$ 731，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Recife (PE) Services procurement · direct award (inexigibilidade) #2044",
+  "en_oneliner": "A public buyer in Recife (PE) is procuring professional or outsourced services through direct award (inexigibilidade), with an estimated value of about R$ 731, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00394544000185/2026/2673": {
+  "zh_title": "Rio de Janeiro（RJ）物资与设备采购 · 不经招标直接采购 #2673",
+  "zh_oneliner": "Rio de Janeiro（RJ）一公共机构以不经招标直接采购方式采购物资、设备或耗材，估算金额约 R$ 1,106,378.20，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Rio de Janeiro (RJ) Supplies & equipment procurement · direct award (inexigibilidade) #2673",
+  "en_oneliner": "A public buyer in Rio de Janeiro (RJ) is procuring supplies, equipment or consumables through direct award (inexigibilidade), with an estimated value of about R$ 1,106,378.20, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/14921092000157/2026/231": {
+  "zh_title": "Cuiabá（MT）物资与设备采购 · 不经招标直接采购 #231",
+  "zh_oneliner": "Cuiabá（MT）一公共机构以不经招标直接采购方式采购物资、设备或耗材，估算金额约 R$ 2,800，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Cuiabá (MT) Supplies & equipment procurement · direct award (inexigibilidade) #231",
+  "en_oneliner": "A public buyer in Cuiabá (MT) is procuring supplies, equipment or consumables through direct award (inexigibilidade), with an estimated value of about R$ 2,800, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00509026000160/2025/62": {
+  "zh_title": "Brasília（DF）综合服务采购 · 不经招标直接采购 #62",
+  "zh_oneliner": "Brasília（DF）一公共机构以不经招标直接采购方式采购专业服务或外包服务，估算金额约 R$ 2,000,000，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Brasília (DF) Services procurement · direct award (inexigibilidade) #62",
+  "en_oneliner": "A public buyer in Brasília (DF) is procuring professional or outsourced services through direct award (inexigibilidade), with an estimated value of about R$ 2,000,000, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
  }
 }
