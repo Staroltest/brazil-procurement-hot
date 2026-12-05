@@ -166,6 +166,12 @@ def past_deadline(rec, today_brt):
 
 def classify(objeto):
     text = (objeto or "").lower()
+    # "obra" 子串陷阱：mão de obra（劳动力）、cobrança（收费）、manobra
+    # （机动/操演）里都含 obra，却不是工程。先剔除再匹配，否则误标 works
+    # （2026-12-05 发现：copeiragem 茶水服务因 mão de obra 误标工程与基建；
+    # 库内 520 条仅凭该短语被标 works，另有 cobrança/manobra 误标 24 条）。
+    for trap in ("mão de obra", "mao de obra", "cobrança", "cobranca", "manobra"):
+        text = text.replace(trap, " ")
     for key, kws in CAT_RULES:
         for kw in kws:
             if kw in text:
