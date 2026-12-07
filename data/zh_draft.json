@@ -225460,5 +225460,635 @@
   "zh_oneliner": "Palmas（TO）一公共机构已就专业服务或外包服务签订合同，供应商为 Empresa Brasileira de Correios e Telegrafos，合同金额约 R$ 12,667.20，签约于 2026年12月4日，有效期至 2031年12月4日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
   "en_title": "Palmas (TO) Services procurement · signed contract #00003",
   "en_oneliner": "A public buyer in Palmas (TO) has signed a contract for professional or outsourced services, awarded to Empresa Brasileira de Correios e Telegrafos, with a contract value of about R$ 12,667.20; signed Dec 4, 2026, in force until Dec 4, 2031. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/editais/36985455000150/2026/243": {
+  "zh_title": "Terezópolis de Goiás（GO）教育采购 · 电子竞价 · 12月18日截止 #(5406) | 30-0",
+  "zh_oneliner": "Terezópolis de Goiás（GO）一公共机构以电子竞价方式采购教育方面的物资或服务，估算金额约 R$ 69,601，提案截止时间为 12月18日 08:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Terezópolis de Goiás (GO) Education procurement · electronic pregão (reverse auction) · closes Dec 18 #(5406) | 30-0",
+  "en_oneliner": "A public buyer in Terezópolis de Goiás (GO) is procuring education-related goods or services through electronic pregão (reverse auction), with an estimated value of about R$ 69,601; proposals close Dec 18, 08:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/05816630000152/2026/9371": {
+  "zh_title": "Salvador（BA）物资与设备采购 · 电子竞价 · 1月19日截止 #19180PE2192026",
+  "zh_oneliner": "Salvador（BA）一公共机构以电子竞价方式采购物资、设备或耗材，估算金额约 R$ 3,672,856，提案截止时间为 1月19日 10:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Salvador (BA) Supplies & equipment procurement · electronic pregão (reverse auction) · closes Jan 19 #19180PE2192026",
+  "en_oneliner": "A public buyer in Salvador (BA) is procuring supplies, equipment or consumables through electronic pregão (reverse auction), with an estimated value of about R$ 3,672,856; proposals close Jan 19, 10:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/42498600000171/2026/5186": {
+  "zh_title": "Rio de Janeiro（RJ）物资与设备采购 · 电子竞价 · 12月18日截止 #PE 432/26",
+  "zh_oneliner": "Rio de Janeiro（RJ）一公共机构以电子竞价方式采购物资、设备或耗材，提案截止时间为 12月18日 10:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Rio de Janeiro (RJ) Supplies & equipment procurement · electronic pregão (reverse auction) · closes Dec 18 #PE 432/26",
+  "en_oneliner": "A public buyer in Rio de Janeiro (RJ) is procuring supplies, equipment or consumables through electronic pregão (reverse auction); proposals close Dec 18, 10:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/64614449000122/2026/4102": {
+  "zh_title": "Tarumã（SP）医疗卫生采购 · 电子竞价 · 1月12日截止 #89",
+  "zh_oneliner": "Tarumã（SP）一公共机构以电子竞价方式采购医疗卫生方面的物资或服务，估算金额约 R$ 791,036，提案截止时间为 1月12日 09:30（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Tarumã (SP) Health & medical procurement · electronic pregão (reverse auction) · closes Jan 12 #89",
+  "en_oneliner": "A public buyer in Tarumã (SP) is procuring healthcare goods or services through electronic pregão (reverse auction), with an estimated value of about R$ 791,036; proposals close Jan 12, 09:30 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/92454826000149/2026/182": {
+  "zh_title": "Pouso Novo（RS）教育采购 · 电子竞价 · 12月22日截止 #27",
+  "zh_oneliner": "Pouso Novo（RS）一公共机构以电子竞价方式采购教育方面的物资或服务，估算金额约 R$ 708,549.60，提案截止时间为 12月22日 09:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Pouso Novo (RS) Education procurement · electronic pregão (reverse auction) · closes Dec 22 #27",
+  "en_oneliner": "A public buyer in Pouso Novo (RS) is procuring education-related goods or services through electronic pregão (reverse auction), with an estimated value of about R$ 708,549.60; proposals close Dec 22, 09:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/02056729000105/2026/788": {
+  "zh_title": "Rio Verde（GO）物资与设备采购 · 电子竞价 · 12月17日截止 #16",
+  "zh_oneliner": "Rio Verde（GO）一公共机构以电子竞价方式采购物资、设备或耗材，估算金额约 R$ 574,697.33，提案截止时间为 12月17日 08:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Rio Verde (GO) Supplies & equipment procurement · electronic pregão (reverse auction) · closes Dec 17 #16",
+  "en_oneliner": "A public buyer in Rio Verde (GO) is procuring supplies, equipment or consumables through electronic pregão (reverse auction), with an estimated value of about R$ 574,697.33; proposals close Dec 17, 08:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/17702499000262/2026/133": {
+  "zh_title": "Cataguases（MG）综合服务采购 · 电子竞价 · 12月22日截止 #105",
+  "zh_oneliner": "Cataguases（MG）一公共机构以电子竞价方式采购专业服务或外包服务，估算金额约 R$ 143.35，提案截止时间为 12月22日 09:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Cataguases (MG) Services procurement · electronic pregão (reverse auction) · closes Dec 22 #105",
+  "en_oneliner": "A public buyer in Cataguases (MG) is procuring professional or outsourced services through electronic pregão (reverse auction), with an estimated value of about R$ 143.35; proposals close Dec 22, 09:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/46422408000152/2026/673": {
+  "zh_title": "Santa Bárbara d'Oeste（SP）医疗卫生采购 · 电子竞价 · 12月21日截止 #122",
+  "zh_oneliner": "Santa Bárbara d'Oeste（SP）一公共机构以电子竞价方式采购医疗卫生方面的物资或服务，提案截止时间为 12月21日 09:00（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Santa Bárbara d'Oeste (SP) Health & medical procurement · electronic pregão (reverse auction) · closes Dec 21 #122",
+  "en_oneliner": "A public buyer in Santa Bárbara d'Oeste (SP) is procuring healthcare goods or services through electronic pregão (reverse auction); proposals close Dec 21, 09:00 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/46634291000170/2026/1371": {
+  "zh_title": "Itapetininga（SP）工程与基建采购 · 电子竞争性招标 · 1月11日截止 #029-1",
+  "zh_oneliner": "Itapetininga（SP）一公共机构以电子竞争性招标方式采购工程、维修或基础设施方面的服务或物资，估算金额约 R$ 103,517.93，提案截止时间为 1月11日 09:29（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Itapetininga (SP) Works & infrastructure procurement · electronic competitive bidding (concorrência) · closes Jan 11 #029-1",
+  "en_oneliner": "A public buyer in Itapetininga (SP) is procuring works, repairs or infrastructure services through electronic competitive bidding (concorrência), with an estimated value of about R$ 103,517.93; proposals close Jan 11, 09:29 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/11726671000150/2026/102": {
+  "zh_title": "Divinópolis de Goiás（GO）医疗卫生采购 · 免招标直接采购 #(2120) | 335-0",
+  "zh_oneliner": "Divinópolis de Goiás（GO）一公共机构以免招标直接采购方式采购医疗卫生方面的物资或服务，估算金额约 R$ 3,643.67，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Divinópolis de Goiás (GO) Health & medical procurement · direct award (dispensa) #(2120) | 335-0",
+  "en_oneliner": "A public buyer in Divinópolis de Goiás (GO) is procuring healthcare goods or services through direct award (dispensa), with an estimated value of about R$ 3,643.67, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/91618439000138/2026/1360": {
+  "zh_title": "Nova Prata（RS）交通与车辆采购 · 免招标直接采购 #1092",
+  "zh_oneliner": "Nova Prata（RS）一公共机构以免招标直接采购方式采购车辆、运输或相关设备与服务，估算金额约 R$ 341，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Nova Prata (RS) Transport & vehicles procurement · direct award (dispensa) #1092",
+  "en_oneliner": "A public buyer in Nova Prata (RS) is procuring vehicles, transport or related equipment and services through direct award (dispensa), with an estimated value of about R$ 341, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/46223699000150/2026/4656": {
+  "zh_title": "Piraju（SP）交通与车辆采购 · 免招标直接采购 #4700",
+  "zh_oneliner": "Piraju（SP）一公共机构以免招标直接采购方式采购车辆、运输或相关设备与服务，估算金额约 R$ 337.08，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Piraju (SP) Transport & vehicles procurement · direct award (dispensa) #4700",
+  "en_oneliner": "A public buyer in Piraju (SP) is procuring vehicles, transport or related equipment and services through direct award (dispensa), with an estimated value of about R$ 337.08, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/02073211000180/2026/207": {
+  "zh_title": "Cromínia（GO）物资与设备采购 · 免招标直接采购 #(2993) | 383-0",
+  "zh_oneliner": "Cromínia（GO）一公共机构以免招标直接采购方式采购物资、设备或耗材，估算金额约 R$ 1,850，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Cromínia (GO) Supplies & equipment procurement · direct award (dispensa) #(2993) | 383-0",
+  "en_oneliner": "A public buyer in Cromínia (GO) is procuring supplies, equipment or consumables through direct award (dispensa), with an estimated value of about R$ 1,850, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/02073211000180/2026/208": {
+  "zh_title": "Cromínia（GO）综合服务采购 · 免招标直接采购 #(2998) | 386-0",
+  "zh_oneliner": "Cromínia（GO）一公共机构以免招标直接采购方式采购专业服务或外包服务，估算金额约 R$ 27,674，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Cromínia (GO) Services procurement · direct award (dispensa) #(2998) | 386-0",
+  "en_oneliner": "A public buyer in Cromínia (GO) is procuring professional or outsourced services through direct award (dispensa), with an estimated value of about R$ 27,674, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/87482535000124/2026/2406": {
+  "zh_title": "Dom Pedrito（RS）交通与车辆采购 · 免招标直接采购 #1988",
+  "zh_oneliner": "Dom Pedrito（RS）一公共机构以免招标直接采购方式采购车辆、运输或相关设备与服务，估算金额约 R$ 120，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Dom Pedrito (RS) Transport & vehicles procurement · direct award (dispensa) #1988",
+  "en_oneliner": "A public buyer in Dom Pedrito (RS) is procuring vehicles, transport or related equipment and services through direct award (dispensa), with an estimated value of about R$ 120, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/11726671000150/2026/103": {
+  "zh_title": "Divinópolis de Goiás（GO）医疗卫生采购 · 免招标直接采购 #(2119) | 334-0",
+  "zh_oneliner": "Divinópolis de Goiás（GO）一公共机构以免招标直接采购方式采购医疗卫生方面的物资或服务，估算金额约 R$ 3,289，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Divinópolis de Goiás (GO) Health & medical procurement · direct award (dispensa) #(2119) | 334-0",
+  "en_oneliner": "A public buyer in Divinópolis de Goiás (GO) is procuring healthcare goods or services through direct award (dispensa), with an estimated value of about R$ 3,289, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/88370879000104/2026/2046": {
+  "zh_title": "São Sebastião do Caí（RS）物资与设备采购 · 免招标直接采购 #3887",
+  "zh_oneliner": "São Sebastião do Caí（RS）一公共机构以免招标直接采购方式采购物资、设备或耗材，估算金额约 R$ 1,000，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "São Sebastião do Caí (RS) Supplies & equipment procurement · direct award (dispensa) #3887",
+  "en_oneliner": "A public buyer in São Sebastião do Caí (RS) is procuring supplies, equipment or consumables through direct award (dispensa), with an estimated value of about R$ 1,000, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/56343767000178/2026/42": {
+  "zh_title": "Juquitiba（SP）物资与设备采购 · 免招标直接采购 #51",
+  "zh_oneliner": "Juquitiba（SP）一公共机构以免招标直接采购方式采购物资、设备或耗材，估算金额约 R$ 3,925.54，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Juquitiba (SP) Supplies & equipment procurement · direct award (dispensa) #51",
+  "en_oneliner": "A public buyer in Juquitiba (SP) is procuring supplies, equipment or consumables through direct award (dispensa), with an estimated value of about R$ 3,925.54, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/14741000000157/2026/12": {
+  "zh_title": "Rubiataba（GO）综合服务采购 · 免招标直接采购 #(15387) | 64-0",
+  "zh_oneliner": "Rubiataba（GO）一公共机构以免招标直接采购方式采购专业服务或外包服务，估算金额约 R$ 25,254.05，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Rubiataba (GO) Services procurement · direct award (dispensa) #(15387) | 64-0",
+  "en_oneliner": "A public buyer in Rubiataba (GO) is procuring professional or outsourced services through direct award (dispensa), with an estimated value of about R$ 25,254.05, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/02073211000180/2026/211": {
+  "zh_title": "Cromínia（GO）医疗卫生采购 · 免招标直接采购 #(3002) | 388-0",
+  "zh_oneliner": "Cromínia（GO）一公共机构以免招标直接采购方式采购医疗卫生方面的物资或服务，估算金额约 R$ 7,500，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Cromínia (GO) Health & medical procurement · direct award (dispensa) #(3002) | 388-0",
+  "en_oneliner": "A public buyer in Cromínia (GO) is procuring healthcare goods or services through direct award (dispensa), with an estimated value of about R$ 7,500, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/02073211000180/2026/212": {
+  "zh_title": "Cromínia（GO）工程与基建采购 · 免招标直接采购 #(3007) | 393-0",
+  "zh_oneliner": "Cromínia（GO）一公共机构以免招标直接采购方式采购工程、维修或基础设施方面的服务或物资，估算金额约 R$ 4,800，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Cromínia (GO) Works & infrastructure procurement · direct award (dispensa) #(3007) | 393-0",
+  "en_oneliner": "A public buyer in Cromínia (GO) is procuring works, repairs or infrastructure services through direct award (dispensa), with an estimated value of about R$ 4,800, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/46223699000150/2026/4657": {
+  "zh_title": "Piraju（SP）医疗卫生采购 · 免招标直接采购 #4730",
+  "zh_oneliner": "Piraju（SP）一公共机构以免招标直接采购方式采购医疗卫生方面的物资或服务，估算金额约 R$ 9,120，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Piraju (SP) Health & medical procurement · direct award (dispensa) #4730",
+  "en_oneliner": "A public buyer in Piraju (SP) is procuring healthcare goods or services through direct award (dispensa), with an estimated value of about R$ 9,120, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/31508921000193/2026/2": {
+  "zh_title": "Curitiba（PR）综合服务采购 · 免招标直接采购 · 12月10日截止 #2",
+  "zh_oneliner": "Curitiba（PR）一公共机构以免招标直接采购方式采购专业服务或外包服务，估算金额约 R$ 2.23，提案截止时间为 12月10日 11:20（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Curitiba (PR) Services procurement · direct award (dispensa) · closes Dec 10 #2",
+  "en_oneliner": "A public buyer in Curitiba (PR) is procuring professional or outsourced services through direct award (dispensa), with an estimated value of about R$ 2.23; proposals close Dec 10, 11:20 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/05816630000152/2026/9372": {
+  "zh_title": "Vitória da Conquista（BA）物资与设备采购 · 免招标直接采购 · 12月11日截止 #PCE1905320260022",
+  "zh_oneliner": "Vitória da Conquista（BA）一公共机构以免招标直接采购方式采购物资、设备或耗材，估算金额约 R$ 3,666.44，提案截止时间为 12月11日 15:30（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Vitória da Conquista (BA) Supplies & equipment procurement · direct award (dispensa) · closes Dec 11 #PCE1905320260022",
+  "en_oneliner": "A public buyer in Vitória da Conquista (BA) is procuring supplies, equipment or consumables through direct award (dispensa), with an estimated value of about R$ 3,666.44; proposals close Dec 11, 15:30 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/46482865000132/2026/409": {
+  "zh_title": "Ilhabela（SP）物资与设备采购 · 免招标直接采购 #125",
+  "zh_oneliner": "Ilhabela（SP）一公共机构以免招标直接采购方式采购物资、设备或耗材，估算金额约 R$ 63,640，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Ilhabela (SP) Supplies & equipment procurement · direct award (dispensa) #125",
+  "en_oneliner": "A public buyer in Ilhabela (SP) is procuring supplies, equipment or consumables through direct award (dispensa), with an estimated value of about R$ 63,640, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/76966860000146/2026/343": {
+  "zh_title": "Jacarezinho（PR）工程与基建采购 · 免招标直接采购 #67",
+  "zh_oneliner": "Jacarezinho（PR）一公共机构以免招标直接采购方式采购工程、维修或基础设施方面的服务或物资，估算金额约 R$ 370,000，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Jacarezinho (PR) Works & infrastructure procurement · direct award (dispensa) #67",
+  "en_oneliner": "A public buyer in Jacarezinho (PR) is procuring works, repairs or infrastructure services through direct award (dispensa), with an estimated value of about R$ 370,000, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/11726671000150/2026/104": {
+  "zh_title": "Divinópolis de Goiás（GO）医疗卫生采购 · 免招标直接采购 #(2118) | 333-0",
+  "zh_oneliner": "Divinópolis de Goiás（GO）一公共机构以免招标直接采购方式采购医疗卫生方面的物资或服务，估算金额约 R$ 3,063.37，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Divinópolis de Goiás (GO) Health & medical procurement · direct award (dispensa) #(2118) | 333-0",
+  "en_oneliner": "A public buyer in Divinópolis de Goiás (GO) is procuring healthcare goods or services through direct award (dispensa), with an estimated value of about R$ 3,063.37, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/14530768000181/2026/28": {
+  "zh_title": "Quixadá（CE）医疗卫生采购 · 免招标直接采购 · 12月10日截止 #DP2026/020-CPSMQ",
+  "zh_oneliner": "Quixadá（CE）一公共机构以免招标直接采购方式采购医疗卫生方面的物资或服务，估算金额约 R$ 122,940，提案截止时间为 12月10日 09:29（巴西利亚时间），有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Quixadá (CE) Health & medical procurement · direct award (dispensa) · closes Dec 10 #DP2026/020-CPSMQ",
+  "en_oneliner": "A public buyer in Quixadá (CE) is procuring healthcare goods or services through direct award (dispensa), with an estimated value of about R$ 122,940; proposals close Dec 10, 09:29 (Brasília time), so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/46223699000150/2026/4658": {
+  "zh_title": "Piraju（SP）医疗卫生采购 · 免招标直接采购 #4731",
+  "zh_oneliner": "Piraju（SP）一公共机构以免招标直接采购方式采购医疗卫生方面的物资或服务，估算金额约 R$ 356，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Piraju (SP) Health & medical procurement · direct award (dispensa) #4731",
+  "en_oneliner": "A public buyer in Piraju (SP) is procuring healthcare goods or services through direct award (dispensa), with an estimated value of about R$ 356, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/11726671000150/2026/105": {
+  "zh_title": "Divinópolis de Goiás（GO）医疗卫生采购 · 免招标直接采购 #(2117) | 332-0",
+  "zh_oneliner": "Divinópolis de Goiás（GO）一公共机构以免招标直接采购方式采购医疗卫生方面的物资或服务，估算金额约 R$ 3,544，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Divinópolis de Goiás (GO) Health & medical procurement · direct award (dispensa) #(2117) | 332-0",
+  "en_oneliner": "A public buyer in Divinópolis de Goiás (GO) is procuring healthcare goods or services through direct award (dispensa), with an estimated value of about R$ 3,544, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/87612800000141/2026/1099": {
+  "zh_title": "Três de Maio（RS）医疗卫生采购 · 免招标直接采购 #864",
+  "zh_oneliner": "Três de Maio（RS）一公共机构以免招标直接采购方式采购医疗卫生方面的物资或服务，估算金额约 R$ 2,100，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Três de Maio (RS) Health & medical procurement · direct award (dispensa) #864",
+  "en_oneliner": "A public buyer in Três de Maio (RS) is procuring healthcare goods or services through direct award (dispensa), with an estimated value of about R$ 2,100, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/02073211000180/2026/213": {
+  "zh_title": "Cromínia（GO）交通与车辆采购 · 免招标直接采购 #(3008) | 394-0",
+  "zh_oneliner": "Cromínia（GO）一公共机构以免招标直接采购方式采购车辆、运输或相关设备与服务，估算金额约 R$ 798，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Cromínia (GO) Transport & vehicles procurement · direct award (dispensa) #(3008) | 394-0",
+  "en_oneliner": "A public buyer in Cromínia (GO) is procuring vehicles, transport or related equipment and services through direct award (dispensa), with an estimated value of about R$ 798, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/46223699000150/2026/4659": {
+  "zh_title": "Piraju（SP）医疗卫生采购 · 免招标直接采购 #4732",
+  "zh_oneliner": "Piraju（SP）一公共机构以免招标直接采购方式采购医疗卫生方面的物资或服务，估算金额约 R$ 680，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Piraju (SP) Health & medical procurement · direct award (dispensa) #4732",
+  "en_oneliner": "A public buyer in Piraju (SP) is procuring healthcare goods or services through direct award (dispensa), with an estimated value of about R$ 680, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/45276128000110/2026/4291": {
+  "zh_title": "Araraquara（SP）综合服务采购 · 免招标直接采购 #3339",
+  "zh_oneliner": "Araraquara（SP）一公共机构以免招标直接采购方式采购专业服务或外包服务，估算金额约 R$ 1,750，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Araraquara (SP) Services procurement · direct award (dispensa) #3339",
+  "en_oneliner": "A public buyer in Araraquara (SP) is procuring professional or outsourced services through direct award (dispensa), with an estimated value of about R$ 1,750, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/11726671000150/2026/106": {
+  "zh_title": "Divinópolis de Goiás（GO）医疗卫生采购 · 免招标直接采购 #(2116) | 331-0",
+  "zh_oneliner": "Divinópolis de Goiás（GO）一公共机构以免招标直接采购方式采购医疗卫生方面的物资或服务，估算金额约 R$ 8,401.34，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Divinópolis de Goiás (GO) Health & medical procurement · direct award (dispensa) #(2116) | 331-0",
+  "en_oneliner": "A public buyer in Divinópolis de Goiás (GO) is procuring healthcare goods or services through direct award (dispensa), with an estimated value of about R$ 8,401.34, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/00396895000125/2026/555": {
+  "zh_title": "Campinas（SP）物资与设备采购 · 不经招标直接采购 #95",
+  "zh_oneliner": "Campinas（SP）一公共机构以不经招标直接采购方式采购物资、设备或耗材，估算金额约 R$ 18,837.57，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Campinas (SP) Supplies & equipment procurement · direct award (inexigibilidade) #95",
+  "en_oneliner": "A public buyer in Campinas (SP) is procuring supplies, equipment or consumables through direct award (inexigibilidade), with an estimated value of about R$ 18,837.57, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/02073211000180/2026/209": {
+  "zh_title": "Cromínia（GO）物资与设备采购 · 不经招标直接采购 #(2999) | 8-0",
+  "zh_oneliner": "Cromínia（GO）一公共机构以不经招标直接采购方式采购物资、设备或耗材，估算金额约 R$ 60,000，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Cromínia (GO) Supplies & equipment procurement · direct award (inexigibilidade) #(2999) | 8-0",
+  "en_oneliner": "A public buyer in Cromínia (GO) is procuring supplies, equipment or consumables through direct award (inexigibilidade), with an estimated value of about R$ 60,000, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/02073211000180/2026/210": {
+  "zh_title": "Cromínia（GO）物资与设备采购 · 不经招标直接采购 #(3000) | 9-0",
+  "zh_oneliner": "Cromínia（GO）一公共机构以不经招标直接采购方式采购物资、设备或耗材，估算金额约 R$ 60,000，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Cromínia (GO) Supplies & equipment procurement · direct award (inexigibilidade) #(3000) | 9-0",
+  "en_oneliner": "A public buyer in Cromínia (GO) is procuring supplies, equipment or consumables through direct award (inexigibilidade), with an estimated value of about R$ 60,000, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/14895272000101/2026/32": {
+  "zh_title": "Florianópolis（SC）综合服务采购 · 不经招标直接采购 #30",
+  "zh_oneliner": "Florianópolis（SC）一公共机构以不经招标直接采购方式采购专业服务或外包服务，估算金额约 R$ 11,581，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Florianópolis (SC) Services procurement · direct award (inexigibilidade) #30",
+  "en_oneliner": "A public buyer in Florianópolis (SC) is procuring professional or outsourced services through direct award (inexigibilidade), with an estimated value of about R$ 11,581, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/76105568000139/2026/245": {
+  "zh_title": "Quatro Barras（PR）综合服务采购 · 不经招标直接采购 #PRI 78",
+  "zh_oneliner": "Quatro Barras（PR）一公共机构以不经招标直接采购方式采购专业服务或外包服务，估算金额约 R$ 42,725.22，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Quatro Barras (PR) Services procurement · direct award (inexigibilidade) #PRI 78",
+  "en_oneliner": "A public buyer in Quatro Barras (PR) is procuring professional or outsourced services through direct award (inexigibilidade), with an estimated value of about R$ 42,725.22, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/editais/76205970000195/2026/161": {
+  "zh_title": "Laranjeiras do Sul（PR）物资与设备采购 · 不经招标直接采购 #22",
+  "zh_oneliner": "Laranjeiras do Sul（PR）一公共机构以不经招标直接采购方式采购物资、设备或耗材，估算金额约 R$ 278,623.09，有意参与的中小企业请尽早到 PNCP 官方公告页核对资格与文件要求。",
+  "en_title": "Laranjeiras do Sul (PR) Supplies & equipment procurement · direct award (inexigibilidade) #22",
+  "en_oneliner": "A public buyer in Laranjeiras do Sul (PR) is procuring supplies, equipment or consumables through direct award (inexigibilidade), with an estimated value of about R$ 278,623.09, so interested SMEs should check the eligibility and document requirements on the official PNCP notice page early."
+ },
+ "https://pncp.gov.br/app/contratos/01005917000141/2026/9371": {
+  "zh_title": "Bela Vista de Goiás（GO）医疗卫生采购 · 合同已签 #290709",
+  "zh_oneliner": "Bela Vista de Goiás（GO）一公共机构已就医疗卫生方面的物资或服务签订合同，供应商为 Combustiveis Rossi e Prado LTDA，合同金额约 R$ 450.55，签约于 2026年12月3日，有效期至 2026年12月3日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "Bela Vista de Goiás (GO) Health & medical procurement · signed contract #290709",
+  "en_oneliner": "A public buyer in Bela Vista de Goiás (GO) has signed a contract for healthcare goods or services, awarded to Combustiveis Rossi e Prado LTDA, with a contract value of about R$ 450.55; signed Dec 3, 2026, in force until Dec 3, 2026. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/46177531000155/2026/3871": {
+  "zh_title": "Praia Grande（SP）综合服务采购 · 合同已签 #341",
+  "zh_oneliner": "Praia Grande（SP）一公共机构已就专业服务或外包服务签订合同，供应商为 Bg Locacoes LTDA，合同金额约 R$ 1,455,550，签约于 2026年12月2日，有效期至 2027年1月1日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "Praia Grande (SP) Services procurement · signed contract #341",
+  "en_oneliner": "A public buyer in Praia Grande (SP) has signed a contract for professional or outsourced services, awarded to Bg Locacoes LTDA, with a contract value of about R$ 1,455,550; signed Dec 2, 2026, in force until Jan 1, 2027. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/56089790000188/2026/708": {
+  "zh_title": "São Paulo（SP）物资与设备采购 · 合同已签 #00024",
+  "zh_oneliner": "São Paulo（SP）一公共机构已就物资、设备或耗材签订合同，供应商为 Vivian Mara Marcondes & Cia LTDA，合同金额约 R$ 2,040，签约于 2026年12月3日，有效期至 2027年5月2日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "São Paulo (SP) Supplies & equipment procurement · signed contract #00024",
+  "en_oneliner": "A public buyer in São Paulo (SP) has signed a contract for supplies, equipment or consumables, awarded to Vivian Mara Marcondes & Cia LTDA, with a contract value of about R$ 2,040; signed Dec 3, 2026, in force until May 2, 2027. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/60453032000174/2026/519": {
+  "zh_title": "São Paulo（SP）物资与设备采购 · 合同已签 #2026NE001325",
+  "zh_oneliner": "São Paulo（SP）一公共机构已就物资、设备或耗材签订合同，供应商为 Tupiratins Materiais Escolares LTDA，合同金额约 R$ 291，签约于 2026年10月6日，有效期至 2026年12月31日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "São Paulo (SP) Supplies & equipment procurement · signed contract #2026NE001325",
+  "en_oneliner": "A public buyer in São Paulo (SP) has signed a contract for supplies, equipment or consumables, awarded to Tupiratins Materiais Escolares LTDA, with a contract value of about R$ 291; signed Oct 6, 2026, in force until Dec 31, 2026. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/43776491000170/2026/573": {
+  "zh_title": "São Paulo（SP）物资与设备采购 · 合同已签 #80275",
+  "zh_oneliner": "São Paulo（SP）一公共机构已就物资、设备或耗材签订合同，供应商为 Idexx Brasil Laboratorios LTDA.，合同金额约 R$ 50,000，签约于 2026年3月16日，有效期至 2026年5月18日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "São Paulo (SP) Supplies & equipment procurement · signed contract #80275",
+  "en_oneliner": "A public buyer in São Paulo (SP) has signed a contract for supplies, equipment or consumables, awarded to Idexx Brasil Laboratorios LTDA., with a contract value of about R$ 50,000; signed Mar 16, 2026, in force until May 18, 2026. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/46374500000194/2026/17616": {
+  "zh_title": "Marília（SP）物资与设备采购 · 合同已签 #2026NE001238",
+  "zh_oneliner": "Marília（SP）一公共机构已就物资、设备或耗材签订合同，供应商为 Produtos Roche Quimicos e Farmaceuticos S a，合同金额约 R$ 133,448.84，签约于 2026年8月13日，有效期至 2026年12月31日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "Marília (SP) Supplies & equipment procurement · signed contract #2026NE001238",
+  "en_oneliner": "A public buyer in Marília (SP) has signed a contract for supplies, equipment or consumables, awarded to Produtos Roche Quimicos e Farmaceuticos S a, with a contract value of about R$ 133,448.84; signed Aug 13, 2026, in force until Dec 31, 2026. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/65712077000130/2026/63": {
+  "zh_title": "Pontalinda（SP）教育采购 · 合同已签 #6002",
+  "zh_oneliner": "Pontalinda（SP）一公共机构已就教育方面的物资或服务签订合同，供应商为 Cooperativa de Agricultura Familiar de Fernandopol，合同金额约 R$ 251.82，签约于 2026年11月3日，有效期至 2026年11月3日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "Pontalinda (SP) Education procurement · signed contract #6002",
+  "en_oneliner": "A public buyer in Pontalinda (SP) has signed a contract for education-related goods or services, awarded to Cooperativa de Agricultura Familiar de Fernandopol, with a contract value of about R$ 251.82; signed Nov 3, 2026, in force until Nov 3, 2026. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/36350312000172/2026/104": {
+  "zh_title": "São Domingos do Norte（ES）综合服务采购 · 合同已签 #000122",
+  "zh_oneliner": "São Domingos do Norte（ES）一公共机构已就专业服务或外包服务签订合同，供应商为 Rogã‰rio Vieira，合同金额约 R$ 244,000，签约于 2026年12月4日，有效期至 2027年12月4日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "São Domingos do Norte (ES) Services procurement · signed contract #000122",
+  "en_oneliner": "A public buyer in São Domingos do Norte (ES) has signed a contract for professional or outsourced services, awarded to Rogã‰rio Vieira, with a contract value of about R$ 244,000; signed Dec 4, 2026, in force until Dec 4, 2027. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/44563583000134/2026/2568": {
+  "zh_title": "Ipaussu（SP）医疗卫生采购 · 合同已签 #9445-0/2026",
+  "zh_oneliner": "Ipaussu（SP）一公共机构已就医疗卫生方面的物资或服务签订合同，供应商为 Repress Distribuidora de Medicamentos EIRELI，合同金额约 R$ 7,402.20，签约于 2026年12月7日，有效期至 2026年12月7日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "Ipaussu (SP) Health & medical procurement · signed contract #9445-0/2026",
+  "en_oneliner": "A public buyer in Ipaussu (SP) has signed a contract for healthcare goods or services, awarded to Repress Distribuidora de Medicamentos EIRELI, with a contract value of about R$ 7,402.20; signed Dec 7, 2026, in force until Dec 7, 2026. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/12053489000149/2026/254": {
+  "zh_title": "Jataí（GO）医疗卫生采购 · 合同已签 #992",
+  "zh_oneliner": "Jataí（GO）一公共机构已就医疗卫生方面的物资或服务签订合同，供应商为 Amor Vida e Saude LTDA，合同金额约 R$ 1,041,128，签约于 2026年11月25日，有效期至 2027年11月24日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "Jataí (GO) Health & medical procurement · signed contract #992",
+  "en_oneliner": "A public buyer in Jataí (GO) has signed a contract for healthcare goods or services, awarded to Amor Vida e Saude LTDA, with a contract value of about R$ 1,041,128; signed Nov 25, 2026, in force until Nov 24, 2027. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/13195862000169/2026/149": {
+  "zh_title": "Rafael Jambeiro（BA）教育采购 · 合同已签 #171/2026",
+  "zh_oneliner": "Rafael Jambeiro（BA）一公共机构已就教育方面的物资或服务签订合同，供应商为 Rede Souza de Supermercado LTDA，合同金额约 R$ 58,660.35，签约于 2026年9月9日，有效期至 2026年12月31日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "Rafael Jambeiro (BA) Education procurement · signed contract #171/2026",
+  "en_oneliner": "A public buyer in Rafael Jambeiro (BA) has signed a contract for education-related goods or services, awarded to Rede Souza de Supermercado LTDA, with a contract value of about R$ 58,660.35; signed Sep 9, 2026, in force until Dec 31, 2026. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/10764307000112/2026/566": {
+  "zh_title": "Salvador（BA）综合服务采购 · 合同已签 #2026NE000834",
+  "zh_oneliner": "Salvador（BA）一公共机构已就专业服务或外包服务签订合同，供应商为 Lambertiny Servicos e Comercio LTDA，合同金额约 R$ 59,087.51，签约于 2026年11月18日，有效期至 2026年12月31日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "Salvador (BA) Services procurement · signed contract #2026NE000834",
+  "en_oneliner": "A public buyer in Salvador (BA) has signed a contract for professional or outsourced services, awarded to Lambertiny Servicos e Comercio LTDA, with a contract value of about R$ 59,087.51; signed Nov 18, 2026, in force until Dec 31, 2026. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/76105527000142/2026/181": {
+  "zh_title": "Balsa Nova（PR）医疗卫生采购 · 合同已签 #133",
+  "zh_oneliner": "Balsa Nova（PR）一公共机构已就医疗卫生方面的物资或服务签订合同，供应商为 Manupa Comercio, Exportacao, Importacao de Equipamentos e Veiculos Adaptados Eir，合同金额约 R$ 379,000，签约于 2026年12月4日，有效期至 2026年12月31日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "Balsa Nova (PR) Health & medical procurement · signed contract #133",
+  "en_oneliner": "A public buyer in Balsa Nova (PR) has signed a contract for healthcare goods or services, awarded to Manupa Comercio, Exportacao, Importacao de Equipamentos e Veiculos Adaptados Eir, with a contract value of about R$ 379,000; signed Dec 4, 2026, in force until Dec 31, 2026. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/23563067000130/2026/216": {
+  "zh_title": "Eusébio（CE）教育采购 · 合同已签 #15092615",
+  "zh_oneliner": "Eusébio（CE）一公共机构已就教育方面的物资或服务签订合同，供应商为 Js Frota Distribuidora LTDA，合同金额约 R$ 237,238.70，签约于 2026年11月12日，有效期至 2027年11月12日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "Eusébio (CE) Education procurement · signed contract #15092615",
+  "en_oneliner": "A public buyer in Eusébio (CE) has signed a contract for education-related goods or services, awarded to Js Frota Distribuidora LTDA, with a contract value of about R$ 237,238.70; signed Nov 12, 2026, in force until Nov 12, 2027. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/17879859000115/2026/1331": {
+  "zh_title": "Alfenas（MG）物资与设备采购 · 合同已签 #2026NE001655",
+  "zh_oneliner": "Alfenas（MG）一公共机构已就物资、设备或耗材签订合同，供应商为 Max Quality Comercio LTDA，合同金额约 R$ 6.05，签约于 2026年12月1日，有效期至 2026年12月31日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "Alfenas (MG) Supplies & equipment procurement · signed contract #2026NE001655",
+  "en_oneliner": "A public buyer in Alfenas (MG) has signed a contract for supplies, equipment or consumables, awarded to Max Quality Comercio LTDA, with a contract value of about R$ 6.05; signed Dec 1, 2026, in force until Dec 31, 2026. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/17879859000115/2026/1332": {
+  "zh_title": "Alfenas（MG）医疗卫生采购 · 合同已签 #2026NE001660",
+  "zh_oneliner": "Alfenas（MG）一公共机构已就医疗卫生方面的物资或服务签订合同，供应商为 Qualy Comercial LTDA，合同金额约 R$ 191.20，签约于 2026年12月1日，有效期至 2026年12月31日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "Alfenas (MG) Health & medical procurement · signed contract #2026NE001660",
+  "en_oneliner": "A public buyer in Alfenas (MG) has signed a contract for healthcare goods or services, awarded to Qualy Comercial LTDA, with a contract value of about R$ 191.20; signed Dec 1, 2026, in force until Dec 31, 2026. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/57263949000100/2026/337": {
+  "zh_title": "Iaras（SP）物资与设备采购 · 合同已签 #6385/2026",
+  "zh_oneliner": "Iaras（SP）一公共机构已就物资、设备或耗材签订合同，供应商为 Prefeitura Municipal da Estancia Hidromineral de Aguas de Santa Barbara，合同金额约 R$ 800，签约于 2026年7月24日，有效期至 2026年8月31日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "Iaras (SP) Supplies & equipment procurement · signed contract #6385/2026",
+  "en_oneliner": "A public buyer in Iaras (SP) has signed a contract for supplies, equipment or consumables, awarded to Prefeitura Municipal da Estancia Hidromineral de Aguas de Santa Barbara, with a contract value of about R$ 800; signed Jul 24, 2026, in force until Aug 31, 2026. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/17879859000115/2026/1333": {
+  "zh_title": "Alfenas（MG）物资与设备采购 · 合同已签 #2026NE001651",
+  "zh_oneliner": "Alfenas（MG）一公共机构已就物资、设备或耗材签订合同，供应商为 Apice Cientifica LTDA，合同金额约 R$ 500.16，签约于 2026年12月1日，有效期至 2026年12月31日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "Alfenas (MG) Supplies & equipment procurement · signed contract #2026NE001651",
+  "en_oneliner": "A public buyer in Alfenas (MG) has signed a contract for supplies, equipment or consumables, awarded to Apice Cientifica LTDA, with a contract value of about R$ 500.16; signed Dec 1, 2026, in force until Dec 31, 2026. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/76282656000106/2026/823": {
+  "zh_title": "Maringá（PR）综合服务采购 · 合同已签 #1071",
+  "zh_oneliner": "Maringá（PR）一公共机构已就专业服务或外包服务签订合同，供应商为 Dayhara Ribeiro Martins，合同金额约 R$ 9,600，签约于 2026年12月1日，有效期至 2028年11月30日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "Maringá (PR) Services procurement · signed contract #1071",
+  "en_oneliner": "A public buyer in Maringá (PR) has signed a contract for professional or outsourced services, awarded to Dayhara Ribeiro Martins, with a contract value of about R$ 9,600; signed Dec 1, 2026, in force until Nov 30, 2028. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/17879859000115/2026/1334": {
+  "zh_title": "Alfenas（MG）物资与设备采购 · 合同已签 #2026NE001653",
+  "zh_oneliner": "Alfenas（MG）一公共机构已就物资、设备或耗材签订合同，供应商为 Per-lab Industria e Comercio de Vidros Para Labs LTDA，合同金额约 R$ 853.32，签约于 2026年12月1日，有效期至 2026年12月31日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "Alfenas (MG) Supplies & equipment procurement · signed contract #2026NE001653",
+  "en_oneliner": "A public buyer in Alfenas (MG) has signed a contract for supplies, equipment or consumables, awarded to Per-lab Industria e Comercio de Vidros Para Labs LTDA, with a contract value of about R$ 853.32; signed Dec 1, 2026, in force until Dec 31, 2026. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/00394452000103/2026/10110": {
+  "zh_title": "Natal（RN）交通与车辆采购 · 合同已签 #01134",
+  "zh_oneliner": "Natal（RN）一公共机构已就车辆、运输或相关设备与服务签订合同，供应商为 Janssen Gonzaga Silveira de Souza，合同金额约 R$ 174,000，签约于 2026年9月4日，有效期至 2027年2月28日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "Natal (RN) Transport & vehicles procurement · signed contract #01134",
+  "en_oneliner": "A public buyer in Natal (RN) has signed a contract for vehicles, transport or related equipment and services, awarded to Janssen Gonzaga Silveira de Souza, with a contract value of about R$ 174,000; signed Sep 4, 2026, in force until Feb 28, 2027. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/17879859000115/2026/1335": {
+  "zh_title": "Alfenas（MG）物资与设备采购 · 合同已签 #2026NE001652",
+  "zh_oneliner": "Alfenas（MG）一公共机构已就物资、设备或耗材签订合同，供应商为 Calibry Metrologia Comercio e Calibracao LTDA，合同金额约 R$ 516.55，签约于 2026年12月1日，有效期至 2026年12月31日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "Alfenas (MG) Supplies & equipment procurement · signed contract #2026NE001652",
+  "en_oneliner": "A public buyer in Alfenas (MG) has signed a contract for supplies, equipment or consumables, awarded to Calibry Metrologia Comercio e Calibracao LTDA, with a contract value of about R$ 516.55; signed Dec 1, 2026, in force until Dec 31, 2026. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/17879859000115/2026/1336": {
+  "zh_title": "Alfenas（MG）医疗卫生采购 · 合同已签 #2026NE001659",
+  "zh_oneliner": "Alfenas（MG）一公共机构已就医疗卫生方面的物资或服务签订合同，供应商为 Alfalagos LTDA.，合同金额约 R$ 80.60，签约于 2026年12月1日，有效期至 2026年12月31日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "Alfenas (MG) Health & medical procurement · signed contract #2026NE001659",
+  "en_oneliner": "A public buyer in Alfenas (MG) has signed a contract for healthcare goods or services, awarded to Alfalagos LTDA., with a contract value of about R$ 80.60; signed Dec 1, 2026, in force until Dec 31, 2026. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/17879859000115/2026/1337": {
+  "zh_title": "Alfenas（MG）物资与设备采购 · 合同已签 #2026NE001656",
+  "zh_oneliner": "Alfenas（MG）一公共机构已就物资、设备或耗材签订合同，供应商为 Pablo Luis Martins，合同金额约 R$ 985.95，签约于 2026年12月1日，有效期至 2026年12月31日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "Alfenas (MG) Supplies & equipment procurement · signed contract #2026NE001656",
+  "en_oneliner": "A public buyer in Alfenas (MG) has signed a contract for supplies, equipment or consumables, awarded to Pablo Luis Martins, with a contract value of about R$ 985.95; signed Dec 1, 2026, in force until Dec 31, 2026. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/10462208000186/2026/18": {
+  "zh_title": "Pires Ferreira（CE）医疗卫生采购 · 合同已签 #20260729.01",
+  "zh_oneliner": "Pires Ferreira（CE）一公共机构已就医疗卫生方面的物资或服务签订合同，供应商为 J. Estacio de Oliveira Comercio e Servicos LTDA，合同金额约 R$ 4,968，签约于 2026年7月29日，有效期至 2027年7月29日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "Pires Ferreira (CE) Health & medical procurement · signed contract #20260729.01",
+  "en_oneliner": "A public buyer in Pires Ferreira (CE) has signed a contract for healthcare goods or services, awarded to J. Estacio de Oliveira Comercio e Servicos LTDA, with a contract value of about R$ 4,968; signed Jul 29, 2026, in force until Jul 29, 2027. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/17879859000115/2026/1338": {
+  "zh_title": "Alfenas（MG）食品与餐饮采购 · 合同已签 #2026NE001657",
+  "zh_oneliner": "Alfenas（MG）一公共机构已就食品、餐饮或相关物资签订合同，供应商为 Santana Comercio de Utilidades Domesticas LTDA，合同金额约 R$ 332.50，签约于 2026年12月1日，有效期至 2026年12月31日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "Alfenas (MG) Food & catering procurement · signed contract #2026NE001657",
+  "en_oneliner": "A public buyer in Alfenas (MG) has signed a contract for food, catering or related supplies, awarded to Santana Comercio de Utilidades Domesticas LTDA, with a contract value of about R$ 332.50; signed Dec 1, 2026, in force until Dec 31, 2026. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/87612784000197/2026/151": {
+  "zh_title": "Alecrim（RS）教育采购 · 合同已签 #160",
+  "zh_oneliner": "Alecrim（RS）一公共机构已就教育方面的物资或服务签订合同，供应商为 Cooperativa Triticola Santa Rosa LTDA - Cotrirosa，合同金额约 R$ 4,622.80，签约于 2026年12月2日，有效期至 2027年1月1日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "Alecrim (RS) Education procurement · signed contract #160",
+  "en_oneliner": "A public buyer in Alecrim (RS) has signed a contract for education-related goods or services, awarded to Cooperativa Triticola Santa Rosa LTDA - Cotrirosa, with a contract value of about R$ 4,622.80; signed Dec 2, 2026, in force until Jan 1, 2027. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/01005917000141/2026/9372": {
+  "zh_title": "Bela Vista de Goiás（GO）物资与设备采购 · 合同已签 #290710",
+  "zh_oneliner": "Bela Vista de Goiás（GO）一公共机构已就物资、设备或耗材签订合同，供应商为 Combustiveis Rossi e Prado LTDA，合同金额约 R$ 4,781.33，签约于 2026年12月3日，有效期至 2026年12月3日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "Bela Vista de Goiás (GO) Supplies & equipment procurement · signed contract #290710",
+  "en_oneliner": "A public buyer in Bela Vista de Goiás (GO) has signed a contract for supplies, equipment or consumables, awarded to Combustiveis Rossi e Prado LTDA, with a contract value of about R$ 4,781.33; signed Dec 3, 2026, in force until Dec 3, 2026. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/46384111000140/2026/2198": {
+  "zh_title": "Mogi Mirim（SP）食品与餐饮采购 · 合同已签 #2026NE001849",
+  "zh_oneliner": "Mogi Mirim（SP）一公共机构已就食品、餐饮或相关物资签订合同，供应商为 Cook Marmitaria e Alimentos LTDA，合同金额约 R$ 2,152.64，签约于 2026年8月1日，有效期至 2026年12月31日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "Mogi Mirim (SP) Food & catering procurement · signed contract #2026NE001849",
+  "en_oneliner": "A public buyer in Mogi Mirim (SP) has signed a contract for food, catering or related supplies, awarded to Cook Marmitaria e Alimentos LTDA, with a contract value of about R$ 2,152.64; signed Aug 1, 2026, in force until Dec 31, 2026. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/43776491000170/2026/574": {
+  "zh_title": "São Paulo（SP）物资与设备采购 · 合同已签 #82226",
+  "zh_oneliner": "São Paulo（SP）一公共机构已就物资、设备或耗材签订合同，供应商为 Eco Sea Servicos Aquaviarios LTDA，合同金额约 R$ 13,440，签约于 2026年10月27日，有效期至 2027年1月27日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "São Paulo (SP) Supplies & equipment procurement · signed contract #82226",
+  "en_oneliner": "A public buyer in São Paulo (SP) has signed a contract for supplies, equipment or consumables, awarded to Eco Sea Servicos Aquaviarios LTDA, with a contract value of about R$ 13,440; signed Oct 27, 2026, in force until Jan 27, 2027. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/07924551000190/2026/4": {
+  "zh_title": "Palmas（TO）物资与设备采购 · 合同已签 #000299/2026",
+  "zh_oneliner": "Palmas（TO）一公共机构已就物资、设备或耗材签订合同，供应商为 Vectra Work Industria e Comercio de Uniformes e Equipamentos de Protecao Individual LTDA，合同金额约 R$ 100,700，签约于 2026年3月27日，有效期至 2027年3月26日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "Palmas (TO) Supplies & equipment procurement · signed contract #000299/2026",
+  "en_oneliner": "A public buyer in Palmas (TO) has signed a contract for supplies, equipment or consumables, awarded to Vectra Work Industria e Comercio de Uniformes e Equipamentos de Protecao Individual LTDA, with a contract value of about R$ 100,700; signed Mar 27, 2026, in force until Mar 26, 2027. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/10462208000186/2026/19": {
+  "zh_title": "Pires Ferreira（CE）医疗卫生采购 · 合同已签 #20260729.02",
+  "zh_oneliner": "Pires Ferreira（CE）一公共机构已就医疗卫生方面的物资或服务签订合同，供应商为 Nacional Veiculos e Servicos LTDA，合同金额约 R$ 195,000，签约于 2026年7月29日，有效期至 2027年7月29日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "Pires Ferreira (CE) Health & medical procurement · signed contract #20260729.02",
+  "en_oneliner": "A public buyer in Pires Ferreira (CE) has signed a contract for healthcare goods or services, awarded to Nacional Veiculos e Servicos LTDA, with a contract value of about R$ 195,000; signed Jul 29, 2026, in force until Jul 29, 2027. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/contratos/01738772000198/2026/44": {
+  "zh_title": "Cavalcante（GO）物资与设备采购 · 合同已签 #133",
+  "zh_oneliner": "Cavalcante（GO）一公共机构已就物资、设备或耗材签订合同，供应商为 Petkov Global Brands LTDA，合同金额约 R$ 183,255，签约于 2026年12月2日，有效期至 2027年6月30日。这是已成交的市场信号，合同全文与履约信息见 PNCP 官方合同页。",
+  "en_title": "Cavalcante (GO) Supplies & equipment procurement · signed contract #133",
+  "en_oneliner": "A public buyer in Cavalcante (GO) has signed a contract for supplies, equipment or consumables, awarded to Petkov Global Brands LTDA, with a contract value of about R$ 183,255; signed Dec 2, 2026, in force until Jun 30, 2027. It is a closed deal rather than an open tender; see the official PNCP contract page for the full text and performance details."
+ },
+ "https://pncp.gov.br/app/atas/18666750000162/2026/80/6": {
+  "zh_title": "Itamonte 信息技术采购 · 价格登记 Ata 408/2026",
+  "zh_oneliner": "Itamonte的信息技术设备、系统或服务价格登记（Ata 408/2026）现行有效，有效期至 2027年12月2日。中小企业可到 PNCP 官方页面查看登记价格与供应商，并了解参与（adesão）方式。",
+  "en_title": "Itamonte IT procurement · price registration ata 408/2026",
+  "en_oneliner": "A price registration record (ata 408/2026) for IT equipment, systems or services published by Itamonte is currently in force until Dec 2, 2027. SMEs can check the registered prices and suppliers on the official PNCP page and see how to join (adesão)."
+ },
+ "https://pncp.gov.br/app/atas/46710422000151/2026/1227/1": {
+  "zh_title": "Ituverava 工程与基建采购 · 价格登记 Ata 177",
+  "zh_oneliner": "Ituverava的工程、维修或基础设施方面的服务或物资价格登记（Ata 177）现行有效，有效期至 2027年10月18日。中小企业可到 PNCP 官方页面查看登记价格与供应商，并了解参与（adesão）方式。",
+  "en_title": "Ituverava Works & infrastructure procurement · price registration ata 177",
+  "en_oneliner": "A price registration record (ata 177) for works, repairs or infrastructure services published by Ituverava is currently in force until Oct 18, 2027. SMEs can check the registered prices and suppliers on the official PNCP page and see how to join (adesão)."
+ },
+ "https://pncp.gov.br/app/atas/18666750000162/2026/80/7": {
+  "zh_title": "Itamonte 信息技术采购 · 价格登记 Ata 399/2026",
+  "zh_oneliner": "Itamonte的信息技术设备、系统或服务价格登记（Ata 399/2026）现行有效，有效期至 2027年12月2日。中小企业可到 PNCP 官方页面查看登记价格与供应商，并了解参与（adesão）方式。",
+  "en_title": "Itamonte IT procurement · price registration ata 399/2026",
+  "en_oneliner": "A price registration record (ata 399/2026) for IT equipment, systems or services published by Itamonte is currently in force until Dec 2, 2027. SMEs can check the registered prices and suppliers on the official PNCP page and see how to join (adesão)."
+ },
+ "https://pncp.gov.br/app/atas/46710422000151/2026/1227/2": {
+  "zh_title": "Ituverava 工程与基建采购 · 价格登记 Ata 176",
+  "zh_oneliner": "Ituverava的工程、维修或基础设施方面的服务或物资价格登记（Ata 176）现行有效，有效期至 2027年10月18日。中小企业可到 PNCP 官方页面查看登记价格与供应商，并了解参与（adesão）方式。",
+  "en_title": "Ituverava Works & infrastructure procurement · price registration ata 176",
+  "en_oneliner": "A price registration record (ata 176) for works, repairs or infrastructure services published by Ituverava is currently in force until Oct 18, 2027. SMEs can check the registered prices and suppliers on the official PNCP page and see how to join (adesão)."
+ },
+ "https://pncp.gov.br/app/atas/18666750000162/2026/80/8": {
+  "zh_title": "Itamonte 信息技术采购 · 价格登记 Ata 400/2026",
+  "zh_oneliner": "Itamonte的信息技术设备、系统或服务价格登记（Ata 400/2026）现行有效，有效期至 2027年12月2日。中小企业可到 PNCP 官方页面查看登记价格与供应商，并了解参与（adesão）方式。",
+  "en_title": "Itamonte IT procurement · price registration ata 400/2026",
+  "en_oneliner": "A price registration record (ata 400/2026) for IT equipment, systems or services published by Itamonte is currently in force until Dec 2, 2027. SMEs can check the registered prices and suppliers on the official PNCP page and see how to join (adesão)."
+ },
+ "https://pncp.gov.br/app/atas/27165745000167/2026/168/1": {
+  "zh_title": "Barra de Sao Francisco 综合服务采购 · 价格登记 Ata 000089",
+  "zh_oneliner": "Barra de Sao Francisco的专业服务或外包服务价格登记（Ata 000089）现行有效，有效期至 2027年12月1日。中小企业可到 PNCP 官方页面查看登记价格与供应商，并了解参与（adesão）方式。",
+  "en_title": "Barra de Sao Francisco Services procurement · price registration ata 000089",
+  "en_oneliner": "A price registration record (ata 000089) for professional or outsourced services published by Barra de Sao Francisco is currently in force until Dec 1, 2027. SMEs can check the registered prices and suppliers on the official PNCP page and see how to join (adesão)."
+ },
+ "https://pncp.gov.br/app/atas/18666750000162/2026/80/9": {
+  "zh_title": "Itamonte 信息技术采购 · 价格登记 Ata 411/2026",
+  "zh_oneliner": "Itamonte的信息技术设备、系统或服务价格登记（Ata 411/2026）现行有效，有效期至 2027年12月2日。中小企业可到 PNCP 官方页面查看登记价格与供应商，并了解参与（adesão）方式。",
+  "en_title": "Itamonte IT procurement · price registration ata 411/2026",
+  "en_oneliner": "A price registration record (ata 411/2026) for IT equipment, systems or services published by Itamonte is currently in force until Dec 2, 2027. SMEs can check the registered prices and suppliers on the official PNCP page and see how to join (adesão)."
+ },
+ "https://pncp.gov.br/app/atas/18666750000162/2026/80/10": {
+  "zh_title": "Itamonte 信息技术采购 · 价格登记 Ata 401/2026",
+  "zh_oneliner": "Itamonte的信息技术设备、系统或服务价格登记（Ata 401/2026）现行有效，有效期至 2027年12月2日。中小企业可到 PNCP 官方页面查看登记价格与供应商，并了解参与（adesão）方式。",
+  "en_title": "Itamonte IT procurement · price registration ata 401/2026",
+  "en_oneliner": "A price registration record (ata 401/2026) for IT equipment, systems or services published by Itamonte is currently in force until Dec 2, 2027. SMEs can check the registered prices and suppliers on the official PNCP page and see how to join (adesão)."
+ },
+ "https://pncp.gov.br/app/atas/46710422000151/2026/1227/3": {
+  "zh_title": "Ituverava 工程与基建采购 · 价格登记 Ata 175",
+  "zh_oneliner": "Ituverava的工程、维修或基础设施方面的服务或物资价格登记（Ata 175）现行有效，有效期至 2027年10月18日。中小企业可到 PNCP 官方页面查看登记价格与供应商，并了解参与（adesão）方式。",
+  "en_title": "Ituverava Works & infrastructure procurement · price registration ata 175",
+  "en_oneliner": "A price registration record (ata 175) for works, repairs or infrastructure services published by Ituverava is currently in force until Oct 18, 2027. SMEs can check the registered prices and suppliers on the official PNCP page and see how to join (adesão)."
+ },
+ "https://pncp.gov.br/app/atas/18666750000162/2026/80/11": {
+  "zh_title": "Itamonte 信息技术采购 · 价格登记 Ata 402/2026",
+  "zh_oneliner": "Itamonte的信息技术设备、系统或服务价格登记（Ata 402/2026）现行有效，有效期至 2027年12月2日。中小企业可到 PNCP 官方页面查看登记价格与供应商，并了解参与（adesão）方式。",
+  "en_title": "Itamonte IT procurement · price registration ata 402/2026",
+  "en_oneliner": "A price registration record (ata 402/2026) for IT equipment, systems or services published by Itamonte is currently in force until Dec 2, 2027. SMEs can check the registered prices and suppliers on the official PNCP page and see how to join (adesão)."
+ },
+ "https://pncp.gov.br/app/atas/46710422000151/2026/1227/4": {
+  "zh_title": "Ituverava 工程与基建采购 · 价格登记 Ata 174",
+  "zh_oneliner": "Ituverava的工程、维修或基础设施方面的服务或物资价格登记（Ata 174）现行有效，有效期至 2027年10月18日。中小企业可到 PNCP 官方页面查看登记价格与供应商，并了解参与（adesão）方式。",
+  "en_title": "Ituverava Works & infrastructure procurement · price registration ata 174",
+  "en_oneliner": "A price registration record (ata 174) for works, repairs or infrastructure services published by Ituverava is currently in force until Oct 18, 2027. SMEs can check the registered prices and suppliers on the official PNCP page and see how to join (adesão)."
+ },
+ "https://pncp.gov.br/app/atas/18666750000162/2026/99/1": {
+  "zh_title": "Itamonte 工程与基建采购 · 价格登记 Ata 413/2026",
+  "zh_oneliner": "Itamonte的工程、维修或基础设施方面的服务或物资价格登记（Ata 413/2026）现行有效，有效期至 2027年12月2日。中小企业可到 PNCP 官方页面查看登记价格与供应商，并了解参与（adesão）方式。",
+  "en_title": "Itamonte Works & infrastructure procurement · price registration ata 413/2026",
+  "en_oneliner": "A price registration record (ata 413/2026) for works, repairs or infrastructure services published by Itamonte is currently in force until Dec 2, 2027. SMEs can check the registered prices and suppliers on the official PNCP page and see how to join (adesão)."
+ },
+ "https://pncp.gov.br/app/atas/28531762000133/2025/154/2": {
+  "zh_title": "Araruama 信息技术采购 · 价格登记 Ata TERMO ADITIVO - ATA 051/2025",
+  "zh_oneliner": "Araruama的信息技术设备、系统或服务价格登记（Ata TERMO ADITIVO - ATA 051/2025）现行有效，有效期至 2027年11月29日。中小企业可到 PNCP 官方页面查看登记价格与供应商，并了解参与（adesão）方式。",
+  "en_title": "Araruama IT procurement · price registration ata TERMO ADITIVO - ATA 051/2025",
+  "en_oneliner": "A price registration record (ata TERMO ADITIVO - ATA 051/2025) for IT equipment, systems or services published by Araruama is currently in force until Nov 29, 2027. SMEs can check the registered prices and suppliers on the official PNCP page and see how to join (adesão)."
+ },
+ "https://pncp.gov.br/app/atas/14688861000119/2026/73/9": {
+  "zh_title": "Consorcio Intermunicipal Velho Coronel - Cvc 物资与设备采购 · 价格登记 Ata 217",
+  "zh_oneliner": "该机构的物资、设备或耗材价格登记（Ata 217）现行有效，有效期至 2027年12月6日。中小企业可到 PNCP 官方页面查看登记价格与供应商，并了解参与（adesão）方式。",
+  "en_title": "Consorcio Intermunicipal Velho Coronel - Cvc Supplies & equipment procurement · price registration ata 217",
+  "en_oneliner": "A price registration record (ata 217) for supplies, equipment or consumables published by the responsible body is currently in force until Dec 6, 2027. SMEs can check the registered prices and suppliers on the official PNCP page and see how to join (adesão)."
+ },
+ "https://pncp.gov.br/app/atas/01612602000162/2026/94/1": {
+  "zh_title": "Pajeu do Piaui 综合服务采购 · 价格登记 Ata 31",
+  "zh_oneliner": "Pajeu do Piaui的专业服务或外包服务价格登记（Ata 31）现行有效，有效期至 2027年12月7日。中小企业可到 PNCP 官方页面查看登记价格与供应商，并了解参与（adesão）方式。",
+  "en_title": "Pajeu do Piaui Services procurement · price registration ata 31",
+  "en_oneliner": "A price registration record (ata 31) for professional or outsourced services published by Pajeu do Piaui is currently in force until Dec 7, 2027. SMEs can check the registered prices and suppliers on the official PNCP page and see how to join (adesão)."
+ },
+ "https://pncp.gov.br/app/atas/76970383000192/2026/99/1": {
+  "zh_title": "Jardim Olinda 物资与设备采购 · 价格登记 Ata 232",
+  "zh_oneliner": "Jardim Olinda的物资、设备或耗材价格登记（Ata 232）现行有效，有效期至 2027年12月7日。中小企业可到 PNCP 官方页面查看登记价格与供应商，并了解参与（adesão）方式。",
+  "en_title": "Jardim Olinda Supplies & equipment procurement · price registration ata 232",
+  "en_oneliner": "A price registration record (ata 232) for supplies, equipment or consumables published by Jardim Olinda is currently in force until Dec 7, 2027. SMEs can check the registered prices and suppliers on the official PNCP page and see how to join (adesão)."
+ },
+ "https://pncp.gov.br/app/atas/44531788000138/2026/175/10": {
+  "zh_title": "Lins 医疗卫生采购 · 价格登记 Ata 143",
+  "zh_oneliner": "Lins的医疗卫生方面的物资或服务价格登记（Ata 143）现行有效，有效期至 2027年12月1日。中小企业可到 PNCP 官方页面查看登记价格与供应商，并了解参与（adesão）方式。",
+  "en_title": "Lins Health & medical procurement · price registration ata 143",
+  "en_oneliner": "A price registration record (ata 143) for healthcare goods or services published by Lins is currently in force until Dec 1, 2027. SMEs can check the registered prices and suppliers on the official PNCP page and see how to join (adesão)."
+ },
+ "https://pncp.gov.br/app/atas/18666750000162/2026/103/1": {
+  "zh_title": "Itamonte 教育采购 · 价格登记 Ata 415/2026",
+  "zh_oneliner": "Itamonte的教育方面的物资或服务价格登记（Ata 415/2026）现行有效，有效期至 2027年12月2日。中小企业可到 PNCP 官方页面查看登记价格与供应商，并了解参与（adesão）方式。",
+  "en_title": "Itamonte Education procurement · price registration ata 415/2026",
+  "en_oneliner": "A price registration record (ata 415/2026) for education-related goods or services published by Itamonte is currently in force until Dec 2, 2027. SMEs can check the registered prices and suppliers on the official PNCP page and see how to join (adesão)."
+ },
+ "https://pncp.gov.br/app/atas/14688861000119/2026/73/10": {
+  "zh_title": "Consorcio Intermunicipal Velho Coronel - Cvc 物资与设备采购 · 价格登记 Ata 218",
+  "zh_oneliner": "该机构的物资、设备或耗材价格登记（Ata 218）现行有效，有效期至 2027年12月6日。中小企业可到 PNCP 官方页面查看登记价格与供应商，并了解参与（adesão）方式。",
+  "en_title": "Consorcio Intermunicipal Velho Coronel - Cvc Supplies & equipment procurement · price registration ata 218",
+  "en_oneliner": "A price registration record (ata 218) for supplies, equipment or consumables published by the responsible body is currently in force until Dec 6, 2027. SMEs can check the registered prices and suppliers on the official PNCP page and see how to join (adesão)."
+ },
+ "https://pncp.gov.br/app/atas/00394452000103/2026/15132/21": {
+  "zh_title": "Comando do Exercito 物资与设备采购 · 价格登记 Ata 00264",
+  "zh_oneliner": "该机构的物资、设备或耗材价格登记（Ata 00264）现行有效，有效期至 2027年12月7日。中小企业可到 PNCP 官方页面查看登记价格与供应商，并了解参与（adesão）方式。",
+  "en_title": "Comando do Exercito Supplies & equipment procurement · price registration ata 00264",
+  "en_oneliner": "A price registration record (ata 00264) for supplies, equipment or consumables published by the responsible body is currently in force until Dec 7, 2027. SMEs can check the registered prices and suppliers on the official PNCP page and see how to join (adesão)."
+ },
+ "https://pncp.gov.br/app/atas/14217327000124/2026/309/1": {
+  "zh_title": "Paulo Afonso 工程与基建采购 · 价格登记 Ata ATA-0102/2026",
+  "zh_oneliner": "Paulo Afonso的工程、维修或基础设施方面的服务或物资价格登记（Ata ATA-0102/2026）现行有效，有效期至 2027年10月16日。中小企业可到 PNCP 官方页面查看登记价格与供应商，并了解参与（adesão）方式。",
+  "en_title": "Paulo Afonso Works & infrastructure procurement · price registration ata ATA-0102/2026",
+  "en_oneliner": "A price registration record (ata ATA-0102/2026) for works, repairs or infrastructure services published by Paulo Afonso is currently in force until Oct 16, 2027. SMEs can check the registered prices and suppliers on the official PNCP page and see how to join (adesão)."
+ },
+ "https://pncp.gov.br/app/atas/09151598000194/2026/16/1": {
+  "zh_title": "Vista Serrana 物资与设备采购 · 价格登记 Ata 0104",
+  "zh_oneliner": "Vista Serrana的物资、设备或耗材价格登记（Ata 0104）现行有效，有效期至 2027年5月20日。中小企业可到 PNCP 官方页面查看登记价格与供应商，并了解参与（adesão）方式。",
+  "en_title": "Vista Serrana Supplies & equipment procurement · price registration ata 0104",
+  "en_oneliner": "A price registration record (ata 0104) for supplies, equipment or consumables published by Vista Serrana is currently in force until May 20, 2027. SMEs can check the registered prices and suppliers on the official PNCP page and see how to join (adesão)."
+ },
+ "https://pncp.gov.br/app/atas/63762074000185/2026/151/1": {
+  "zh_title": "Ministro Andreazza 物资与设备采购 · 价格登记 Ata 85",
+  "zh_oneliner": "Ministro Andreazza的物资、设备或耗材价格登记（Ata 85）现行有效，有效期至 2027年12月7日。中小企业可到 PNCP 官方页面查看登记价格与供应商，并了解参与（adesão）方式。",
+  "en_title": "Ministro Andreazza Supplies & equipment procurement · price registration ata 85",
+  "en_oneliner": "A price registration record (ata 85) for supplies, equipment or consumables published by Ministro Andreazza is currently in force until Dec 7, 2027. SMEs can check the registered prices and suppliers on the official PNCP page and see how to join (adesão)."
+ },
+ "https://pncp.gov.br/app/atas/10164028000118/2026/21/2": {
+  "zh_title": "Municipio da Alianca 教育采购 · 价格登记 Ata 053",
+  "zh_oneliner": "该机构的教育方面的物资或服务价格登记（Ata 053）现行有效，有效期至 2027年11月26日。中小企业可到 PNCP 官方页面查看登记价格与供应商，并了解参与（adesão）方式。",
+  "en_title": "Municipio da Alianca Education procurement · price registration ata 053",
+  "en_oneliner": "A price registration record (ata 053) for education-related goods or services published by the responsible body is currently in force until Nov 26, 2027. SMEs can check the registered prices and suppliers on the official PNCP page and see how to join (adesão)."
+ },
+ "https://pncp.gov.br/app/atas/75771253000168/2026/324/1": {
+  "zh_title": "Apucarana 综合服务采购 · 价格登记 Ata 318",
+  "zh_oneliner": "Apucarana的专业服务或外包服务价格登记（Ata 318）现行有效，有效期至 2027年12月4日。中小企业可到 PNCP 官方页面查看登记价格与供应商，并了解参与（adesão）方式。",
+  "en_title": "Apucarana Services procurement · price registration ata 318",
+  "en_oneliner": "A price registration record (ata 318) for professional or outsourced services published by Apucarana is currently in force until Dec 4, 2027. SMEs can check the registered prices and suppliers on the official PNCP page and see how to join (adesão)."
+ },
+ "https://pncp.gov.br/app/atas/10626896000172/2026/117/2": {
+  "zh_title": "Instituto Federal de Educacao, Ciencia e Tecnologia de Minas Gerais 物资与设备采购 · 价格登记 Ata 00166",
+  "zh_oneliner": "该机构的物资、设备或耗材价格登记（Ata 00166）现行有效，有效期至 2027年10月19日。中小企业可到 PNCP 官方页面查看登记价格与供应商，并了解参与（adesão）方式。",
+  "en_title": "Instituto Federal de Educacao, Ciencia e Tecnologia de Minas Gerais Supplies & equipment procurement · price registration ata 00166",
+  "en_oneliner": "A price registration record (ata 00166) for supplies, equipment or consumables published by the responsible body is currently in force until Oct 19, 2027. SMEs can check the registered prices and suppliers on the official PNCP page and see how to join (adesão)."
+ },
+ "https://pncp.gov.br/app/atas/06553481000149/2026/76/1": {
+  "zh_title": "Estado do Piaui 医疗卫生采购 · 价格登记 Ata 010",
+  "zh_oneliner": "该机构的医疗卫生方面的物资或服务价格登记（Ata 010）现行有效，有效期至 2027年12月3日。中小企业可到 PNCP 官方页面查看登记价格与供应商，并了解参与（adesão）方式。",
+  "en_title": "Estado do Piaui Health & medical procurement · price registration ata 010",
+  "en_oneliner": "A price registration record (ata 010) for healthcare goods or services published by the responsible body is currently in force until Dec 3, 2027. SMEs can check the registered prices and suppliers on the official PNCP page and see how to join (adesão)."
+ },
+ "https://pncp.gov.br/app/atas/78680337000184/2026/414/1": {
+  "zh_title": "Universidade Estadual do Oeste do Parana 医疗卫生采购 · 价格登记 Ata 255/2026",
+  "zh_oneliner": "该机构的医疗卫生方面的物资或服务价格登记（Ata 255/2026）现行有效，有效期至 2027年12月6日。中小企业可到 PNCP 官方页面查看登记价格与供应商，并了解参与（adesão）方式。",
+  "en_title": "Universidade Estadual do Oeste do Parana Health & medical procurement · price registration ata 255/2026",
+  "en_oneliner": "A price registration record (ata 255/2026) for healthcare goods or services published by the responsible body is currently in force until Dec 6, 2027. SMEs can check the registered prices and suppliers on the official PNCP page and see how to join (adesão)."
+ },
+ "https://pncp.gov.br/app/atas/14117329000141/2026/106/1": {
+  "zh_title": "Campo Alegre de Lourdes 物资与设备采购 · 价格登记 Ata 043-2026",
+  "zh_oneliner": "Campo Alegre de Lourdes的物资、设备或耗材价格登记（Ata 043-2026）现行有效，有效期至 2027年12月3日。中小企业可到 PNCP 官方页面查看登记价格与供应商，并了解参与（adesão）方式。",
+  "en_title": "Campo Alegre de Lourdes Supplies & equipment procurement · price registration ata 043-2026",
+  "en_oneliner": "A price registration record (ata 043-2026) for supplies, equipment or consumables published by Campo Alegre de Lourdes is currently in force until Dec 3, 2027. SMEs can check the registered prices and suppliers on the official PNCP page and see how to join (adesão)."
+ },
+ "https://pncp.gov.br/app/atas/07443708000166/2026/49/2": {
+  "zh_title": "Jaguaribe 医疗卫生采购 · 价格登记 Ata 202608120001",
+  "zh_oneliner": "Jaguaribe的医疗卫生方面的物资或服务价格登记（Ata 202608120001）现行有效，有效期至 2027年8月12日。中小企业可到 PNCP 官方页面查看登记价格与供应商，并了解参与（adesão）方式。",
+  "en_title": "Jaguaribe Health & medical procurement · price registration ata 202608120001",
+  "en_oneliner": "A price registration record (ata 202608120001) for healthcare goods or services published by Jaguaribe is currently in force until Aug 12, 2027. SMEs can check the registered prices and suppliers on the official PNCP page and see how to join (adesão)."
+ },
+ "https://pncp.gov.br/app/atas/10331797000163/2026/70/5": {
+  "zh_title": "Consorcio Intermunicipal de Saneamento Basico da Zona da Mata de Minas Gerais - Cisab Zona da Mata 物资与设备采购 · 价格登记 Ata 000167",
+  "zh_oneliner": "该机构的物资、设备或耗材价格登记（Ata 000167）现行有效，有效期至 2027年12月2日。中小企业可到 PNCP 官方页面查看登记价格与供应商，并了解参与（adesão）方式。",
+  "en_title": "Consorcio Intermunicipal de Saneamento Basico da Zona da Mata de Minas Gerais - Cisab Zona da Mata Supplies & equipment procurement · price registration ata 000167",
+  "en_oneliner": "A price registration record (ata 000167) for supplies, equipment or consumables published by the responsible body is currently in force until Dec 2, 2027. SMEs can check the registered prices and suppliers on the official PNCP page and see how to join (adesão)."
  }
 }
