@@ -78,6 +78,25 @@ def fetch_json(url, timeout=75, attempts=2):
     raise last
 
 
+def fetch_last_pages(base, first, key="data", label=""):
+    """取最后两页：每页独立抓，单页失败只丢该页、不丢整片。
+
+    2026-12-10 实测：atas 末页（24263/24263）间歇 500，倒数第 2 页正常且
+    全是当日新登记；旧写法一页失败就抛掉整片，导致 12-09 全天 atas 0 条。
+    first 是已抓到的第 1 页（同时给出 totalPaginas），tp==1 时只取它。
+    """
+    tp = first.get("totalPaginas") or 1
+    rows = []
+    for pg in sorted({tp, max(1, tp - 1)}):
+        try:
+            resp = first if pg == 1 else fetch_json(base + f"&pagina={pg}")
+            rows.extend(resp.get(key) or [])
+        except Exception as e:  # noqa: BLE001
+            print(f"  {label} page {pg}/{tp} failed, kept other page: {e}",
+                  file=sys.stderr, flush=True)
+    return rows
+
+
 # ---------------------------------------------------------------- 分类
 # 只读 objetoCompra 做关键词分类（内部处理），输出只有类别词，不引原文。
 CAT_RULES = [
@@ -629,11 +648,7 @@ def main():
                     "tamanhoPagina": PAGE_SIZE}))
         try:
             first = fetch_json(base + "&pagina=1")
-            tp = first.get("totalPaginas") or 1
-            rows = []
-            for pg in {tp, max(1, tp - 1)}:
-                resp = first if pg == 1 else fetch_json(base + f"&pagina={pg}")
-                rows.extend(resp.get("data") or [])
+            rows = fetch_last_pages(base, first, "data", f"pub mod {mod}")
             rows = [r for r in rows if not past_deadline(r, today_brt)]
             process(rows)
             print(f"pncp pub mod {mod}: {len(rows)} newest (of "
@@ -649,11 +664,7 @@ def main():
                     "dataInicial": pub_ini_ymd, "dataFinal": d_ini,
                     "tamanhoPagina": PAGE_SIZE}))
         first = fetch_json(base + "&pagina=1")
-        tp = first.get("totalPaginas") or 1
-        rows = []
-        for pg in {tp, max(1, tp - 1)}:
-            resp = first if pg == 1 else fetch_json(base + f"&pagina={pg}")
-            rows.extend(resp.get("data") or [])
+        rows = fetch_last_pages(base, first, "data", "contratos")
         process(rows, contract_to_entries)
         print(f"pncp contratos: {len(rows)} newest (of "
               f"{first.get('totalRegistros')} in 3d)", flush=True)
@@ -668,11 +679,7 @@ def main():
                     "dataInicial": pub_ini_ymd, "dataFinal": d_ini,
                     "tamanhoPagina": PAGE_SIZE}))
         first = fetch_json(base + "&pagina=1")
-        tp = first.get("totalPaginas") or 1
-        rows = []
-        for pg in {tp, max(1, tp - 1)}:
-            resp = first if pg == 1 else fetch_json(base + f"&pagina={pg}")
-            rows.extend(resp.get("data") or [])
+        rows = fetch_last_pages(base, first, "data", "atas")
         cutoff = now - timedelta(days=3)
         fresh = []
         for r in rows:
@@ -699,11 +706,8 @@ def main():
                     "codigoModalidade": mod, "tamanhoPagina": PAGE_SIZE}))
         try:
             first = fetch_json(base + "&pagina=1")
-            tp = first.get("totalPaginas") or 1
-            rows = []
-            for pg in {tp, max(1, tp - 1)}:
-                resp = first if pg == 1 else fetch_json(base + f"&pagina={pg}")
-                rows.extend(resp.get("resultado") or [])
+            rows = fetch_last_pages(base, first, "resultado",
+                                    f"comprasnet mod {mod}")
             pseudo = []
             for r in rows:
                 pseudo.append({
