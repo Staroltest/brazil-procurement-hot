@@ -1,10 +1,14 @@
 # Brazil Procurement HOT
 
 > Brazil Procurement HOT: upcoming government tender deadlines from PNCP, organised by city, category and procedure for SMEs.
-> Brazil Procurement HOT is a daily curated digest. Every day it collects public news
-> from RSS sources, scores them by rules, and publishes the top items
-> in English with a one-line summary and a link to the original article.
-> It does not republish full text.
+> Brazil Procurement HOT tracks Brazilian government procurement notices from PNCP
+> (Portal Nacional de Contratações Públicas) and ComprasNet, refreshed
+> every 30 minutes: new tenders, upcoming bid deadlines, signed contracts
+> and price-registration records, organised by city, category and procedure.
+> Titles and one-line summaries are written by this site from the official
+> facts; official notice text is never republished. Each item links to the
+> official PNCP record. A curated daily edition of the top items is
+> published every morning (Asia/Shanghai).
 > Site: https://staroltest.github.io/brazil-procurement-hot/en/
 > Mirror: https://brazil-procurement-hot.pages.dev/en/
 > Language: English (en). The Chinese version lives at the site root.
