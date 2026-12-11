@@ -1,15 +1,19 @@
 # 巴西政府采购HOT
 
 > 巴西政府采购HOT：把 PNCP 上即将截标的政府招标，按城市、类别和方式整理成中小企业看得懂的清单。
-> 巴西政府采购HOT is a daily curated digest. Every day it collects public news
-> from RSS sources, scores them by rules, and publishes the top items
-> in Chinese with a one-line summary and a link to the original article.
-> It does not republish full text.
+> 巴西政府采购HOT tracks Brazilian government procurement notices from PNCP
+> (Portal Nacional de Contratações Públicas) and ComprasNet, refreshed
+> every 30 minutes: new tenders, upcoming bid deadlines, signed contracts
+> and price-registration records, organised by city, category and procedure.
+> Titles and one-line summaries are written by this site from the official
+> facts; official notice text is never republished. Each item links to the
+> official PNCP record. A curated daily edition of the top items is
+> published every morning (Asia/Shanghai).
 > Site: https://staroltest.github.io/brazil-procurement-hot/
 > Mirror: https://brazil-procurement-hot.pages.dev/
 > Language: Chinese (zh-CN). A full English version lives under /en/
 > (default for non-Chinese browsers); see /en/llms.txt.
-> Updated: 2026-12-10
+> Updated: 2026-12-11
 
 ## About
 

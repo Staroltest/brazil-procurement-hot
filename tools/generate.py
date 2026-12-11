@@ -3754,10 +3754,14 @@ def build_llms_txt(site, cats, today_iso, lang="zh"):
         if tagline_en:
             en_intro.append(f"> {tagline_en}")
         en_intro += [
-            f"> {name} is a daily curated digest. Every day it collects public news",
-            "> from RSS sources, scores them by rules, and publishes the top items",
-            "> in English with a one-line summary and a link to the original article.",
-            "> It does not republish full text.",
+            f"> {name} tracks Brazilian government procurement notices from PNCP",
+            "> (Portal Nacional de Contratações Públicas) and ComprasNet, refreshed",
+            "> every 30 minutes: new tenders, upcoming bid deadlines, signed contracts",
+            "> and price-registration records, organised by city, category and procedure.",
+            "> Titles and one-line summaries are written by this site from the official",
+            "> facts; official notice text is never republished. Each item links to the",
+            "> official PNCP record. A curated daily edition of the top items is",
+            "> published every morning (Asia/Shanghai).",
             f"> Site: {site_url}/en/",
         ]
         if mirror_url:
@@ -3822,10 +3826,14 @@ def build_llms_txt(site, cats, today_iso, lang="zh"):
     if tagline:
         intro_lines.append(f"> {tagline}")
     intro_lines += [
-        f"> {name} is a daily curated digest. Every day it collects public news",
-        "> from RSS sources, scores them by rules, and publishes the top items",
-        "> in Chinese with a one-line summary and a link to the original article.",
-        "> It does not republish full text.",
+        f"> {name} tracks Brazilian government procurement notices from PNCP",
+        "> (Portal Nacional de Contratações Públicas) and ComprasNet, refreshed",
+        "> every 30 minutes: new tenders, upcoming bid deadlines, signed contracts",
+        "> and price-registration records, organised by city, category and procedure.",
+        "> Titles and one-line summaries are written by this site from the official",
+        "> facts; official notice text is never republished. Each item links to the",
+        "> official PNCP record. A curated daily edition of the top items is",
+        "> published every morning (Asia/Shanghai).",
         f"> Site: {site_url}/",
     ]
     if mirror_url:

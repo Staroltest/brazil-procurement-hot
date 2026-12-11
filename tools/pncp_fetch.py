@@ -19,6 +19,7 @@
     独立标题字段），不使用任何图片。
   - 每条都带 PNCP 官方详情页链接，读者以官方公告为准。
 """
+import gzip
 import hashlib
 import json
 import os
@@ -769,6 +770,15 @@ def main():
     store, draft = fresh_store, fresh_draft
     save_json(store_path, store)
     save_json(draft_path, draft)
+    # 仓库草稿备份走 gzip（2026-12-10 起）：明文 zh_draft.json 涨过
+    # GitHub 40MiB 单文件上限，blob/Contents 接口均 422 拒收；明文只留
+    # 本机（push_snapshot 已排除），仓库存 data/zh_draft.json.gz，
+    # sync_draft.py 优先拉 .gz。mtime=0 保证内容不变时字节不变、
+    # 快照推送不产生无谓提交。
+    with open(draft_path, "rb") as f:
+        raw = f.read()
+    with open(draft_path + ".gz", "wb") as f:
+        f.write(gzip.compress(raw, mtime=0))
     print(f"pncp: fetched {got} records in window {d_ini}-{d_fim}, "
           f"{added} new, store now {len(by_id)}, draft {len(draft)}")
     if got == 0:
