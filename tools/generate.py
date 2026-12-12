@@ -2647,21 +2647,37 @@ def _municipality(it):
     return t.split(" (")[0].strip() if " (" in t else None
 
 
-def dedup_topics(items, limit=None, per_muni=None):
+_SIGNAL_SOURCE_IDS = {"pncp-contratos", "pncp-atas"}
+
+
+def dedup_topics(items, limit=None, per_muni=None, signal_cap=None):
     """按顺序去重同事件条目，保留先出现的（调用前已按分数排好序）。
     limit 不为空时凑够 limit 条即停：所有调用方都只取前 N 条，
     继续扫描既不会改变前 N 条结果，只会白白做平方比较。
     per_muni 不为空时同一城市至多保留 per_muni 条（精选多样性），
-    仍在同一轮扫描内完成，不破坏 limit 的早停。"""
+    仍在同一轮扫描内完成，不破坏 limit 的早停。
+    signal_cap 不为空时信号类条目（已签合同/价格登记）至多保留
+    signal_cap 条，且池中有在招公告时信号类不占头条位（2026-12-13
+    第 26 期日报前四全为已签小额合同、热点 13/20 为合同）；池中
+    全为信号类时上限不生效。"""
     kept = []
     muni_counts = {}
+    signal_count = 0
+    has_open = any(it.get("source_id") not in _SIGNAL_SOURCE_IDS
+                   for it in items)
     for it in items:
         if any(_same_topic(it, k) for k in kept):
             continue
+        is_signal = it.get("source_id") in _SIGNAL_SOURCE_IDS
+        if signal_cap is not None and is_signal and has_open:
+            if signal_count >= signal_cap or not kept:
+                continue
         m = _municipality(it) if per_muni else None
         if m is not None and muni_counts.get(m, 0) >= per_muni:
             continue
         kept.append(it)
+        if is_signal:
+            signal_count += 1
         if m is not None:
             muni_counts[m] = muni_counts.get(m, 0) + 1
         if limit is not None and len(kept) >= limit:
@@ -4412,7 +4428,7 @@ def main():
     recent_48h = [it for it in live if (now - it["_pub"]) <= timedelta(hours=sc["selected_hours"])]
     selected = [it for it in recent_48h if it["score"] >= sc["selected_min"] and _is_open(it)]
     selected.sort(key=lambda x: x["score"], reverse=True)
-    selected = dedup_topics(selected, sc["daily_top"], sc.get("per_municipality_cap"))
+    selected = dedup_topics(selected, sc["daily_top"], sc.get("per_municipality_cap"), sc.get("daily_signal_cap"))
 
     last_7d = [it for it in live if (now - it["_pub"]) <= timedelta(days=sc["hot_days"])]
     last_7d_open = [it for it in last_7d if _is_open(it)]
@@ -4422,7 +4438,7 @@ def main():
     # 热点 20 同样限同一城市条数（2026-12-03 把关：此前 hot 未传
     # per_municipality_cap，Registro（SP）4 份近乎相同的食品小额合同
     # 占了 4/20 个热点位；日报精选早已传该上限）。
-    hot = dedup_topics(sorted(last_7d_open, key=lambda x: x["hot_score"], reverse=True), sc["hot_top"], sc.get("per_municipality_cap"))
+    hot = dedup_topics(sorted(last_7d_open, key=lambda x: x["hot_score"], reverse=True), sc["hot_top"], sc.get("per_municipality_cap"), sc.get("hot_signal_cap"))
     timeline = sorted(last_7d, key=lambda x: x["_pub"], reverse=True)[:sc["timeline_max"]]
 
     # 趋势：对照上一轮已发布的榜单名次与热度（读旧 data/hot.json，写新文件之前）
@@ -4793,7 +4809,7 @@ def main():
     if args.daily:
         def build_period(kind, pool, window_label):
             pool_sorted = sorted(pool, key=lambda x: x["score"], reverse=True)
-            items = dedup_topics(pool_sorted, sc["daily_top"], sc.get("per_municipality_cap"))
+            items = dedup_topics(pool_sorted, sc["daily_top"], sc.get("per_municipality_cap"), sc.get("daily_signal_cap"))
             per_cat = {}
             for it in items:
                 per_cat[it["category_label"]] = per_cat.get(it["category_label"], 0) + 1
@@ -4826,7 +4842,7 @@ def main():
             """build_period 的英文版：同一批条目，英文日期/导读/条目数据。
             导读含本轮池子规模（仅新报告有该数据）。"""
             pool_sorted = sorted(pool, key=lambda x: x["score"], reverse=True)
-            items = dedup_topics(pool_sorted, sc["daily_top"], sc.get("per_municipality_cap"))
+            items = dedup_topics(pool_sorted, sc["daily_top"], sc.get("per_municipality_cap"), sc.get("daily_signal_cap"))
             per_cat = {}
             for it in items:
                 lab = it.get("category_label_en") or it["category"]
