@@ -579,8 +579,13 @@ def load_json(path, default):
 
 
 def save_json(path, data):
-    with open(path, "w", encoding="utf-8") as f:
+    # 原子替换（2026-12-12 事故：非原子写盘中断把 store.json 截断在
+    # 10,610/54,764 条，靠 data/days 全量分块才重建回来）。先写 .tmp
+    # 再 os.replace，进程被杀时原文件保持完整。
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
+    os.replace(tmp, path)
 
 
 def main():
@@ -591,6 +596,16 @@ def main():
     d_fim = (today_brt + timedelta(days=WINDOW_DAYS)).strftime("%Y%m%d")
 
     store_path = os.path.join(DATA, "store.json")
+    if os.path.exists(store_path):
+        try:
+            with open(store_path, encoding="utf-8") as f:
+                json.load(f)
+        except (json.JSONDecodeError, OSError) as e:
+            # store 损坏时绝不以空库继续：写回会把全量历史冲掉
+            # （2026-12-12 截断事故）。停下来人工修复。
+            print(f"store.json damaged ({e}); aborting, repair first",
+                  file=sys.stderr)
+            sys.exit(4)
     store = load_json(store_path, {"items": []})
     by_id = {it["id"]: it for it in store.get("items", [])}
     draft_path = os.path.join(DATA, "zh_draft.json")

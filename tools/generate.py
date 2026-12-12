@@ -1151,7 +1151,7 @@ def _pub_dt(it):
     return pub
 
 
-def feed_item(it, rank=None, badge=False, base="", lang="zh"):
+def feed_item(it, rank=None, badge=False, base="", lang="zh", stable=False):
     """AIHOT FeedItem 的静态版：来源行 + 标题 + 一句话简介 + 分类 + 推荐理由 + 星标。
     中文渲染优先显示中文标题与中文简介（zh_title/zh_oneliner）；英文渲染用
     en_title（缺失回退原标题）与 en_oneliner（缺失只显示标题与链接，绝不回退
@@ -1164,12 +1164,12 @@ def feed_item(it, rank=None, badge=False, base="", lang="zh"):
     badge_html = (f'<span class="pick">{_L(lang, "精选", "Featured")}</span>'
                     if badge else "")
     new_html = (f'<span class="new-pill">{_L(lang, "新", "New")}</span>'
-                if it.get("is_new") else "")
+                if it.get("is_new") and not stable else "")
     off_html = (f'<span class="off-tag">{_L(lang, "官方", "Official")}</span>'
                 if it.get("_tier") == "T1" else "")
     reason_html = (f'<p class="fi-reason">{_L(lang, "推荐理由：", "Why this: ")}'
                    f'{esc(it["reason"])}</p>'
-                   if it.get("reason") else "")
+                   if it.get("reason") and not stable else "")
     tags_html = ""
     tags = it.get("tags") or []
     if tags:
@@ -1189,7 +1189,7 @@ def feed_item(it, rank=None, badge=False, base="", lang="zh"):
             f'<header class="fi-head"><span class="src">{esc(it["source"])}</span>{off_html}'
             f'<time class="pt">· {esc(pub.astimezone(CST).strftime("%H:%M"))}</time>'
             f'{badge_html}{new_html}'
-            f'<span class="sp">{score_pill(it["score"], lang)}'
+            f'<span class="sp">{"" if stable else score_pill(it["score"], lang)}'
             f'<button type="button" class="star-btn" aria-label="{_L(lang, "收藏", "Save")}" title="{_L(lang, "收藏", "Save")}">'
             f'{icon("bookmark", 16)}</button></span></header>'
             f'<h3>{rank_html}<a href="{base}items/{esc(it["id"])}.html">{esc(title)}</a></h3>'
@@ -3426,13 +3426,18 @@ def render_item(site, it, related, is_selected, daily_issue, lang="zh"):
     meta = (f'<span class="src">{esc(it["source"])}</span>'
             + (f'<span class="off-tag">{_L(lang, "官方", "Official")}</span>' if it.get("tier") == "T1" else "")
             + f'<time>· {esc(fmt_cst_en(pub) if lang == "en" else fmt_cst(pub))}</time>'
-            + (f'<span class="pick">{_L(lang, "精选", "Featured")}</span>' if is_selected else "")
-            + f'<span class="sp">{score_pill(it["score"], lang)}</span>')
+            + (f'<span class="pick">{_L(lang, "精选", "Featured")}</span>' if is_selected else ""))
     orig_html = (f'<p class="item-en-title">{_L(lang, "原文标题：", "Original title: ")}{esc(orig_title)}</p>' if orig_title else "")
     # 导读：只显示本站自己写的一句话简介；没有简介时不展示任何源站摘要文字。
     guide_text = oneliner
+    # 详情页须跨轮次字节稳定：理由只留稳定部分（官方来源/主题），
+    # 去掉随年龄变化的新鲜度短语，否则每轮数千详情页改内容、推送永不收敛。
+    _fresh = ("6 小时内发布", "24 小时内发布",
+              "Published within 6 hours", "Published within 24 hours")
+    _reason = " · ".join(p for p in (it.get("reason") or "").split(" · ")
+                         if p and p not in _fresh)
     reason_html = (f'<section class="item-sec"><h2>{_L(lang, "推荐理由", "Why this matters")}</h2>'
-                   f'<p>{esc(it.get("reason", ""))}</p></section>' if it.get("reason") else "")
+                   f'<p>{esc(_reason)}</p></section>' if _reason else "")
     tags_html = ""
     tags = it.get("tags") or []
     if tags:
@@ -3451,7 +3456,7 @@ def render_item(site, it, related, is_selected, daily_issue, lang="zh"):
                           f'（{esc(daily_issue["date"])}）</a></p>')
     related_html = ""
     if related:
-        cards = "".join(feed_item(r, base="../", lang=lang) for r in related)
+        cards = "".join(feed_item(r, base="../", lang=lang, stable=True) for r in related)
         related_html = (f'<section class="item-sec"><h2>{_L(lang, "相关条目", "Related items")}</h2>'
                         f'<div class="item-related-list">{cards}</div></section>')
     pub_iso = pub.astimezone(timezone.utc).isoformat()
@@ -4178,8 +4183,12 @@ def main():
         try:
             for it in load_json(hist_path).get("items", []):
                 history[it["id"]] = it
-        except (json.JSONDecodeError, KeyError):
-            print("store.json damaged, starting fresh", file=sys.stderr)
+        except (json.JSONDecodeError, KeyError) as e:
+            # 2026-12-12 截断事故后改：store 损坏绝不以空库生成，
+            # 那会把全站详情页/列表一并冲掉。停下来人工修复。
+            print(f"store.json damaged ({e}); aborting, repair first",
+                  file=sys.stderr)
+            sys.exit(4)
     elif os.path.exists(os.path.join(data_dir, "items.json")):
         try:
             for it in load_json(os.path.join(data_dir, "items.json")).get("items", []):
@@ -4358,13 +4367,39 @@ def main():
     # detail_keep_items 条（按发布时间倒序）；其余条目仍留在 store、列表与
     # 日报里，但不再生成详情页，旧详情页每轮清理。2026-11-24 实测：不设上限
     # 时工作日每天新增约 3,800 个文件，单次删减到 1.9 万以下只能撑约半天。
+    # 钉住页（2026-12-12）：日报精选与已知被收录的详情页不参与滚动淘汰。
+    # 首次收录的 6 页里 1 页已被淘汰、其余几天内滚出；25 期日报 248 个
+    # 精选 ID 只剩 20 页在库，日报内链大半指向 404。钉住量从新近名额里
+    # 扣，详情页总数仍 <= _keep_n，守门与文件上限口径不变。
+    _pinned_ids = {
+        "7f00716fbee1e9ddea888f0eee87fc09beed6d7e",
+        "46f144b95213b0cbe5ef5b564f8ce2906e7cd643",
+        "3a6c817050cc051f5a962ff4200175a14b3d2f6b",
+        "7bc7c9763de30b0ebe2d5b0e8aa44bd9cdcce611",
+        "03f4f365a8af7d87108b7f3649a38b9dbe460897",
+        "96ec2c64aa55b154a9fbb171cc46c9eacc7dad68",
+    }
+    _daily_dir = os.path.join(data_dir, "daily")
+    if os.path.isdir(_daily_dir):
+        for _fn in os.listdir(_daily_dir):
+            if not _fn.endswith(".json"):
+                continue
+            try:
+                for _it in load_json(os.path.join(_daily_dir, _fn)).get("items") or []:
+                    if _it.get("id"):
+                        _pinned_ids.add(_it["id"])
+            except (json.JSONDecodeError, KeyError, AttributeError, OSError):
+                continue
+    _pinned_ids &= set(history.keys())
     if _keep_n > 0 and len(history) > _keep_n:
         _by_pub = sorted(history.values(),
                          key=lambda x: (x.get("published") or "0000", x["id"]),
                          reverse=True)
-        detail_keep_ids = {it["id"] for it in _by_pub[:_keep_n]}
+        _recent = [it["id"] for it in _by_pub if it["id"] not in _pinned_ids]
+        detail_keep_ids = _pinned_ids | set(_recent[:max(0, _keep_n - len(_pinned_ids))])
     else:
         detail_keep_ids = set(history.keys())
+    print(f"pinned: {len(_pinned_ids)} detail pages kept beyond recency slice")
 
     # 已截止的招标不再进精选/热点（2026-12-02 把关：当日日报选入 Ubaí #93，
     # 其 12 月 1 日 17:00 BRT 的截止时间在日报生成时已过；抓取时 past_deadline
