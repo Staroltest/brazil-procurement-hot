@@ -4412,7 +4412,46 @@ def main():
                          key=lambda x: (x.get("published") or "0000", x["id"]),
                          reverse=True)
         _recent = [it["id"] for it in _by_pub if it["id"] not in _pinned_ids]
-        detail_keep_ids = _pinned_ids | set(_recent[:max(0, _keep_n - len(_pinned_ids))])
+        _recent_kept = _recent[:max(0, _keep_n - len(_pinned_ids))]
+        detail_keep_ids = _pinned_ids | set(_recent_kept)
+        # 未截止招标优先（2026-12-13 审计：8,315 条未截止招标中 6,016 条
+        # 详情页已滚出保留集变 404，保留名额 73% 被无截止日的合同/价格
+        # 登记占用）。把保留集外的未截止招标按截止日由近及远恢复，腾位
+        # 淘汰新近名额里最旧的非未截止条目；恢复分期（config
+        # detail_restore_start 起每天 detail_restore_per_day 条），避免
+        # 一次性换约 6,000 页重演推送积压。分期完成后未截止招标全保留，
+        # 若总量超名额则截止越近越优先。总数与守门口径不变。
+        _restore_start = sc.get("detail_restore_start")
+        _restore_per_day = int(sc.get("detail_restore_per_day") or 0)
+        if _restore_start and _restore_per_day > 0:
+            try:
+                _rs = datetime.strptime(str(_restore_start), "%Y-%m-%d").date()
+                _days = (now_cst.date() - _rs).days
+            except ValueError:
+                _days = -1
+            _budget = _restore_per_day * (_days + 1) if _days >= 0 else 0
+        else:
+            _budget = 0
+        if _budget > 0:
+            _live_by_id = {it["id"]: it for it in live}
+            _open_sorted = sorted(
+                (it for it in live
+                 if it.get("_dl") is not None and it["_dl"] > now),
+                key=lambda x: (x["_dl"], -(x.get("score") or 0)))
+            _restore = [it["id"] for it in _open_sorted
+                        if it["id"] not in detail_keep_ids][:_budget]
+            _evictable = [i for i in reversed(_recent_kept)
+                          if _live_by_id[i].get("_dl") is None
+                          or _live_by_id[i]["_dl"] <= now]
+            _n_swap = min(len(_restore), len(_evictable))
+            if _n_swap:
+                detail_keep_ids = ((detail_keep_ids
+                                    - set(_evictable[:_n_swap]))
+                                   | set(_restore[:_n_swap]))
+            _open_kept = sum(1 for it in _open_sorted
+                             if it["id"] in detail_keep_ids)
+            print(f"detail restore: budget={_budget} restored={_n_swap} "
+                  f"open kept {_open_kept}/{len(_open_sorted)}")
     else:
         detail_keep_ids = set(history.keys())
     print(f"pinned: {len(_pinned_ids)} detail pages kept beyond recency slice")
