@@ -2830,7 +2830,7 @@ def render_index(site, cats, cfg, src_by_id, selected, hot, timeline, generated_
         f'<button type="button" class="empty-btn" data-empty-action="clear">{_L(lang, "清除筛选", "Clear filters")}</button>'
         f'<button type="button" class="empty-btn primary" data-empty-action="featured">{_L(lang, "去看精选", "See featured")}</button>'
         '</div></div>')
-    title = (f'{site.get("title_en") or site["title"]} · Featured & Hot List' if lang == "en"
+    title = (f'{site.get("title_en") or site["title"]} · Brazil Government Tenders (PNCP) · Featured & Hot List' if lang == "en"
              else f'{site["title"]} · 今日精选与热点榜')
     description = site.get("description_en") or site["description"] if lang == "en" else site["description"]
     lede = (f'Updated {esc(generated_at)} (Beijing time)<span class="lede-rest"> · {counts["total_7d"]} items in the past 7 days · '
@@ -2941,7 +2941,7 @@ def render_all(site, cats, cfg, src_by_id, selected, hot, pool, generated_at, la
         f'<button type="button" class="empty-btn" data-empty-action="clear">{_L(lang, "清除筛选", "Clear filters")}</button>'
         f'<button type="button" class="empty-btn primary" data-empty-action="featured">{_L(lang, "去看精选", "See featured")}</button>'
         '</div></div>')
-    title = (f'{site.get("title_en") or site["title"]} · All Items' if lang == "en"
+    title = (f'{site.get("title_en") or site["title"]} · Brazil Government Tenders (PNCP) · All Items' if lang == "en"
              else f'{site["title"]} · 全部动态')
     description = site.get("description_en") or site["description"] if lang == "en" else site["description"]
     lede = (f'Updated {esc(generated_at)} (Beijing time)<span class="lede-rest"> · {len(pool)} items in the past 30 days · '
@@ -3267,7 +3267,9 @@ def render_topic(site, label, slug, items, lang="zh"):
              else f'{site["title"]} · #{label}')
     if lang == "en":
         aud_en = site.get("audience_en", "")
-        description = f'News about "{label}"' + (f" for {aud_en}." if aud_en else ".")
+        description = (f'Brazil government tenders tagged "{label}" from PNCP and ComprasNet'
+                       + (f", for {aud_en}." if aud_en else ".")
+                       + " New notices and closing deadlines, updated every 30 minutes.")
     else:
         description = f"关于「{label}」的{site.get('audience', '')}动态。"
     return (page_open(site, "topics", title, description, prefix="index.html", base="../",
@@ -3292,7 +3294,8 @@ def render_topics_index(site, tag_counts, lang="zh"):
         for label, slug, n in tag_counts)
     title = (f'{site.get("title_en") or site["title"]} · Topics' if lang == "en"
              else f'{site["title"]} · 主题')
-    description = ("Browse news by topic." if lang == "en"
+    description = ("Browse Brazil government tenders by topic — PNCP and ComprasNet notices "
+                   "grouped by category and procedure, updated every 30 minutes." if lang == "en"
                    else f"按主题浏览{site.get('audience', '')}动态。")
     return (page_open(site, "topics", title, description, prefix="index.html",
                       canonical=site_url + ("/en/topics.html" if lang == "en" else "/topics.html"),
@@ -3619,7 +3622,7 @@ def render_hot(site, hot, generated_at, counts, cfg, lang="zh"):
             f'下限 {sc["noise_keyword_floor"]}；总分封顶 100 分。热度 = 评分 × {sc["decay_base"]}'
             f'^天数（每天衰减），只看最近 {sc["hot_days"]} 天。趋势对照上一轮榜单：名次上升 2 名以上为上升，'
             f'下降 2 名以上为回落，只挪 1 名算持平；首次上榜标“新”。</p></section>')
-    title = (f'{site.get("title_en") or site["title"]} · Hot List' if lang == "en"
+    title = (f'{site.get("title_en") or site["title"]} · Brazil Government Tenders (PNCP) · Hot List' if lang == "en"
              else f'{site["title"]} · 热点榜')
     description = site.get("description_en") or site["description"] if lang == "en" else site["description"]
     lede = (f'Updated {esc(generated_at)} (Beijing time)<span class="lede-rest"> · {counts["total_7d"]} items in the past 7 days · '
