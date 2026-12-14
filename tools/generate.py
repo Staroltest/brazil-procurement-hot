@@ -4429,7 +4429,18 @@ def main():
                 _days = (now_cst.date() - _rs).days
             except ValueError:
                 _days = -1
-            _budget = _restore_per_day * (_days + 1) if _days >= 0 else 0
+            # 平滑放量（2026-12-14）：原公式在北京时间午夜整步跳
+            # +per_day，第二期跳变（1,500→3,000）带来约 7,000 改/3,000 删，
+            # 触发 GitHub 限流、推送积压约 5.5 小时。改为当日份额按
+            # 当天已过比例逐轮释放（每半小时约 per_day/48 条），
+            # 午夜前后预算连续、单调不回退，恢复总量不变、约提前一天放完。
+            if _days >= 0:
+                _frac = (now_cst.hour * 3600 + now_cst.minute * 60
+                         + now_cst.second) / 86400
+                _budget = (_restore_per_day * (_days + 1)
+                           + int(_restore_per_day * _frac))
+            else:
+                _budget = 0
         else:
             _budget = 0
         if _budget > 0:
