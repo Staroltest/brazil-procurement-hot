@@ -125,7 +125,10 @@ CAT_RULES = [
               # （2026-12-04 发现 26 条食品价格登记合同错标综合服务）
               "merenda", "gêneros alimentícios", "generos alimenticios",
               "refeição", "refeicao", "restaurante", "cozinha", "hortifruti",
-              "carne", "leite", "cesta básica", "cesta basica", "lanche"]),
+              "carne", "leite", "cesta básica", "cesta basica", "lanche",
+              # 2026-12-15 把关：近 2 日 água mineral 10 条、café 5 条无一归食品，
+              # 全被 supplies/services 截走，补词（config.json food 同步）
+              "água mineral", "agua mineral", "café"]),
     ("tech", ["informática", "informatica", "tecnologia da informação", "software",
               "computador", "notebook", "internet", "sistema de informação",
               "sistema de informacao", "licença de uso", "licenca de uso",
@@ -711,7 +714,11 @@ def main():
 
     # 切片 E：ComprasNet（compras.gov.br 开放数据，PNCP 镜像口径，
     # 与 PNCP 同链接天然去重；内部方式码 5=电子竞价 6=免招标 7=不经招标）
-    pub_ini_iso = (today_brt - timedelta(days=2)).isoformat()
+    # 窗口 7 天（2026-12-15 把关由 3 天扩）：镜像滞后可达 3 天（12-14 晚实测
+    # 近 3 天三方式合计仅 2 条、最新发布日停在 12-11/12，近 7 天有 3,579 条），
+    # 3 天窗口按 dataPublicacaoPncp 过滤会把滞后入镜的联邦条目永久漏掉；
+    # 扩窗后仍只取最后两页/方式、同链接去重，成本不变，模拟可补回 6 条。
+    pub_ini_iso = (today_brt - timedelta(days=6)).isoformat()
     pub_fim_iso = today_brt.isoformat()
     for mod in (5, 6, 7):
         base = ("https://dadosabertos.compras.gov.br/modulo-contratacoes/"
@@ -761,7 +768,7 @@ def main():
                 draft[key] = cur
             print(f"comprasnet mod {mod}: {len(rows)} newest, "
                   f"{counters['added'] - before} new after dedup (of "
-                  f"{first.get('totalRegistros')} in 3d)", flush=True)
+                  f"{first.get('totalRegistros')} in 7d)", flush=True)
         except Exception as e:  # noqa: BLE001
             print(f"comprasnet mod {mod} failed: {e}", file=sys.stderr)
 
