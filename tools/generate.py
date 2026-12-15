@@ -4397,6 +4397,17 @@ def main():
         "7bc7c9763de30b0ebe2d5b0e8aa44bd9cdcce611",
         "03f4f365a8af7d87108b7f3649a38b9dbe460897",
         "96ec2c64aa55b154a9fbb171cc46c9eacc7dad68",
+        # 2026-12-15 流量轮次追加：已知被收录/被真实访问的英文详情页。
+        # a40b（São José dos Campos SP #278）12-14 被访问 2 次、f09d
+        # （Frederico Westphalen RS #52）12-13 被访问 1 次，两页均已滚出
+        # 保留集变 404；d06c（Campos do Jordão SP #139）12-14 被访问 1 次；
+        # 7a64（Dourados MS）、855f（São Paulo SP #72）为 12-15 关键词
+        # 检索前 5 中的本站页。钉住后恢复/保住，避免收录页变 404。
+        "a40b90a6ddd90a1f6b33ae7ac7cd9af452c08367",
+        "f09d78e609c868f74f39251dc3f3b71fd7b9b138",
+        "d06cdc3099ee80c3f0cde0ea29f2c8a38eaa04ad",
+        "7a6460c8a576489f0a5941cab6bd8cb2e62412f7",
+        "855f521a0d3060b25de7f03faa3605847c5f7e3f",
     }
     _daily_dir = os.path.join(data_dir, "daily")
     if os.path.isdir(_daily_dir):
