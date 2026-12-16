@@ -4408,6 +4408,11 @@ def main():
         "d06cdc3099ee80c3f0cde0ea29f2c8a38eaa04ad",
         "7a6460c8a576489f0a5941cab6bd8cb2e62412f7",
         "855f521a0d3060b25de7f03faa3605847c5f7e3f",
+        # 2026-12-16 流量轮次追加：关键词检索前 5 新出现的本站页
+        # 9983（Vitória ES #236）、9588（Brasília DF #371），均为
+        # 12-10/11 发布，钉住防滚出保留集变 404。
+        "998371aa9ec0ada841577ad890eca54ea200c320",
+        "95887683dfd316623fddf3449f8af314f2a52c6b",
     }
     _daily_dir = os.path.join(data_dir, "daily")
     if os.path.isdir(_daily_dir):
