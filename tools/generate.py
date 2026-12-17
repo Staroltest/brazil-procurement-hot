@@ -4413,6 +4413,9 @@ def main():
         # 12-10/11 发布，钉住防滚出保留集变 404。
         "998371aa9ec0ada841577ad890eca54ea200c320",
         "95887683dfd316623fddf3449f8af314f2a52c6b",
+        # 2026-12-17 流量轮次追加：关键词检索前 5 新出现的本站页
+        # 9991（Vacaria RS #300031），12-11 发布，钉住防滚出保留集变 404。
+        "9991f97d7e7de411c2a33a8f912605e7d06b9bf6",
     }
     _daily_dir = os.path.join(data_dir, "daily")
     if os.path.isdir(_daily_dir):
