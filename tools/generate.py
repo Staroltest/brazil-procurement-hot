@@ -4519,6 +4519,25 @@ def main():
     hot = dedup_topics(sorted(last_7d_open, key=lambda x: x["hot_score"], reverse=True), sc["hot_top"], sc.get("per_municipality_cap"), sc.get("hot_signal_cap"))
     timeline = sorted(last_7d, key=lambda x: x["_pub"], reverse=True)[:sc["timeline_max"]]
 
+    # 首页精选/热点/时间线内链保护（2026-12-18 流量轮次）：保留集按新近
+    # 切片 + 未截止恢复换位后，7 天热点里 3 天前发布的合同/价格登记等
+    # 无截止日条目大量滚出保留集，首页 30 个详情链接实测 17 个 404，
+    # 爬虫与访客点开即死链。把本轮 selected/hot/timeline 全部钉入
+    # 保留集，名额从保留集内最旧的非钉住、非本轮展示条目扣，总数不变。
+    _shown_ids = {it["id"] for it in selected + hot + timeline}
+    _missing_shown = _shown_ids - detail_keep_ids
+    if _missing_shown:
+        _by_id = {it["id"]: it for it in live}
+        _evictable = sorted(
+            (i for i in detail_keep_ids
+             if i not in _pinned_ids and i not in _shown_ids),
+            key=lambda i: ((_by_id.get(i) or {}).get("published") or "0000", i))
+        _n_evict = min(len(_missing_shown), len(_evictable))
+        detail_keep_ids = ((detail_keep_ids - set(_evictable[:_n_evict]))
+                           | set(sorted(_missing_shown)[:_n_evict]))
+        print(f"shown-link protect: {len(_missing_shown)} shown items were "
+              f"outside detail keep set, restored {_n_evict}")
+
     # 趋势：对照上一轮已发布的榜单名次与热度（读旧 data/hot.json，写新文件之前）
     prev_ranks = {}
     prev_scores = {}
