@@ -2631,9 +2631,15 @@ def group_similar(items):
 def _same_topic(a, b):
     """跨来源同事件判定（2026-11-11 把关新增）：归一化标题一短一长、
     短者是长者的前缀且至少 10 字 -> 同一事件（如两家媒体同报 UE 5.9 预览）。
-    只用于精选/热点/日报的取前 N 去重，时间线不受影响。"""
-    na = _norm_title(a.get("zh_title") or a["title"])
-    nb = _norm_title(b.get("zh_title") or b["title"])
+    只用于精选/热点/日报的取前 N 去重，时间线不受影响。
+    2026-12-18 把关修复：比对前先剥离标题尾部「 #公告号」——同城同类
+    同方式同截止日的疑似重发公告（如 Carmópolis de Minas #50 与
+    #PRE 50）读者面除公告号外完全相同，原前缀判定因后缀不同漏去重。"""
+    def _key(it):
+        t = it.get("zh_title") or it["title"]
+        return _norm_title(re.sub(r"\s*#.*$", "", t))
+    na = _key(a)
+    nb = _key(b)
     if len(na) < 10 or len(nb) < 10:
         return False
     return na.startswith(nb) or nb.startswith(na)
