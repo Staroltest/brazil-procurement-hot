@@ -367,7 +367,7 @@ def record_to_entries(rec, now, source="PNCP", source_id="pncp"):
         "link": link,
         "source": source,
         "source_id": source_id,
-        "published": pub.astimezone(timezone.utc).isoformat(),
+        "published": min(pub, now).astimezone(timezone.utc).isoformat(),  # 未来日期钳到抓取时刻，防负年龄热度爆炸（2026-12-19 muse-4 提醒）
         "summary": rec.get("objetoCompra") or "",  # 仅本地 store 用，不公开
         "fetched_at": now.isoformat(),
         "category": cat,
@@ -476,7 +476,7 @@ def contract_to_entries(rec, now):
         "link": link,
         "source": "PNCP Contratos",
         "source_id": "pncp-contratos",
-        "published": pub.astimezone(timezone.utc).isoformat(),
+        "published": min(pub, now).astimezone(timezone.utc).isoformat(),  # 未来日期钳到抓取时刻，防负年龄热度爆炸（2026-12-19 muse-4 提醒）
         "summary": rec.get("objetoContrato") or "",  # 仅本地 store 用，不公开
         "fetched_at": now.isoformat(),
         "category": cat,
@@ -574,7 +574,7 @@ def ata_to_entries(rec, now):
         "link": link,
         "source": "PNCP Atas",
         "source_id": "pncp-atas",
-        "published": pub.astimezone(timezone.utc).isoformat(),
+        "published": min(pub, now).astimezone(timezone.utc).isoformat(),  # 未来日期钳到抓取时刻，防负年龄热度爆炸（2026-12-19 muse-4 提醒）
         "summary": rec.get("objetoContratacao") or "",  # 仅本地 store 用，不公开
         "fetched_at": now.isoformat(),
         "category": cat,

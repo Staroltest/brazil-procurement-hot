@@ -239,7 +239,7 @@ def classify(item, categories, fallback):
 def score(item, cfg, now):
     sc = cfg["scoring"]
     total = sc["base"]
-    age_h = (now - item["_pub"]).total_seconds() / 3600.0
+    age_h = max(0.0, (now - item["_pub"]).total_seconds() / 3600.0)  # 年龄下限 0：未来日期不放大新鲜度（2026-12-19）
     for rule in sc["recency"]:
         if age_h <= rule["max_hours"]:
             total += rule["bonus"]
@@ -397,7 +397,7 @@ def reason_for(item, cfg, now):
     labels = labels_for(item, cfg)
     if labels:
         parts.append("涉及" + "与".join(labels[:2]))
-    age_h = (now - item["_pub"]).total_seconds() / 3600.0
+    age_h = max(0.0, (now - item["_pub"]).total_seconds() / 3600.0)  # 年龄下限 0：未来日期不放大新鲜度（2026-12-19）
     if age_h <= 6:
         parts.append("6 小时内发布")
     elif age_h <= 24:
@@ -415,7 +415,7 @@ def reason_for_en(item, cfg, now):
     labels = labels_for_en(item, cfg)
     if labels:
         parts.append("Covers " + " and ".join(labels[:2]))
-    age_h = (now - item["_pub"]).total_seconds() / 3600.0
+    age_h = max(0.0, (now - item["_pub"]).total_seconds() / 3600.0)  # 年龄下限 0：未来日期不放大新鲜度（2026-12-19）
     if age_h <= 6:
         parts.append("Published within 6 hours")
     elif age_h <= 24:
@@ -4524,7 +4524,7 @@ def main():
     last_7d = [it for it in live if (now - it["_pub"]) <= timedelta(days=sc["hot_days"])]
     last_7d_open = [it for it in last_7d if _is_open(it)]
     for it in last_7d_open:
-        age_days = (now - it["_pub"]).total_seconds() / 86400.0
+        age_days = max(0.0, (now - it["_pub"]).total_seconds() / 86400.0)  # 年龄下限 0：0.8**负天数会放大热度（2026-12-19 muse-4 提醒）
         it["hot_score"] = round(it["score"] * (sc["decay_base"] ** age_days), 1)
     # 热点 20 同样限同一城市条数（2026-12-03 把关：此前 hot 未传
     # per_municipality_cap，Registro（SP）4 份近乎相同的食品小额合同
