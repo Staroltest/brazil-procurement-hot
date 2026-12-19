@@ -471,6 +471,7 @@ function computeMeta(it){
     });
     score+=Math.max(noiseHits*IH_CFG.noisePenalty,IH_CFG.noiseFloor);
     if(typeof it.valor==='number'&&it.valor>0&&it.valor<(IH_CFG.tinyValorMax||1000))score-=(IH_CFG.tinyValorPenalty||15);
+    if((it.source_id==='pncp-contratos'||it.source_id==='pncp-atas')&&typeof it.valor==='number'&&it.valor>0&&it.valor<(IH_CFG.smallSignalValorMax||100000))score-=(IH_CFG.smallSignalValorPenalty||10);
     score=Math.max(0,Math.min(100,score));
     if(!labels.length){
       var seen={};
