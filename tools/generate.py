@@ -256,6 +256,14 @@ def score(item, cfg, now):
     if (isinstance(v, (int, float)) and not isinstance(v, bool)
             and 0 < v < sc.get("tiny_valor_max", 1000)):
         total -= sc.get("tiny_valor_penalty", 15)
+    # 小额信号降权：已签合同/价格登记是市场信号不是可投标机会，金额
+    # 小于 R$100,000 的信号价值低（2026-12-19 把关：热点 20 中 3 条为
+    # R$12,000/R$55,530 小额已签合同，与 R$500 万在招公告同分占位）；
+    # 在招公告不扣（小额标对中小企业仍是机会），valor 缺失/0 不扣。
+    if (item.get("source_id") in ("pncp-contratos", "pncp-atas")
+            and isinstance(v, (int, float)) and not isinstance(v, bool)
+            and 0 < v < sc.get("small_signal_valor_max", 100000)):
+        total -= sc.get("small_signal_valor_penalty", 10)
     return max(0, min(100, total))
 
 
@@ -1728,6 +1736,7 @@ function computeMeta(it){
     });
     score+=Math.max(noiseHits*IH_CFG.noisePenalty,IH_CFG.noiseFloor);
     if(typeof it.valor==='number'&&it.valor>0&&it.valor<(IH_CFG.tinyValorMax||1000))score-=(IH_CFG.tinyValorPenalty||15);
+    if((it.source_id==='pncp-contratos'||it.source_id==='pncp-atas')&&typeof it.valor==='number'&&it.valor>0&&it.valor<(IH_CFG.smallSignalValorMax||100000))score-=(IH_CFG.smallSignalValorPenalty||10);
     score=Math.max(0,Math.min(100,score));
     if(!labels.length){
       var seen={};
@@ -2823,6 +2832,8 @@ def render_index(site, cats, cfg, src_by_id, selected, hot, timeline, generated_
         "noiseFloor": sc["noise_keyword_floor"],
         "tinyValorMax": sc.get("tiny_valor_max", 1000),
         "tinyValorPenalty": sc.get("tiny_valor_penalty", 15),
+        "smallSignalValorMax": sc.get("small_signal_valor_max", 100000),
+        "smallSignalValorPenalty": sc.get("small_signal_valor_penalty", 10),
         "tagSlugs": TAG_SLUGS_EN if lang == "en" else TAG_SLUGS,
         "tiers": {sid: s.get("tier", "T2") for sid, s in src_by_id.items()},
     }
@@ -2934,6 +2945,8 @@ def render_all(site, cats, cfg, src_by_id, selected, hot, pool, generated_at, la
         "noiseFloor": sc["noise_keyword_floor"],
         "tinyValorMax": sc.get("tiny_valor_max", 1000),
         "tinyValorPenalty": sc.get("tiny_valor_penalty", 15),
+        "smallSignalValorMax": sc.get("small_signal_valor_max", 100000),
+        "smallSignalValorPenalty": sc.get("small_signal_valor_penalty", 10),
         "tagSlugs": TAG_SLUGS_EN if lang == "en" else TAG_SLUGS,
         "tiers": {sid: s.get("tier", "T2") for sid, s in src_by_id.items()},
     }

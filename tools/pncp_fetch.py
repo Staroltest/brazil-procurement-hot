@@ -95,6 +95,23 @@ def fetch_last_pages(base, first, key="data", label=""):
         except Exception as e:  # noqa: BLE001
             print(f"  {label} page {pg}/{tp} failed, kept other page: {e}",
                   file=sys.stderr, flush=True)
+    # 末两页全失败时向回退两页再试（2026-12-19 把关实测：atas 末两页
+    # 24530/24531 均 HTTP 500 约 51 秒，但 24528 页 200 且全是当日
+    # 新登记；不回退则整片当轮 0 条，连续两轮如此）。只在整片为空时
+    # 回退，避免常态下多花一页慢请求的时间。
+    if not rows and tp > 2:
+        for pg in (tp - 2, tp - 3):
+            if pg < 1:
+                break
+            try:
+                resp = fetch_json(base + f"&pagina={pg}")
+                rows.extend(resp.get(key) or [])
+                print(f"  {label} fallback page {pg}/{tp} ok",
+                      file=sys.stderr, flush=True)
+                break
+            except Exception as e:  # noqa: BLE001
+                print(f"  {label} fallback page {pg}/{tp} failed: {e}",
+                      file=sys.stderr, flush=True)
     return rows
 
 
