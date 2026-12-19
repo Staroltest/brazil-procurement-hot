@@ -4436,17 +4436,20 @@ def main():
         # 9991（Vacaria RS #300031），12-11 发布，钉住防滚出保留集变 404。
         "9991f97d7e7de411c2a33a8f912605e7d06b9bf6",
     }
-    _daily_dir = os.path.join(data_dir, "daily")
-    if os.path.isdir(_daily_dir):
-        for _fn in os.listdir(_daily_dir):
-            if not _fn.endswith(".json"):
-                continue
-            try:
-                for _it in load_json(os.path.join(_daily_dir, _fn)).get("items") or []:
-                    if _it.get("id"):
-                        _pinned_ids.add(_it["id"])
-            except (json.JSONDecodeError, KeyError, AttributeError, OSError):
-                continue
+    # 周报/月报存档精选同样钉住（2026-12-19 流量轮次：此前只钉日报，
+    # weekly/2026-W47 与 monthly/2026-11 存档页 24 个详情链接已 404）。
+    for _sub in ("daily", "weekly", "monthly"):
+        _daily_dir = os.path.join(data_dir, _sub)
+        if os.path.isdir(_daily_dir):
+            for _fn in os.listdir(_daily_dir):
+                if not _fn.endswith(".json"):
+                    continue
+                try:
+                    for _it in load_json(os.path.join(_daily_dir, _fn)).get("items") or []:
+                        if _it.get("id"):
+                            _pinned_ids.add(_it["id"])
+                except (json.JSONDecodeError, KeyError, AttributeError, OSError):
+                    continue
     _pinned_ids &= set(history.keys())
     if _keep_n > 0 and len(history) > _keep_n:
         _by_pub = sorted(history.values(),
@@ -4538,6 +4541,19 @@ def main():
     # 爬虫与访客点开即死链。把本轮 selected/hot/timeline 全部钉入
     # 保留集，名额从保留集内最旧的非钉住、非本轮展示条目扣，总数不变。
     _shown_ids = {it["id"] for it in selected + hot + timeline}
+    # 主题页内链保护（2026-12-19 流量轮次）：主题页按标签取 30 天内
+    # 最新 50 条，稀有标签的条目多已滚出保留集，实测中英主题页
+    # 800 个详情链接 320 个 404。把本轮主题页将展示的条目（中英
+    # 标签各 top50，与下方主题页生成口径一致）一并钉入保留集，
+    # 名额同样从保留集内最旧的非钉住、非展示条目扣，总数不变。
+    for _tag_field in ("tags", "tags_en"):
+        _by_tag = {}
+        for _it in live:
+            for _t in _it.get(_tag_field, []):
+                _by_tag.setdefault(_t, []).append(_it)
+        for _tagged in _by_tag.values():
+            _tagged.sort(key=lambda x: x["_pub"], reverse=True)
+            _shown_ids.update(_it["id"] for _it in _tagged[:50])
     _missing_shown = _shown_ids - detail_keep_ids
     if _missing_shown:
         _by_id = {it["id"]: it for it in live}
