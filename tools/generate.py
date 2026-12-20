@@ -4730,6 +4730,12 @@ def main():
         f.write(_strip_block_comments(script_js_en(site)))
     with open(os.path.join(en_root, "favicon.svg"), "w", encoding="utf-8") as f:
         f.write(LOGO_SVG)
+    # 英文页 head 以相对路径引用 favicon.ico / apple-touch-icon.png，
+    # 须把根目录二进制图标一并复制进 en/，否则 9,000+ 英文页图标 404
+    for _icon in ("favicon.ico", "apple-touch-icon.png"):
+        _icon_src = os.path.join(root, _icon)
+        if os.path.exists(_icon_src):
+            shutil.copyfile(_icon_src, os.path.join(en_root, _icon))
     for _tip in (site.get("tips") or []):
         _img = _tip.get("image", "")
         if _img.startswith("assets/"):
