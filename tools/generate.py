@@ -259,11 +259,22 @@ def score(item, cfg, now):
     # 小额信号降权：已签合同/价格登记是市场信号不是可投标机会，金额
     # 小于 R$100,000 的信号价值低（2026-12-19 把关：热点 20 中 3 条为
     # R$12,000/R$55,530 小额已签合同，与 R$500 万在招公告同分占位）；
-    # 在招公告不扣（小额标对中小企业仍是机会），valor 缺失/0 不扣。
+    # valor 缺失/0 不扣。
     if (item.get("source_id") in ("pncp-contratos", "pncp-atas")
             and isinstance(v, (int, float)) and not isinstance(v, bool)
             and 0 < v < sc.get("small_signal_valor_max", 100000)):
         total -= sc.get("small_signal_valor_penalty", 10)
+    # 小额在招降权：金额小于 R$50,000 的在招公告（多为免招标/不经招标
+    # 直接采购）扣 10 分（2026-12-21 把关：PNCP 中断+周末薄池下日报
+    # 第 34 期第 5 位是 R$2,985 免招标、第 10 位 R$4,020，热点 20 里
+    # 11 条小于 R$50,000；新鲜度 +25 让刚发布的小额直采压过前一日
+    # 数百万雷亚尔的电子竞价）。回测 12-18/19/20 三期正常池日报构成
+    # 不变，只在薄池日生效；小额标仍在时间线/分类页可见，valor
+    # 缺失/0 不扣，与 tiny 降权叠加（<R$1,000 共扣 25）。
+    if (item.get("source_id") not in ("pncp-contratos", "pncp-atas")
+            and isinstance(v, (int, float)) and not isinstance(v, bool)
+            and 0 < v < sc.get("small_open_valor_max", 50000)):
+        total -= sc.get("small_open_valor_penalty", 10)
     return max(0, min(100, total))
 
 
@@ -299,6 +310,20 @@ def _deadline_dt(it):
         year += 1
     try:
         return datetime(year, mo, da, hh, mm, tzinfo=BRT)
+    except ValueError:
+        return None
+
+
+def _vigencia_end(it):
+    """合同/价格登记的有效期截止日（date）：从 zh_oneliner 的
+    「有效期至 YYYY年M月D日」回推（store 未存该字段）；无则 None。"""
+    m = re.search(r"有效期至 (\d{4})年(\d{1,2})月(\d{1,2})日",
+                  it.get("zh_oneliner") or "")
+    if not m:
+        return None
+    try:
+        return datetime(int(m.group(1)), int(m.group(2)),
+                        int(m.group(3)), tzinfo=BRT).date()
     except ValueError:
         return None
 
@@ -1737,6 +1762,7 @@ function computeMeta(it){
     score+=Math.max(noiseHits*IH_CFG.noisePenalty,IH_CFG.noiseFloor);
     if(typeof it.valor==='number'&&it.valor>0&&it.valor<(IH_CFG.tinyValorMax||1000))score-=(IH_CFG.tinyValorPenalty||15);
     if((it.source_id==='pncp-contratos'||it.source_id==='pncp-atas')&&typeof it.valor==='number'&&it.valor>0&&it.valor<(IH_CFG.smallSignalValorMax||100000))score-=(IH_CFG.smallSignalValorPenalty||10);
+    if(it.source_id!=='pncp-contratos'&&it.source_id!=='pncp-atas'&&typeof it.valor==='number'&&it.valor>0&&it.valor<(IH_CFG.smallOpenValorMax||50000))score-=(IH_CFG.smallOpenValorPenalty||10);
     score=Math.max(0,Math.min(100,score));
     if(!labels.length){
       var seen={};
@@ -2834,6 +2860,8 @@ def render_index(site, cats, cfg, src_by_id, selected, hot, timeline, generated_
         "tinyValorPenalty": sc.get("tiny_valor_penalty", 15),
         "smallSignalValorMax": sc.get("small_signal_valor_max", 100000),
         "smallSignalValorPenalty": sc.get("small_signal_valor_penalty", 10),
+        "smallOpenValorMax": sc.get("small_open_valor_max", 50000),
+        "smallOpenValorPenalty": sc.get("small_open_valor_penalty", 10),
         "tagSlugs": TAG_SLUGS_EN if lang == "en" else TAG_SLUGS,
         "tiers": {sid: s.get("tier", "T2") for sid, s in src_by_id.items()},
     }
@@ -2947,6 +2975,8 @@ def render_all(site, cats, cfg, src_by_id, selected, hot, pool, generated_at, la
         "tinyValorPenalty": sc.get("tiny_valor_penalty", 15),
         "smallSignalValorMax": sc.get("small_signal_valor_max", 100000),
         "smallSignalValorPenalty": sc.get("small_signal_valor_penalty", 10),
+        "smallOpenValorMax": sc.get("small_open_valor_max", 50000),
+        "smallOpenValorPenalty": sc.get("small_open_valor_penalty", 10),
         "tagSlugs": TAG_SLUGS_EN if lang == "en" else TAG_SLUGS,
         "tiers": {sid: s.get("tier", "T2") for sid, s in src_by_id.items()},
     }
@@ -4513,11 +4543,22 @@ def main():
 
     # 已截止的招标不再进精选/热点（2026-12-02 把关：当日日报选入 Ubaí #93，
     # 其 12 月 1 日 17:00 BRT 的截止时间在日报生成时已过；抓取时 past_deadline
-    # 只按日期过滤，同日下午截止的条目会在生成时过期）。无截止日的条目
-    # （合同/价格登记）不受影响；时间线与 7 天总数仍保留全部条目。
+    # 只按日期过滤，同日下午截止的条目会在生成时过期）。时间线与 7 天
+    # 总数仍保留全部条目。
+    # 信号类（合同/价格登记）有效期已结束超过 30 天的同样不再进精选/
+    # 热点/日报（2026-12-21 把关：Barreirinhas 两份 2023 年签、2024 年
+    # 7 月到期的合同因 PNCP 迟登记以「刚发布」身份占首页精选第 3 位与
+    # 热点第 7 位；近 48 小时池 436 条信号里 85 条已过期、10 条过期
+    # 超 1 年）。30 天宽限保留刚结束的短期 empenho 合同的市场信号。
     def _is_open(it):
         dl = it.get("_dl")
-        return dl is None or dl > now
+        if dl is not None and dl <= now:
+            return False
+        if it.get("source_id") in ("pncp-contratos", "pncp-atas"):
+            vig = _vigencia_end(it)
+            if vig is not None and (now.astimezone(BRT).date() - vig).days > 30:
+                return False
+        return True
 
     recent_48h = [it for it in live if (now - it["_pub"]) <= timedelta(hours=sc["selected_hours"])]
     selected = [it for it in recent_48h if it["score"] >= sc["selected_min"] and _is_open(it)]

@@ -321,7 +321,9 @@
     "detail_restore_start": "2026-12-13",
     "detail_restore_per_day": 1500,
     "small_signal_valor_max": 100000,
-    "small_signal_valor_penalty": 10
+    "small_signal_valor_penalty": 10,
+    "small_open_valor_max": 50000,
+    "small_open_valor_penalty": 10
   },
   "site": {
     "about_blocks": [
