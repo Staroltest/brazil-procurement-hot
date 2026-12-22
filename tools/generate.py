@@ -4475,6 +4475,15 @@ def main():
         "6d89f49ec71a7b23ffd03702752247eba316c1ae",
         "d5268c06651d6e9c59881f8510696d0c06c813bd",
         "394e9677bc6f97f72519f22b44eaf4536ab219f9",
+        # 2026-12-22 流量轮次追加：关键词检索「Brazil Procurement HOT
+        # PNCP tenders」前 6 条全为本站英文详情页，其中 4 页未钉住、
+        # 12-15~18 发布，几天内滚出保留集变 404：c40e（Avaré SP #90）、
+        # 7ed3（Capim Branco MG #8）、daaa（Rio de Janeiro RJ #125）、
+        # f282（São Paulo SP #50）。
+        "c40e07f8e0cfa765a2d2f13a98437f0ee3ca0ac7",
+        "7ed3c5383831845224047ebce70cb733de7990d5",
+        "daaadec1cfecb4346a1ee534868ac60464cca759",
+        "f28242e7b56767ccbd7a8db40e482988d66b337b",
     }
     # 周报/月报存档精选同样钉住（2026-12-19 流量轮次：此前只钉日报，
     # weekly/2026-W47 与 monthly/2026-11 存档页 24 个详情链接已 404）。
