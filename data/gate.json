@@ -1,17 +1,17 @@
 {
- "updated_at": "2026-12-22T15:16:23.456718+00:00",
+ "updated_at": "2026-12-22T16:00:06.761832+00:00",
  "store_size_by_date": {
-  "2026-12-20": 74653,
   "2026-12-21": 76279,
-  "2026-12-22": 79654
+  "2026-12-22": 79654,
+  "2026-12-23": 79852
  },
  "gate": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "files_total": 18765,
   "keep_default": 9000,
-  "keep_applied": 9000,
-  "trigger": null,
-  "yesterday_new": 1626,
-  "store_size": 79654
+  "keep_applied": 8500,
+  "trigger": "yesterday_new>3000",
+  "yesterday_new": 3375,
+  "store_size": 79852
  }
 }
