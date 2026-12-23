@@ -4484,6 +4484,22 @@ def main():
         "7ed3c5383831845224047ebce70cb733de7990d5",
         "daaadec1cfecb4346a1ee534868ac60464cca759",
         "f28242e7b56767ccbd7a8db40e482988d66b337b",
+        # 2026-12-23 流量轮次追加：关键词检索「Brazil Procurement HOT
+        # PNCP tenders」前 6 条全为本站英文详情页，其中 4 页未钉住；
+        # site: 检索另出现 4 页本站英文详情页未钉住。8 页为 12-04~18
+        # 发布，几天内滚出保留集变 404：b12d（Valente BA #04-007/2026）、
+        # f052（Recife PE #644）、fce4（Dourados MS #81129081827）、
+        # 9a8e（Belo Horizonte MG #64）、3d33（Rio de Janeiro RJ #56）、
+        # aad8（Conceição do Araguaia PA #9.2026-4SEGEPLA）、
+        # 330a（Unaí MG #054）、0404（São Paulo SP #181）。
+        "b12df7ce6ba542441ddc36e650acc1d47b875f9d",
+        "f052116b6bc63d48605d70c353044c2f2232fecc",
+        "fce466b8e4f6a697b46581c3346bcbdf8ccaccd2",
+        "9a8e11d82e4b927a1bbd61dfe959e0e3f5f93c04",
+        "3d33ef23b1ca01f022edbfa5ad7b2c0edc7d5d4d",
+        "aad85dfbc3e67c8bd7faecdc1db604e3db5804bd",
+        "330a0b66bc6df5fcbc7af31bda7ae8673a3cf46a",
+        "0404ec96fd9178b9e62212c5a2bfa2af844079a5",
     }
     # 周报/月报存档精选同样钉住（2026-12-19 流量轮次：此前只钉日报，
     # weekly/2026-W47 与 monthly/2026-11 存档页 24 个详情链接已 404）。
