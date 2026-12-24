@@ -4500,6 +4500,20 @@ def main():
         "aad85dfbc3e67c8bd7faecdc1db604e3db5804bd",
         "330a0b66bc6df5fcbc7af31bda7ae8673a3cf46a",
         "0404ec96fd9178b9e62212c5a2bfa2af844079a5",
+        # 2026-12-24 流量轮次追加：12-23 WA 实测被访问的 2 页
+        # 6eba（Aracaju SE #12，2 次）、b264（Goiânia GO #94，1 次）；
+        # 关键词检索前 6 新出现的 288e（Brasília DF #68）、865d
+        # （São Paulo SP #24）、f13d（Brasília DF #40）；site: 检索
+        # 出现的 dd20（Redenção CE #032/2026PEREPUBLIC）、355c
+        # （São Pedro do Suaçuí MG #6）。7 页均未钉住，钉住防滚出
+        # 保留集变 404。
+        "6eba359cbcc5e10b26e0e0aeb19b4f4695fcb50e",
+        "b264485a0d337fabb440a2fdf1c54bc594ec7ab5",
+        "288e53c1fee84243208360fdeef9a7a9d7b04050",
+        "865d87f4b1df058ebfef0063612d573c2594db84",
+        "f13d832517e440b5ad605556dff1ccf01d611abb",
+        "dd2009d4d443ee016a4e98d7cb0a92200882a7c3",
+        "355c617c07eb9ae9d53df35951fa5d401de954c2",
     }
     # 周报/月报存档精选同样钉住（2026-12-19 流量轮次：此前只钉日报，
     # weekly/2026-W47 与 monthly/2026-11 存档页 24 个详情链接已 404）。
