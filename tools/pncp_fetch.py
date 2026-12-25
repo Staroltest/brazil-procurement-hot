@@ -150,7 +150,11 @@ CAT_RULES = [
               "computador", "notebook", "internet", "sistema de informação",
               "sistema de informacao", "licença de uso", "licenca de uso",
               "datacenter", "impressora", "toner", "rede lógica", "câmera de monitoramento",
-              "camera de monitoramento", "circuito fechado"]),
+              "camera de monitoramento", "circuito fechado",
+              # 2026-12-24 把关发现、12-25 落地：telefonia 等六词未入 tech，
+              # 近 7 天约 53 条被 supplies/services 截走（tech 现约 3%）
+              "telefonia", "telecomunica", "videomonitoramento",
+              "certificado digital", "tablet", "celular"]),
     ("supplies", ["material de expediente", "expediente", "papelaria", "mobiliário",
                   "mobiliario", "equipamento", "material de consumo", "material permanente",
                   "uniforme", "material de limpeza", "higiene", "material de construção é",
